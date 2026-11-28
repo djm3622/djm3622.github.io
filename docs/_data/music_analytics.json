@@ -45,7 +45,7 @@
       "name": "zeke",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
       "total_tracks": 111,
       "sampled_tracks": 111,
       "sample_coverage_pct": 100.0,
@@ -117,7 +117,7 @@
       "name": "lucio",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
       "total_tracks": 36,
       "sampled_tracks": 36,
       "sample_coverage_pct": 100.0,
@@ -135,7 +135,7 @@
       "name": "yeatpilled",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1BXO1VOQIBiYkHtGtopfwS",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
       "total_tracks": 86,
       "sampled_tracks": 86,
       "sample_coverage_pct": 100.0,
@@ -153,7 +153,7 @@
       "name": "calm luh",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7p4fxMRZCuY6ZtNeu99vbK",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
       "total_tracks": 37,
       "sampled_tracks": 37,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -5107,7 +5107,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273deec12a28d1e336c5052e9aa",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 2
     },
     {
       "id": "78ul3D77noQsYjSwvwiPU1",
@@ -9895,7 +9895,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2731c8193de8d62b2ffa49a09db",
       "playcount": null,
-      "recent_play_count": 4
+      "recent_play_count": 5
     },
     {
       "id": "5i9EWyLbU0OsReTlKt7qEI",
@@ -16905,11 +16905,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 122.5,
-    "distinct_tracks": 769,
-    "distinct_artists": 365,
+    "distinct_tracks": 766,
+    "distinct_artists": 361,
     "history_start": "2026-09-20",
     "history_end": "2026-11-28",
-    "last_played_at": "2026-11-28T00:21:57.668Z",
+    "last_played_at": "2026-11-28T17:57:50.376Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16974,8 +16974,8 @@
       {
         "hour": 10,
         "label": "10 AM",
-        "plays": 173,
-        "height_pct": 58
+        "plays": 177,
+        "height_pct": 59
       },
       {
         "hour": 11,
@@ -16986,20 +16986,20 @@
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 175,
+        "plays": 176,
         "height_pct": 59
       },
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 223,
-        "height_pct": 75
+        "plays": 220,
+        "height_pct": 74
       },
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 289,
-        "height_pct": 97
+        "plays": 286,
+        "height_pct": 96
       },
       {
         "hour": 15,
@@ -17028,7 +17028,7 @@
       {
         "hour": 19,
         "label": "7 PM",
-        "plays": 228,
+        "plays": 229,
         "height_pct": 77
       },
       {
@@ -17079,18 +17079,18 @@
       },
       {
         "label": "Fri",
-        "plays": 381,
+        "plays": 382,
         "width_pct": 81
       },
       {
         "label": "Sat",
-        "plays": 234,
-        "width_pct": 50
+        "plays": 239,
+        "width_pct": 51
       },
       {
         "label": "Sun",
-        "plays": 166,
-        "width_pct": 35
+        "plays": 160,
+        "width_pct": 34
       }
     ],
     "recent_top_tracks": [
@@ -17100,7 +17100,7 @@
         "artist": "nate sib",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
         "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn",
-        "plays": 56
+        "plays": 57
       },
       {
         "id": "5q8zJJrGLOYlYY2Sfuncjg",
@@ -17111,19 +17111,19 @@
         "plays": 53
       },
       {
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "name": "ex",
-        "artist": "onlywoke",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9",
-        "plays": 53
-      },
-      {
         "id": "5u0eNAp8riUKygaLJTe5YB",
         "name": "nerve",
         "artist": "2hollis",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
         "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB",
+        "plays": 52
+      },
+      {
+        "id": "19zMOwWhd7wQ2hhyUI1ey9",
+        "name": "ex",
+        "artist": "onlywoke",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
+        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9",
         "plays": 52
       },
       {
@@ -17162,7 +17162,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 418
+        "plays": 420
       },
       {
         "name": "Westwood",
@@ -17170,7 +17170,7 @@
       },
       {
         "name": "nate sib",
-        "plays": 102
+        "plays": 103
       },
       {
         "name": "aidn.",
@@ -17190,7 +17190,7 @@
       },
       {
         "name": "onlywoke",
-        "plays": 53
+        "plays": 52
       }
     ],
     "top_tracks": {
@@ -18110,6 +18110,66 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-11-28T17:57:50.376Z",
+        "id": "4iShoHVUGeSVT7jqyAVgnC",
+        "title": "GOD",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186390,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/4iShoHVUGeSVT7jqyAVgnC"
+      },
+      {
+        "played_at": "2026-11-28T15:33:14.995Z",
+        "id": "1zBdEt1NKs2Nc0VKxT21Zn",
+        "title": "1",
+        "artist": "nate sib",
+        "primary_artist": "nate sib",
+        "duration_ms": 152357,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
+        "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
+      },
+      {
+        "played_at": "2026-11-28T15:30:42.154Z",
+        "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
+        "title": "poster boy",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 121089,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
+      },
+      {
+        "played_at": "2026-11-28T15:14:56.703Z",
+        "id": "2yPoXCs7BSIUrucMdK5PzV",
+        "title": "Umbrella",
+        "artist": "Rihanna, JA\u0178-Z",
+        "primary_artist": "Rihanna",
+        "duration_ms": 275986,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273b9ff0a5f40d3406aed5e5e3b",
+        "url": "https://open.spotify.com/track/2yPoXCs7BSIUrucMdK5PzV"
+      },
+      {
+        "played_at": "2026-11-28T15:10:20.207Z",
+        "id": "12KUFSHFgT0XCoiSlvdQi4",
+        "title": "Break Free",
+        "artist": "Ariana Grande, Zedd",
+        "primary_artist": "Ariana Grande",
+        "duration_ms": 214840,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273deec12a28d1e336c5052e9aa",
+        "url": "https://open.spotify.com/track/12KUFSHFgT0XCoiSlvdQi4"
+      },
+      {
+        "played_at": "2026-11-28T00:34:59.198Z",
+        "id": "0laYHRpNTS6i8FXdupHkJ4",
+        "title": "Love You Like A Love Song",
+        "artist": "Selena Gomez & The Scene",
+        "primary_artist": "Selena Gomez & The Scene",
+        "duration_ms": 188453,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2731c8193de8d62b2ffa49a09db",
+        "url": "https://open.spotify.com/track/0laYHRpNTS6i8FXdupHkJ4"
+      },
       {
         "played_at": "2026-11-28T00:21:57.668Z",
         "id": "0laYHRpNTS6i8FXdupHkJ4",
@@ -43049,66 +43109,6 @@
         "duration_ms": 192660,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27378967a9a444e36e09fdf7071",
         "url": "https://open.spotify.com/track/6uouvH76xIlqweAIbHuBML"
-      },
-      {
-        "played_at": "2026-09-20T18:09:28.297Z",
-        "id": "2UTmJmms3uKSIY9MqGmb8H",
-        "title": "all of the lights 2hollis remix",
-        "artist": "ZOMGGmusic >\u2a4a<",
-        "primary_artist": "ZOMGGmusic >\u2a4a<",
-        "duration_ms": 164074,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273ee340dc4478f29e3da3351d4",
-        "url": "https://open.spotify.com/track/2UTmJmms3uKSIY9MqGmb8H"
-      },
-      {
-        "played_at": "2026-09-20T18:06:43.772Z",
-        "id": "2WzJU6E3ES4rUx5Sk3DTkH",
-        "title": "avatar",
-        "artist": "xo",
-        "primary_artist": "xo",
-        "duration_ms": 165732,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739d7ad730fb48a9fa873daca9",
-        "url": "https://open.spotify.com/track/2WzJU6E3ES4rUx5Sk3DTkH"
-      },
-      {
-        "played_at": "2026-09-20T18:03:57.549Z",
-        "id": "63cLx0GQj9cLL15bQSQ9xC",
-        "title": "us(nate sib)",
-        "artist": "<222archive",
-        "primary_artist": "<222archive",
-        "duration_ms": 223722,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273cebcb3ca023e4f888b8069ef",
-        "url": "https://open.spotify.com/track/63cLx0GQj9cLL15bQSQ9xC"
-      },
-      {
-        "played_at": "2026-09-20T17:59:15.098Z",
-        "id": "3O0Ukz32gWn2KwPpeUh81X",
-        "title": "get some",
-        "artist": "xemnaschrist, pryme!, fss",
-        "primary_artist": "xemnaschrist",
-        "duration_ms": 126560,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f4ea605f5fe154124a6c2122",
-        "url": "https://open.spotify.com/track/3O0Ukz32gWn2KwPpeUh81X"
-      },
-      {
-        "played_at": "2026-09-20T17:57:07.794Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-09-20T17:54:18.128Z",
-        "id": "0By2Hv39eiKHWjxWElxEg8",
-        "title": "stressed",
-        "artist": "m4lty.s",
-        "primary_artist": "m4lty.s",
-        "duration_ms": 115062,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27365145b046dd4dec34b39c531",
-        "url": "https://open.spotify.com/track/0By2Hv39eiKHWjxWElxEg8"
       }
     ]
   }
