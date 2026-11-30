@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 317,
       "sampled_tracks": 317,
       "sample_coverage_pct": 100.0,
@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 113,
       "sampled_tracks": 113,
       "sample_coverage_pct": 100.0,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -117,7 +117,7 @@
       "name": "lucio",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
       "total_tracks": 36,
       "sampled_tracks": 36,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -16905,11 +16905,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 123.4,
-    "distinct_tracks": 772,
-    "distinct_artists": 356,
-    "history_start": "2026-09-22",
-    "history_end": "2026-11-29",
-    "last_played_at": "2026-11-29T23:57:52.196Z",
+    "distinct_tracks": 768,
+    "distinct_artists": 355,
+    "history_start": "2026-09-23",
+    "history_end": "2026-11-30",
+    "last_played_at": "2026-11-30T16:49:29.912Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16968,80 +16968,80 @@
       {
         "hour": 9,
         "label": "9 AM",
-        "plays": 53,
-        "height_pct": 17
+        "plays": 60,
+        "height_pct": 20
       },
       {
         "hour": 10,
         "label": "10 AM",
-        "plays": 171,
-        "height_pct": 54
+        "plays": 173,
+        "height_pct": 56
       },
       {
         "hour": 11,
         "label": "11 AM",
-        "plays": 167,
-        "height_pct": 53
+        "plays": 182,
+        "height_pct": 59
       },
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 175,
-        "height_pct": 56
+        "plays": 168,
+        "height_pct": 55
       },
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 227,
+        "plays": 220,
         "height_pct": 72
       },
       {
         "hour": 14,
         "label": "2 PM",
         "plays": 276,
-        "height_pct": 88
+        "height_pct": 90
       },
       {
         "hour": 15,
         "label": "3 PM",
         "plays": 254,
-        "height_pct": 81
+        "height_pct": 83
       },
       {
         "hour": 16,
         "label": "4 PM",
-        "plays": 248,
+        "plays": 244,
         "height_pct": 79
       },
       {
         "hour": 17,
         "label": "5 PM",
         "plays": 148,
-        "height_pct": 47
+        "height_pct": 48
       },
       {
         "hour": 18,
         "label": "6 PM",
-        "plays": 314,
+        "plays": 307,
         "height_pct": 100
       },
       {
         "hour": 19,
         "label": "7 PM",
-        "plays": 217,
-        "height_pct": 69
+        "plays": 218,
+        "height_pct": 71
       },
       {
         "hour": 20,
         "label": "8 PM",
         "plays": 76,
-        "height_pct": 24
+        "height_pct": 25
       },
       {
         "hour": 21,
         "label": "9 PM",
         "plays": 17,
-        "height_pct": 5
+        "height_pct": 6
       },
       {
         "hour": 22,
@@ -17053,44 +17053,44 @@
         "hour": 23,
         "label": "11 PM",
         "plays": 42,
-        "height_pct": 13
+        "height_pct": 14
       }
     ],
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 386,
-        "width_pct": 82
+        "plays": 414,
+        "width_pct": 91
       },
       {
         "label": "Tue",
-        "plays": 356,
+        "plays": 345,
         "width_pct": 76
       },
       {
         "label": "Wed",
-        "plays": 471,
+        "plays": 453,
         "width_pct": 100
       },
       {
         "label": "Thu",
         "plays": 443,
-        "width_pct": 94
+        "width_pct": 98
       },
       {
         "label": "Fri",
         "plays": 382,
-        "width_pct": 81
+        "width_pct": 84
       },
       {
         "label": "Sat",
         "plays": 254,
-        "width_pct": 54
+        "width_pct": 56
       },
       {
         "label": "Sun",
-        "plays": 208,
-        "width_pct": 44
+        "plays": 209,
+        "width_pct": 46
       }
     ],
     "recent_top_tracks": [
@@ -17100,7 +17100,7 @@
         "artist": "nate sib",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
         "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn",
-        "plays": 58
+        "plays": 59
       },
       {
         "id": "5q8zJJrGLOYlYY2Sfuncjg",
@@ -17135,12 +17135,12 @@
         "plays": 46
       },
       {
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "name": "ex",
-        "artist": "onlywoke",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9",
-        "plays": 43
+        "id": "5T7UhtBULDYnU6AoPyAdg7",
+        "name": "Overtime",
+        "artist": "Westwood",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+        "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7",
+        "plays": 42
       },
       {
         "id": "55rXApL8KBessVIpJpH4Fw",
@@ -17151,12 +17151,12 @@
         "plays": 41
       },
       {
-        "id": "5T7UhtBULDYnU6AoPyAdg7",
-        "name": "Overtime",
-        "artist": "Westwood",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7",
-        "plays": 41
+        "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
+        "name": "hold on",
+        "artist": "nate sib",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
+        "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9",
+        "plays": 40
       }
     ],
     "recent_top_artists": [
@@ -17166,15 +17166,15 @@
       },
       {
         "name": "Westwood",
-        "plays": 139
+        "plays": 142
       },
       {
         "name": "nate sib",
-        "plays": 99
+        "plays": 100
       },
       {
         "name": "aidn.",
-        "plays": 79
+        "plays": 78
       },
       {
         "name": "underscores",
@@ -18110,6 +18110,296 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-11-30T16:49:29.912Z",
+        "id": "0lDT25U4Jxr2joTulE7ao8",
+        "title": "kickstand",
+        "artist": "ericdoa",
+        "primary_artist": "ericdoa",
+        "duration_ms": 130207,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2731c615ec4f5dd17806a802162",
+        "url": "https://open.spotify.com/track/0lDT25U4Jxr2joTulE7ao8"
+      },
+      {
+        "played_at": "2026-11-30T16:47:19.256Z",
+        "id": "7GTLTEd8bADirnGxkFJ2rT",
+        "title": "Diamonds",
+        "artist": "Johnny 2 Phones, Hunna G",
+        "primary_artist": "Johnny 2 Phones",
+        "duration_ms": 152215,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273a9a9afdd6e76706ae9e0ef1a",
+        "url": "https://open.spotify.com/track/7GTLTEd8bADirnGxkFJ2rT"
+      },
+      {
+        "played_at": "2026-11-30T16:44:46.494Z",
+        "id": "3SgitaYipGGrtT5LMPRadb",
+        "title": "Gang Shit",
+        "artist": "Johnny 2 Phones, Hunna G",
+        "primary_artist": "Johnny 2 Phones",
+        "duration_ms": 97095,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273a9a9afdd6e76706ae9e0ef1a",
+        "url": "https://open.spotify.com/track/3SgitaYipGGrtT5LMPRadb"
+      },
+      {
+        "played_at": "2026-11-30T16:43:08.892Z",
+        "id": "3nAr7FWxvj3KyJrV5bjr47",
+        "title": "Pity Party",
+        "artist": "Johnny 2 Phones, Hunna G",
+        "primary_artist": "Johnny 2 Phones",
+        "duration_ms": 132385,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273a9a9afdd6e76706ae9e0ef1a",
+        "url": "https://open.spotify.com/track/3nAr7FWxvj3KyJrV5bjr47"
+      },
+      {
+        "played_at": "2026-11-30T16:40:56.023Z",
+        "id": "0QAqpYjtartFwR2ZunvRS1",
+        "title": "HEART AWAY - JERSEY REMIX - BONUS",
+        "artist": "Johnny 2 Phones, Hunna G",
+        "primary_artist": "Johnny 2 Phones",
+        "duration_ms": 85000,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273836055716c51735c6a6da848",
+        "url": "https://open.spotify.com/track/0QAqpYjtartFwR2ZunvRS1"
+      },
+      {
+        "played_at": "2026-11-30T16:39:30.526Z",
+        "id": "53WPCSHIcy3sVCI8ZfTMBV",
+        "title": "do ya?",
+        "artist": "ericdoa",
+        "primary_artist": "ericdoa",
+        "duration_ms": 129288,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2736c12bcf8f008f550cfd3e7d0",
+        "url": "https://open.spotify.com/track/53WPCSHIcy3sVCI8ZfTMBV"
+      },
+      {
+        "played_at": "2026-11-30T16:37:20.795Z",
+        "id": "3UsJUXvHb7qz4GiQtEc4a4",
+        "title": "keep steady",
+        "artist": "sosocamo",
+        "primary_artist": "sosocamo",
+        "duration_ms": 99705,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738a372f389087673289f84d09",
+        "url": "https://open.spotify.com/track/3UsJUXvHb7qz4GiQtEc4a4"
+      },
+      {
+        "played_at": "2026-11-30T16:35:40.543Z",
+        "id": "04wy3jvJoWfllmd6HeFM0y",
+        "title": "AGAIN",
+        "artist": "Moors",
+        "primary_artist": "Moors",
+        "duration_ms": 153633,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273575282232357fa5d887651d3",
+        "url": "https://open.spotify.com/track/04wy3jvJoWfllmd6HeFM0y"
+      },
+      {
+        "played_at": "2026-11-30T16:33:06.404Z",
+        "id": "6GkceH8tJN21DgdnMpxzd2",
+        "title": "OBSESSION",
+        "artist": "Moors",
+        "primary_artist": "Moors",
+        "duration_ms": 153604,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27323e980e7c6b65d72516532ea",
+        "url": "https://open.spotify.com/track/6GkceH8tJN21DgdnMpxzd2"
+      },
+      {
+        "played_at": "2026-11-30T16:30:32.301Z",
+        "id": "73ck4TGQSxatW45NG0GpVs",
+        "title": "Get There",
+        "artist": "Westwood, pryme!",
+        "primary_artist": "Westwood",
+        "duration_ms": 199700,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+        "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
+      },
+      {
+        "played_at": "2026-11-30T16:27:12.104Z",
+        "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
+        "title": "hold on",
+        "artist": "nate sib",
+        "primary_artist": "nate sib",
+        "duration_ms": 119830,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
+        "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
+      },
+      {
+        "played_at": "2026-11-30T16:25:11.809Z",
+        "id": "3Wjb9LujZhkRya23MOeTEw",
+        "title": "maybe",
+        "artist": "aidn., doug suh",
+        "primary_artist": "aidn.",
+        "duration_ms": 143111,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2736bb502e70e3bdef83cadbee3",
+        "url": "https://open.spotify.com/track/3Wjb9LujZhkRya23MOeTEw"
+      },
+      {
+        "played_at": "2026-11-30T16:22:48.208Z",
+        "id": "19zMOwWhd7wQ2hhyUI1ey9",
+        "title": "ex",
+        "artist": "onlywoke",
+        "primary_artist": "onlywoke",
+        "duration_ms": 135407,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
+        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
+      },
+      {
+        "played_at": "2026-11-30T16:17:45.851Z",
+        "id": "3r62Q78rAMZHEuLbm1nKs2",
+        "title": "Crying Alive",
+        "artist": "Westwood",
+        "primary_artist": "Westwood",
+        "duration_ms": 143669,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2735b069cbe111574138718a2a3",
+        "url": "https://open.spotify.com/track/3r62Q78rAMZHEuLbm1nKs2"
+      },
+      {
+        "played_at": "2026-11-30T16:15:21.655Z",
+        "id": "1zBdEt1NKs2Nc0VKxT21Zn",
+        "title": "1",
+        "artist": "nate sib",
+        "primary_artist": "nate sib",
+        "duration_ms": 152357,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
+        "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
+      },
+      {
+        "played_at": "2026-11-30T16:12:48.792Z",
+        "id": "5T7UhtBULDYnU6AoPyAdg7",
+        "title": "Overtime",
+        "artist": "Westwood",
+        "primary_artist": "Westwood",
+        "duration_ms": 135996,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+        "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
+      },
+      {
+        "played_at": "2026-11-30T16:10:23.621Z",
+        "id": "2MFFrpPKrGnyJuVjcfdm4w",
+        "title": "Hear Me Calling",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 189977,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/2MFFrpPKrGnyJuVjcfdm4w"
+      },
+      {
+        "played_at": "2026-11-30T15:39:10.881Z",
+        "id": "3oDkdAySo1VQQG0ptV7uwa",
+        "title": "Lean Wit Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 175755,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
+      },
+      {
+        "played_at": "2026-11-30T15:06:54.581Z",
+        "id": "3XRQT7EoS4U87rUuJwg5P3",
+        "title": "Hurt Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 122285,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3XRQT7EoS4U87rUuJwg5P3"
+      },
+      {
+        "played_at": "2026-11-30T15:04:51.641Z",
+        "id": "5JAYDuLRkODlVt6dgoalKk",
+        "title": "Tell Me U Luv Me (with Trippie Redd)",
+        "artist": "Juice WRLD, Trippie Redd",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 180129,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/5JAYDuLRkODlVt6dgoalKk"
+      },
+      {
+        "played_at": "2026-11-30T15:01:51.122Z",
+        "id": "5R2rsbwCDXORX2tLfprRmM",
+        "title": "Yacht Club (feat. Juice WRLD)",
+        "artist": "Lil Yachty, Juice WRLD",
+        "primary_artist": "Lil Yachty",
+        "duration_ms": 166343,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273fc62848680948acaa7d0305d",
+        "url": "https://open.spotify.com/track/5R2rsbwCDXORX2tLfprRmM"
+      },
+      {
+        "played_at": "2026-11-30T14:54:20.683Z",
+        "id": "2SVx3uds6jTWALFxevIWMA",
+        "title": "I Want It",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 173113,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/2SVx3uds6jTWALFxevIWMA"
+      },
+      {
+        "played_at": "2026-11-30T14:51:20.665Z",
+        "id": "6QNFQJKlZUKr0xlGZ74CZJ",
+        "title": "Rich And Blind",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 228720,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2739bc762efb2fc7252289b2a26",
+        "url": "https://open.spotify.com/track/6QNFQJKlZUKr0xlGZ74CZJ"
+      },
+      {
+        "played_at": "2026-11-30T14:47:31.421Z",
+        "id": "2EL58P9iKGM5L2sO203i5y",
+        "title": "Blastoff (feat. Juice WRLD)",
+        "artist": "Internet Money, Trippie Redd, Diplo, Juice WRLD",
+        "primary_artist": "Internet Money",
+        "duration_ms": 174729,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273a64752f7639c1220d56ea129",
+        "url": "https://open.spotify.com/track/2EL58P9iKGM5L2sO203i5y"
+      },
+      {
+        "played_at": "2026-11-30T14:42:49.762Z",
+        "id": "1a7WZZZH7LzyvorhpOJFTe",
+        "title": "Wasted (feat. Lil Uzi Vert)",
+        "artist": "Juice WRLD, Lil Uzi Vert",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 258475,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/1a7WZZZH7LzyvorhpOJFTe"
+      },
+      {
+        "played_at": "2026-11-30T14:38:30.772Z",
+        "id": "3oDkdAySo1VQQG0ptV7uwa",
+        "title": "Lean Wit Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 175755,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
+      },
+      {
+        "played_at": "2026-11-30T14:34:56.736Z",
+        "id": "3oDkdAySo1VQQG0ptV7uwa",
+        "title": "Lean Wit Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 175755,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
+      },
+      {
+        "played_at": "2026-11-30T14:30:46.863Z",
+        "id": "3oDkdAySo1VQQG0ptV7uwa",
+        "title": "Lean Wit Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 175755,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
+      },
+      {
+        "played_at": "2026-11-30T00:43:36.887Z",
+        "id": "49QVOdWgGagzLrThkIqtK6",
+        "title": "Scared Of Love (with instrumental by Ghost Loft)",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 170538,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/49QVOdWgGagzLrThkIqtK6"
+      },
       {
         "played_at": "2026-11-29T23:57:52.196Z",
         "id": "6rz0dTA0PdhXImFV5EjM0w",
@@ -42819,296 +43109,6 @@
         "duration_ms": 99555,
         "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
         "url": "https://open.spotify.com/track/49PmdT1y8jAtTLzw7kOH5K"
-      },
-      {
-        "played_at": "2026-09-23T17:15:14.063Z",
-        "id": "0r1Az9a4ReL7dpBvtHjq5A",
-        "title": "MISS MY DAWG (feat. Drake)",
-        "artist": "Yeat, Drake",
-        "primary_artist": "Yeat",
-        "duration_ms": 188503,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0r1Az9a4ReL7dpBvtHjq5A"
-      },
-      {
-        "played_at": "2026-09-23T17:12:05.568Z",
-        "id": "0jZVcptTJu7KZWcf9aH7re",
-        "title": "IN2THAT",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 135182,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0jZVcptTJu7KZWcf9aH7re"
-      },
-      {
-        "played_at": "2026-09-23T17:09:50.372Z",
-        "id": "0F0uSTQGmuF1JxmEtbZFxw",
-        "title": "EARN\u00cbD IT",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 151593,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0F0uSTQGmuF1JxmEtbZFxw"
-      },
-      {
-        "played_at": "2026-09-23T17:07:18.276Z",
-        "id": "74L7URzDAbjTFjtT10SiZP",
-        "title": "T\u00cbNNIS",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 179746,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/74L7URzDAbjTFjtT10SiZP"
-      },
-      {
-        "played_at": "2026-09-23T17:04:18.567Z",
-        "id": "0YgLjBYLRynYgsAip8bPwu",
-        "title": "COCOON",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 118095,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0YgLjBYLRynYgsAip8bPwu"
-      },
-      {
-        "played_at": "2026-09-23T17:02:20.466Z",
-        "id": "6DFkPlZfQfKKe37SV1Bx9B",
-        "title": "HOLY WAT\u00cbR",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 137146,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/6DFkPlZfQfKKe37SV1Bx9B"
-      },
-      {
-        "played_at": "2026-09-23T17:00:03.253Z",
-        "id": "49PmdT1y8jAtTLzw7kOH5K",
-        "title": "LUH BIRK",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 99555,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/49PmdT1y8jAtTLzw7kOH5K"
-      },
-      {
-        "played_at": "2026-09-23T16:58:23.708Z",
-        "id": "0r1Az9a4ReL7dpBvtHjq5A",
-        "title": "MISS MY DAWG (feat. Drake)",
-        "artist": "Yeat, Drake",
-        "primary_artist": "Yeat",
-        "duration_ms": 188503,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0r1Az9a4ReL7dpBvtHjq5A"
-      },
-      {
-        "played_at": "2026-09-23T16:55:15.203Z",
-        "id": "0jZVcptTJu7KZWcf9aH7re",
-        "title": "IN2THAT",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 135182,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0jZVcptTJu7KZWcf9aH7re"
-      },
-      {
-        "played_at": "2026-09-23T16:53:00.083Z",
-        "id": "0F0uSTQGmuF1JxmEtbZFxw",
-        "title": "EARN\u00cbD IT",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 151593,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0F0uSTQGmuF1JxmEtbZFxw"
-      },
-      {
-        "played_at": "2026-09-23T16:49:17.939Z",
-        "id": "74L7URzDAbjTFjtT10SiZP",
-        "title": "T\u00cbNNIS",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 179746,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/74L7URzDAbjTFjtT10SiZP"
-      },
-      {
-        "played_at": "2026-09-23T16:46:18.153Z",
-        "id": "0YgLjBYLRynYgsAip8bPwu",
-        "title": "COCOON",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 118095,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0YgLjBYLRynYgsAip8bPwu"
-      },
-      {
-        "played_at": "2026-09-23T16:44:20.145Z",
-        "id": "6DFkPlZfQfKKe37SV1Bx9B",
-        "title": "HOLY WAT\u00cbR",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 137146,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/6DFkPlZfQfKKe37SV1Bx9B"
-      },
-      {
-        "played_at": "2026-09-23T16:42:02.961Z",
-        "id": "49PmdT1y8jAtTLzw7kOH5K",
-        "title": "LUH BIRK",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 99555,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/49PmdT1y8jAtTLzw7kOH5K"
-      },
-      {
-        "played_at": "2026-09-23T15:14:48.573Z",
-        "id": "0jZVcptTJu7KZWcf9aH7re",
-        "title": "IN2THAT",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 135182,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0jZVcptTJu7KZWcf9aH7re"
-      },
-      {
-        "played_at": "2026-09-23T15:12:33.406Z",
-        "id": "0F0uSTQGmuF1JxmEtbZFxw",
-        "title": "EARN\u00cbD IT",
-        "artist": "Yeat",
-        "primary_artist": "Yeat",
-        "duration_ms": 151593,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737013f42ca4a4d0965d5ad6c1",
-        "url": "https://open.spotify.com/track/0F0uSTQGmuF1JxmEtbZFxw"
-      },
-      {
-        "played_at": "2026-09-23T14:26:09.644Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-09-23T14:09:23.417Z",
-        "id": "6iaSML1PIYq936g62BDtBq",
-        "title": "Robbery",
-        "artist": "Juice WRLD",
-        "primary_artist": "Juice WRLD",
-        "duration_ms": 240050,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
-        "url": "https://open.spotify.com/track/6iaSML1PIYq936g62BDtBq"
-      },
-      {
-        "played_at": "2026-09-22T22:45:15.662Z",
-        "id": "1KVczjazCcCCgM3gXXUl47",
-        "title": "Roses (with Juice WRLD feat. Brendon Urie)",
-        "artist": "benny blanco, Juice WRLD, Brendon Urie",
-        "primary_artist": "benny blanco",
-        "duration_ms": 223542,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273693dbf001d5b2d06ad9e5f4d",
-        "url": "https://open.spotify.com/track/1KVczjazCcCCgM3gXXUl47"
-      },
-      {
-        "played_at": "2026-09-22T22:24:59.212Z",
-        "id": "5euYMGygjq2IAfpzOD08Qb",
-        "title": "ON GOD (feat. Young Thug)",
-        "artist": "Juice WRLD, Young Thug",
-        "primary_artist": "Juice WRLD",
-        "duration_ms": 250271,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
-        "url": "https://open.spotify.com/track/5euYMGygjq2IAfpzOD08Qb"
-      },
-      {
-        "played_at": "2026-09-22T22:20:48.310Z",
-        "id": "5TnLXSd4h6G06Fbt2ApOpa",
-        "title": "Mannequin Challenge (feat. Juice WRLD)",
-        "artist": "Young Thug, Juice WRLD",
-        "primary_artist": "Young Thug",
-        "duration_ms": 162400,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738da62aa4aa86bb58f67196e9",
-        "url": "https://open.spotify.com/track/5TnLXSd4h6G06Fbt2ApOpa"
-      },
-      {
-        "played_at": "2026-09-22T22:18:05.446Z",
-        "id": "6iaSML1PIYq936g62BDtBq",
-        "title": "Robbery",
-        "artist": "Juice WRLD",
-        "primary_artist": "Juice WRLD",
-        "duration_ms": 240050,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
-        "url": "https://open.spotify.com/track/6iaSML1PIYq936g62BDtBq"
-      },
-      {
-        "played_at": "2026-09-22T22:13:31.377Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-09-22T22:11:07.930Z",
-        "id": "3Wjb9LujZhkRya23MOeTEw",
-        "title": "maybe",
-        "artist": "aidn., doug suh",
-        "primary_artist": "aidn.",
-        "duration_ms": 143111,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2736bb502e70e3bdef83cadbee3",
-        "url": "https://open.spotify.com/track/3Wjb9LujZhkRya23MOeTEw"
-      },
-      {
-        "played_at": "2026-09-22T22:08:44.350Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-09-22T20:53:58.176Z",
-        "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
-        "title": "hold on",
-        "artist": "nate sib",
-        "primary_artist": "nate sib",
-        "duration_ms": 119830,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
-        "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
-      },
-      {
-        "played_at": "2026-09-22T20:51:18.814Z",
-        "id": "3Wjb9LujZhkRya23MOeTEw",
-        "title": "maybe",
-        "artist": "aidn., doug suh",
-        "primary_artist": "aidn.",
-        "duration_ms": 143111,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2736bb502e70e3bdef83cadbee3",
-        "url": "https://open.spotify.com/track/3Wjb9LujZhkRya23MOeTEw"
-      },
-      {
-        "played_at": "2026-09-22T20:48:55.213Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-09-22T20:46:15.370Z",
-        "id": "37IoLqvvZCpR025Oc2Z7PL",
-        "title": "clair",
-        "artist": "midwxst archive, skaiwater",
-        "primary_artist": "midwxst archive",
-        "duration_ms": 180022,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f43cb09dba34efdf1beb089a",
-        "url": "https://open.spotify.com/track/37IoLqvvZCpR025Oc2Z7PL"
       }
     ]
   }
