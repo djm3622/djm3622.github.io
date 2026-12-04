@@ -1,29 +1,30 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "27edqSuOsVHom5TGPrtpy7",
-    "name": "flamed",
-    "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
-    "description": "A 50-track mix spanning 56 artists, led by Chief Keef, Kodak Black, and Lil Yachty."
+    "id": "1K3uznQ2lcsxnDk0MMQDZB",
+    "name": "zeke",
+    "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+    "description": "A 110-track mix spanning 69 artists, led by PinkPantheress, piri, and Tommy Villiers."
   },
   "track": {
-    "id": "2VsRriazucgwTRNcX8EBm1",
-    "name": "Squad",
+    "id": "4R7WgRKyEG2vtsx4XB8kGX",
+    "name": "hate me",
     "artists": [
-      "Chief Keef"
+      "ilykimchi",
+      "Niles"
     ],
-    "artist_label": "Chief Keef",
-    "url": "https://open.spotify.com/track/2VsRriazucgwTRNcX8EBm1",
-    "embed_url": "https://open.spotify.com/embed/track/2VsRriazucgwTRNcX8EBm1?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273380a5e57b1790db4b06ad992",
+    "artist_label": "ilykimchi, Niles",
+    "url": "https://open.spotify.com/track/4R7WgRKyEG2vtsx4XB8kGX",
+    "embed_url": "https://open.spotify.com/embed/track/4R7WgRKyEG2vtsx4XB8kGX?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8c9a2a253adaf266e89b01",
     "album": {
-      "id": "1Czu4sLTqiIh9gz2valbYx",
-      "name": "Finally Rich (Complete Edition)",
-      "url": "https://open.spotify.com/album/1Czu4sLTqiIh9gz2valbYx"
+      "id": "1o46UGCAjuiNUpzMIqkmnh",
+      "name": "agony",
+      "url": "https://open.spotify.com/album/1o46UGCAjuiNUpzMIqkmnh"
     }
   }
 }
