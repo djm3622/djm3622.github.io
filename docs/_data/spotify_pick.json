@@ -1,30 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "1K3uznQ2lcsxnDk0MMQDZB",
-    "name": "zeke",
-    "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
-    "description": "A 110-track mix spanning 69 artists, led by PinkPantheress, piri, and Tommy Villiers."
+    "id": "5IvibMktz0TzHg6JyIXzSm",
+    "name": "illumi",
+    "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+    "description": "A 316-track mix spanning 232 artists, led by Yameii Online, siouxxie sixxsta, and DVRST."
   },
   "track": {
-    "id": "4R7WgRKyEG2vtsx4XB8kGX",
-    "name": "hate me",
+    "id": "5PPK69A1pHLC3CNV7apvq9",
+    "name": "Excuses",
     "artists": [
-      "ilykimchi",
-      "Niles"
+      "Am\u00f8n"
     ],
-    "artist_label": "ilykimchi, Niles",
-    "url": "https://open.spotify.com/track/4R7WgRKyEG2vtsx4XB8kGX",
-    "embed_url": "https://open.spotify.com/embed/track/4R7WgRKyEG2vtsx4XB8kGX?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8c9a2a253adaf266e89b01",
+    "artist_label": "Am\u00f8n",
+    "url": "https://open.spotify.com/track/5PPK69A1pHLC3CNV7apvq9",
+    "embed_url": "https://open.spotify.com/embed/track/5PPK69A1pHLC3CNV7apvq9?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273d60f31d37bc1f19795cd4605",
     "album": {
-      "id": "1o46UGCAjuiNUpzMIqkmnh",
-      "name": "agony",
-      "url": "https://open.spotify.com/album/1o46UGCAjuiNUpzMIqkmnh"
+      "id": "4kV8EGqsuuDpXo0mYHr2WL",
+      "name": "Excuses",
+      "url": "https://open.spotify.com/album/4kV8EGqsuuDpXo0mYHr2WL"
     }
   }
 }
