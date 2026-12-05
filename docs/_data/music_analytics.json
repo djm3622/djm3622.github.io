@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 114,
       "sampled_tracks": 114,
       "sample_coverage_pct": 100.0,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -225,7 +225,7 @@
       "name": "cloud",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/0kVBGAMtUIeJQat1V7a861",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
       "total_tracks": 19,
       "sampled_tracks": 19,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -6861,7 +6861,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2736b24e0b3b6dc9e1fea9fe3d9",
       "playcount": null,
-      "recent_play_count": 4
+      "recent_play_count": 3
     },
     {
       "id": "5UWwZ5lm5PKu6eKsHAGxOk",
@@ -16884,8 +16884,8 @@
     "distinct_tracks": 767,
     "distinct_artists": 379,
     "history_start": "2026-09-26",
-    "history_end": "2026-12-04",
-    "last_played_at": "2026-12-04T21:45:12.321Z",
+    "history_end": "2026-12-05",
+    "last_played_at": "2026-12-05T17:52:30.192Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16896,8 +16896,8 @@
       {
         "hour": 1,
         "label": "1 AM",
-        "plays": 14,
-        "height_pct": 5
+        "plays": 12,
+        "height_pct": 4
       },
       {
         "hour": 2,
@@ -16938,8 +16938,8 @@
       {
         "hour": 8,
         "label": "8 AM",
-        "plays": 30,
-        "height_pct": 10
+        "plays": 31,
+        "height_pct": 11
       },
       {
         "hour": 9,
@@ -16962,7 +16962,7 @@
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 185,
+        "plays": 186,
         "height_pct": 63
       },
       {
@@ -17142,7 +17142,7 @@
       },
       {
         "name": "Westwood",
-        "plays": 143
+        "plays": 144
       },
       {
         "name": "The Kid LAROI",
@@ -18086,6 +18086,26 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-05T17:52:30.192Z",
+        "id": "00meonIF1VYLe1eTcx3w9e",
+        "title": "NOBLE (with The Kid LAROI)",
+        "artist": "F3miii, The Kid LAROI",
+        "primary_artist": "F3miii",
+        "duration_ms": 185806,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273bc7580dac985ac06192dbbde",
+        "url": "https://open.spotify.com/track/00meonIF1VYLe1eTcx3w9e"
+      },
+      {
+        "played_at": "2026-12-05T13:45:48.012Z",
+        "id": "73ck4TGQSxatW45NG0GpVs",
+        "title": "Get There",
+        "artist": "Westwood, pryme!",
+        "primary_artist": "Westwood",
+        "duration_ms": 199700,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+        "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
+      },
       {
         "played_at": "2026-12-04T21:45:12.321Z",
         "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
@@ -43065,26 +43085,6 @@
         "duration_ms": 214400,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27361ffafd5e31a37336531cf95",
         "url": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs"
-      },
-      {
-        "played_at": "2026-09-26T05:09:24.949Z",
-        "id": "360ZhWvMnyXKYFG9Mqsm89",
-        "title": "Evacuate The Dancefloor - Radio Edit",
-        "artist": "Cascada",
-        "primary_artist": "Cascada",
-        "duration_ms": 205884,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2736b24e0b3b6dc9e1fea9fe3d9",
-        "url": "https://open.spotify.com/track/360ZhWvMnyXKYFG9Mqsm89"
-      },
-      {
-        "played_at": "2026-09-26T05:05:58.544Z",
-        "id": "4jCZebg0Wbgtntd8hpy8Dg",
-        "title": "Till the World Ends",
-        "artist": "Britney Spears",
-        "primary_artist": "Britney Spears",
-        "duration_ms": 237946,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273fb7404815115bbfa64af93cb",
-        "url": "https://open.spotify.com/track/4jCZebg0Wbgtntd8hpy8Dg"
       }
     ]
   }
