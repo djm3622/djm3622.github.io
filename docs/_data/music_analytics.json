@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 114,
       "sampled_tracks": 114,
       "sample_coverage_pct": 100.0,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -16880,12 +16880,12 @@
     "enabled": true,
     "history_days": 90,
     "captured_plays": 2500,
-    "captured_hours": 122.0,
+    "captured_hours": 122.1,
     "distinct_tracks": 764,
     "distinct_artists": 377,
     "history_start": "2026-10-01",
     "history_end": "2026-12-05",
-    "last_played_at": "2026-12-05T19:57:28.623Z",
+    "last_played_at": "2026-12-05T23:55:59.220Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16998,13 +16998,13 @@
       {
         "hour": 18,
         "label": "6 PM",
-        "plays": 281,
+        "plays": 282,
         "height_pct": 92
       },
       {
         "hour": 19,
         "label": "7 PM",
-        "plays": 222,
+        "plays": 221,
         "height_pct": 72
       },
       {
@@ -17050,7 +17050,7 @@
       },
       {
         "label": "Thu",
-        "plays": 407,
+        "plays": 406,
         "width_pct": 88
       },
       {
@@ -17060,7 +17060,7 @@
       },
       {
         "label": "Sat",
-        "plays": 260,
+        "plays": 261,
         "width_pct": 56
       },
       {
@@ -17138,7 +17138,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 403
+        "plays": 402
       },
       {
         "name": "Westwood",
@@ -18086,6 +18086,16 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-05T23:55:59.220Z",
+        "id": "2f9JzwRy6Ofr5ixvN0ojKt",
+        "title": "GEEKALEEK (feat. Cash Kidd)",
+        "artist": "OHGEESY, Cash Kidd",
+        "primary_artist": "OHGEESY",
+        "duration_ms": 146285,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273769e9338718a987974935b38",
+        "url": "https://open.spotify.com/track/2f9JzwRy6Ofr5ixvN0ojKt"
+      },
       {
         "played_at": "2026-12-05T19:57:28.623Z",
         "id": "6g8cuDwreIt5rLEBlkukQa",
@@ -43075,16 +43085,6 @@
         "duration_ms": 186390,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
         "url": "https://open.spotify.com/track/4iShoHVUGeSVT7jqyAVgnC"
-      },
-      {
-        "played_at": "2026-10-01T23:10:38.952Z",
-        "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
-        "title": "poster boy",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 121089,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
-        "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
       }
     ]
   }
