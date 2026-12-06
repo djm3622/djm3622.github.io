@@ -1,29 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "5IvibMktz0TzHg6JyIXzSm",
-    "name": "illumi",
-    "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
-    "description": "A 316-track mix spanning 232 artists, led by Yameii Online, siouxxie sixxsta, and DVRST."
+    "id": "1ulWy0m2PhTsQvCQi3o4Fu",
+    "name": "lucio",
+    "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+    "description": "A 36-track mix spanning 24 artists, led by Limp Bizkit, Pierce The Veil, and Breaking Benjamin."
   },
   "track": {
-    "id": "5PPK69A1pHLC3CNV7apvq9",
-    "name": "Excuses",
+    "id": "2avKuMN2QXkaG9vvHa2JLt",
+    "name": "Take A Look Around",
     "artists": [
-      "Am\u00f8n"
+      "Limp Bizkit"
     ],
-    "artist_label": "Am\u00f8n",
-    "url": "https://open.spotify.com/track/5PPK69A1pHLC3CNV7apvq9",
-    "embed_url": "https://open.spotify.com/embed/track/5PPK69A1pHLC3CNV7apvq9?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273d60f31d37bc1f19795cd4605",
+    "artist_label": "Limp Bizkit",
+    "url": "https://open.spotify.com/track/2avKuMN2QXkaG9vvHa2JLt",
+    "embed_url": "https://open.spotify.com/embed/track/2avKuMN2QXkaG9vvHa2JLt?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2734a31b146c7cf07705d912efe",
     "album": {
-      "id": "4kV8EGqsuuDpXo0mYHr2WL",
-      "name": "Excuses",
-      "url": "https://open.spotify.com/album/4kV8EGqsuuDpXo0mYHr2WL"
+      "id": "5mi7FKaWE5CtcOjdyxScA7",
+      "name": "Chocolate Starfish And The Hot Dog Flavored Water",
+      "url": "https://open.spotify.com/album/5mi7FKaWE5CtcOjdyxScA7"
     }
   }
 }
