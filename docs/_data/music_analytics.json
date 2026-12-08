@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-07",
+  "generated_on": "2026-12-08",
   "methodology": {
     "source": "authenticated_spotify_api",
     "playlist_count": 13,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -117,7 +117,7 @@
       "name": "lucio",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
       "total_tracks": 36,
       "sampled_tracks": 36,
       "sample_coverage_pct": 100.0,
@@ -153,7 +153,7 @@
       "name": "calm luh",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7p4fxMRZCuY6ZtNeu99vbK",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
       "total_tracks": 37,
       "sampled_tracks": 37,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -4117,7 +4117,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273d5f3de2d6bacdfe22f1f0d52",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "0L0LDLtzddRxephrrMyya8",
@@ -5069,7 +5069,7 @@
       "explicit": true,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2736a605c9d974d3461b1741948",
       "playcount": null,
-      "recent_play_count": 3
+      "recent_play_count": 2
     },
     {
       "id": "1pTtswwspmB4rBwWM9nfzP",
@@ -6049,7 +6049,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273b4c15e20e3f663280c719309",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "13zGVkfc6UIIRg1QbLW1cZ",
@@ -6357,7 +6357,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27358b281017db489e9263b6cde",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "6MAdEUilV2p9RQUqE5bMAK",
@@ -6749,7 +6749,7 @@
       "explicit": true,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273462ded042d0d02c14856f549",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "1PZeAjfBkRX2J7bN5o1KQ1",
@@ -7365,7 +7365,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2737573441b154bb073f9740299",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "500l6Cwe40hkPqS7Sf7ufY",
@@ -8387,7 +8387,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273cd3978ebe35d93a07249b97f",
       "playcount": null,
-      "recent_play_count": 3
+      "recent_play_count": 2
     },
     {
       "id": "0OPyDgTRuIdCJ9B4bYSths",
@@ -9829,7 +9829,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8c9a2a253adaf266e89b01",
       "playcount": null,
-      "recent_play_count": 2
+      "recent_play_count": 1
     },
     {
       "id": "3K6U7TamNyVSWcFH8pCQHX",
@@ -10585,7 +10585,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273ce70cb2d7063cf869f9f1239",
       "playcount": null,
-      "recent_play_count": 4
+      "recent_play_count": 5
     },
     {
       "id": "2E51gp6rrOPtfvmrk6wIL5",
@@ -11789,7 +11789,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27363a70170c3272404615432a8",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "0KYvs7DKC7Cl5IHmwpP13f",
@@ -12167,7 +12167,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273bcf683bad9ca8297e76f2408",
       "playcount": null,
-      "recent_play_count": 2
+      "recent_play_count": 1
     },
     {
       "id": "6jg5SRvdGxvJ0DzNV0UqEK",
@@ -13021,7 +13021,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2731603d907a3f91385905b1d78",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "4hzmfludEkdCYRbmxBxgzg",
@@ -13469,7 +13469,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273d8041a531487d0e0e4cfb41f",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "2iDIFn3hIbiwfsLtCggubr",
@@ -13525,7 +13525,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8c9a2a253adaf266e89b01",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "4tuIihi8Bv5WNHDLe8pkiy",
@@ -13553,7 +13553,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27303dadde4d9d305c1c3e0d91c",
       "playcount": null,
-      "recent_play_count": 7
+      "recent_play_count": 6
     },
     {
       "id": "56QNTK715IJeYmJP2grB5f",
@@ -14015,7 +14015,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273684ecc5bc1b724d0106ad694",
       "playcount": null,
-      "recent_play_count": 4
+      "recent_play_count": 2
     },
     {
       "id": "4a6nspurzmfFx2YWqdKEi1",
@@ -14127,7 +14127,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273217205b69fbd0277fa4e0504",
       "playcount": null,
-      "recent_play_count": 2
+      "recent_play_count": 1
     },
     {
       "id": "4x5pEiQGS1InRBri88qm7j",
@@ -14351,7 +14351,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27357d764a60898b1e4fa65e857",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "2KajGSNZwQHFSv6rFJ3hY3",
@@ -14519,7 +14519,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d95ab6d09de987f0021852",
       "playcount": null,
-      "recent_play_count": 2
+      "recent_play_count": 1
     },
     {
       "id": "0k2GOhqsrxDTAbFFSdNJjT",
@@ -15149,7 +15149,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273b431072a4d9a3f62f62df133",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "6htWGNhskc5f0Xke88Vn5z",
@@ -15695,7 +15695,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27356ba832535abe30d2ed5e9f2",
       "playcount": null,
-      "recent_play_count": 1
+      "recent_play_count": 0
     },
     {
       "id": "5MNfAmHvsqOliIxtwiFzsz",
@@ -16437,7 +16437,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273fab5e95f2045271a74e12f51",
       "playcount": null,
-      "recent_play_count": 2
+      "recent_play_count": 1
     },
     {
       "id": "0BybFIHpANp0dYoiQec8XZ",
@@ -16881,16 +16881,16 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 122.2,
-    "distinct_tracks": 764,
-    "distinct_artists": 377,
-    "history_start": "2026-10-02",
-    "history_end": "2026-12-06",
-    "last_played_at": "2026-12-06T22:01:18.424Z",
+    "distinct_tracks": 758,
+    "distinct_artists": 373,
+    "history_start": "2026-10-04",
+    "history_end": "2026-12-08",
+    "last_played_at": "2026-12-08T00:24:43.436Z",
     "hour_bins": [
       {
         "hour": 0,
         "label": "12 AM",
-        "plays": 3,
+        "plays": 2,
         "height_pct": 1
       },
       {
@@ -16939,134 +16939,134 @@
         "hour": 8,
         "label": "8 AM",
         "plays": 31,
-        "height_pct": 10
+        "height_pct": 11
       },
       {
         "hour": 9,
         "label": "9 AM",
         "plays": 62,
-        "height_pct": 20
+        "height_pct": 22
       },
       {
         "hour": 10,
         "label": "10 AM",
         "plays": 182,
-        "height_pct": 59
+        "height_pct": 63
       },
       {
         "hour": 11,
         "label": "11 AM",
-        "plays": 177,
-        "height_pct": 58
+        "plays": 191,
+        "height_pct": 67
       },
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 186,
-        "height_pct": 61
+        "plays": 193,
+        "height_pct": 67
       },
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 250,
-        "height_pct": 81
+        "plays": 252,
+        "height_pct": 88
       },
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 307,
+        "plays": 287,
         "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
-        "plays": 258,
-        "height_pct": 84
+        "plays": 251,
+        "height_pct": 87
       },
       {
         "hour": 16,
         "label": "4 PM",
-        "plays": 257,
-        "height_pct": 84
+        "plays": 261,
+        "height_pct": 91
       },
       {
         "hour": 17,
         "label": "5 PM",
-        "plays": 142,
-        "height_pct": 46
+        "plays": 143,
+        "height_pct": 50
       },
       {
         "hour": 18,
         "label": "6 PM",
-        "plays": 277,
-        "height_pct": 90
+        "plays": 285,
+        "height_pct": 99
       },
       {
         "hour": 19,
         "label": "7 PM",
-        "plays": 220,
-        "height_pct": 72
+        "plays": 212,
+        "height_pct": 74
       },
       {
         "hour": 20,
         "label": "8 PM",
         "plays": 73,
-        "height_pct": 24
+        "height_pct": 25
       },
       {
         "hour": 21,
         "label": "9 PM",
         "plays": 13,
-        "height_pct": 4
+        "height_pct": 5
       },
       {
         "hour": 22,
         "label": "10 PM",
         "plays": 19,
-        "height_pct": 6
+        "height_pct": 7
       },
       {
         "hour": 23,
         "label": "11 PM",
         "plays": 25,
-        "height_pct": 8
+        "height_pct": 9
       }
     ],
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 464,
+        "plays": 514,
         "width_pct": 100
       },
       {
         "label": "Tue",
         "plays": 389,
-        "width_pct": 84
+        "width_pct": 76
       },
       {
         "label": "Wed",
         "plays": 462,
-        "width_pct": 100
+        "width_pct": 90
       },
       {
         "label": "Thu",
         "plays": 405,
-        "width_pct": 87
+        "width_pct": 79
       },
       {
         "label": "Fri",
-        "plays": 296,
-        "width_pct": 64
+        "plays": 282,
+        "width_pct": 55
       },
       {
         "label": "Sat",
-        "plays": 261,
-        "width_pct": 56
+        "plays": 238,
+        "width_pct": 46
       },
       {
         "label": "Sun",
-        "plays": 223,
-        "width_pct": 48
+        "plays": 210,
+        "width_pct": 41
       }
     ],
     "recent_top_tracks": [
@@ -17092,7 +17092,7 @@
         "artist": "2hollis",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
         "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB",
-        "plays": 55
+        "plays": 54
       },
       {
         "id": "7oR2toSWU8J9Qu0C4KEdrT",
@@ -17132,17 +17132,17 @@
         "artist": "2hollis",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
         "url": "https://open.spotify.com/track/55rXApL8KBessVIpJpH4Fw",
-        "plays": 36
+        "plays": 35
       }
     ],
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 407
+        "plays": 451
       },
       {
         "name": "Westwood",
-        "plays": 143
+        "plays": 138
       },
       {
         "name": "The Kid LAROI",
@@ -17150,7 +17150,7 @@
       },
       {
         "name": "nate sib",
-        "plays": 87
+        "plays": 84
       },
       {
         "name": "aidn.",
@@ -17221,6 +17221,14 @@
         },
         {
           "rank": 7,
+          "id": "3KRsMB7fhDHi9RAlBKhVaH",
+          "name": "say it again",
+          "artist": "2hollis",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+          "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+        },
+        {
+          "rank": 8,
           "id": "5u0eNAp8riUKygaLJTe5YB",
           "name": "nerve",
           "artist": "2hollis",
@@ -17228,7 +17236,7 @@
           "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "00meonIF1VYLe1eTcx3w9e",
           "name": "NOBLE (with The Kid LAROI)",
           "artist": "F3miii, The Kid LAROI",
@@ -17236,20 +17244,12 @@
           "url": "https://open.spotify.com/track/00meonIF1VYLe1eTcx3w9e"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "2uvE4L5ZsYKpv8hbK4TIOt",
           "name": "MUTT",
           "artist": "Leon Thomas",
           "image_url": "https://i.scdn.co/image/ab67616d0000b2737fc4fb3453f841652d2e4814",
           "url": "https://open.spotify.com/track/2uvE4L5ZsYKpv8hbK4TIOt"
-        },
-        {
-          "rank": 10,
-          "id": "5T7UhtBULDYnU6AoPyAdg7",
-          "name": "Overtime",
-          "artist": "Westwood",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-          "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
         },
         {
           "rank": 11,
@@ -17269,14 +17269,6 @@
         },
         {
           "rank": 13,
-          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
-          "name": "1",
-          "artist": "nate sib",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
-          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
-        },
-        {
-          "rank": 14,
           "id": "2lNh0tlv8ZgzhiWyWzpwsK",
           "name": "tell me",
           "artist": "2hollis",
@@ -17284,12 +17276,20 @@
           "url": "https://open.spotify.com/track/2lNh0tlv8ZgzhiWyWzpwsK"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "63nRX2QGmzxCDOfgA4VnJf",
           "name": "Somewhere I Belong",
           "artist": "Linkin Park",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
           "url": "https://open.spotify.com/track/63nRX2QGmzxCDOfgA4VnJf"
+        },
+        {
+          "rank": 15,
+          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
+          "name": "1",
+          "artist": "nate sib",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
+          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
         },
         {
           "rank": 16,
@@ -17317,19 +17317,19 @@
         },
         {
           "rank": 19,
+          "id": "5T7UhtBULDYnU6AoPyAdg7",
+          "name": "Overtime",
+          "artist": "Westwood",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+          "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
+        },
+        {
+          "rank": 20,
           "id": "11ozIUBoXAgRTVWelDn4pL",
           "name": "Lights",
           "artist": "Ellie Goulding",
           "image_url": "https://i.scdn.co/image/ab67616d0000b27391538eb04634de568637b8be",
           "url": "https://open.spotify.com/track/11ozIUBoXAgRTVWelDn4pL"
-        },
-        {
-          "rank": 20,
-          "id": "2OsEJFTfzfjG4oC92cuP2c",
-          "name": "Slow Down",
-          "artist": "Selena Gomez",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2730e36690135fa1a30d048e604",
-          "url": "https://open.spotify.com/track/2OsEJFTfzfjG4oC92cuP2c"
         }
       ],
       "six_months": [
@@ -17561,19 +17561,19 @@
         },
         {
           "rank": 9,
-          "id": "6hxowqRsDm1fsm00y2eHJP",
-          "name": "sidekick",
-          "artist": "2hollis",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-          "url": "https://open.spotify.com/track/6hxowqRsDm1fsm00y2eHJP"
-        },
-        {
-          "rank": 10,
           "id": "2h7vLf7jv2KsRb7fV77w5H",
           "name": "crush",
           "artist": "2hollis",
           "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
           "url": "https://open.spotify.com/track/2h7vLf7jv2KsRb7fV77w5H"
+        },
+        {
+          "rank": 10,
+          "id": "6hxowqRsDm1fsm00y2eHJP",
+          "name": "sidekick",
+          "artist": "2hollis",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
+          "url": "https://open.spotify.com/track/6hxowqRsDm1fsm00y2eHJP"
         },
         {
           "rank": 11,
@@ -17689,10 +17689,10 @@
         },
         {
           "rank": 5,
-          "id": "7HfUJxeVTgrvhk0eWHFzV7",
-          "name": "underscores",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebde8dfaf8e64fee65ef479e68",
-          "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7"
+          "id": "5pKCCKE2ajJHZ9KAiaK11H",
+          "name": "Rihanna",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
+          "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
         },
         {
           "rank": 6,
@@ -17703,101 +17703,101 @@
         },
         {
           "rank": 7,
-          "id": "5pKCCKE2ajJHZ9KAiaK11H",
-          "name": "Rihanna",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
-          "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
-        },
-        {
-          "rank": 8,
           "id": "3qiHUAX7zY4Qnjx8TNUzVx",
           "name": "Yeat",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
           "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "6LqNN22kT3074XbTVUrhzX",
           "name": "Kesha",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c43cbfb50d7ac393df96ae5",
           "url": "https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "6jJ0s89eD6GaHleKKya26X",
           "name": "Katy Perry",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebb2fc60388e7581b878a2a4a8",
           "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "07YZf4WDAMNwqr4jfgOZ8y",
           "name": "Jason Derulo",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebfb65e1af01cf95c25bd29ed1",
           "url": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "1Cs0zKBU1kc0i8ypK3B9ai",
           "name": "David Guetta",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebf150017ca69c8793503c2d4f",
           "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "26dSoYclwsYLMAKD3tpOr4",
           "name": "Britney Spears",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
           "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "1HY2Jd0NmPuamShAr6KMms",
           "name": "Lady Gaga",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
           "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
         },
         {
-          "rank": 15,
-          "id": "5G312D5mch8GZE501qpDIy",
-          "name": "Johnny 2 Phones",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebf8201ac95de014c71ac5e182",
-          "url": "https://open.spotify.com/artist/5G312D5mch8GZE501qpDIy"
+          "rank": 14,
+          "id": "7HfUJxeVTgrvhk0eWHFzV7",
+          "name": "underscores",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5ebde8dfaf8e64fee65ef479e68",
+          "url": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "74XFHRwlV6OrjEM0A2NCMF",
           "name": "Paramore",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebb10c34546a4ca2d7faeb8865",
           "url": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "4DpmPt7gfAAq7WEx0E1X8s",
           "name": "piri",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb1f3a898eda73082c4618e541",
           "url": "https://open.spotify.com/artist/4DpmPt7gfAAq7WEx0E1X8s"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "0TnOYISbd1XYRBk9myaseg",
           "name": "Pitbull",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb700606d9484bcfff3fba700d",
           "url": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "31TPClRtHm23RisEBtV3X7",
           "name": "Justin Timberlake",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb7a5cfe2597665a3d160e805e",
           "url": "https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "6XyY86QOPPrYVGvF9ch6wz",
           "name": "Linkin Park",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb527d95dabbe8b8b527e8136f",
           "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+        },
+        {
+          "rank": 20,
+          "id": "6cCXgBhHKKuftmzJTL9Omb",
+          "name": "ilykimchi",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5ebc86bb670f52a73da3f89e768",
+          "url": "https://open.spotify.com/artist/6cCXgBhHKKuftmzJTL9Omb"
         }
       ],
       "six_months": [
@@ -17838,17 +17838,17 @@
         },
         {
           "rank": 6,
-          "id": "4Ga1P7PMIsmqEZqhYZQgDo",
-          "name": "Lil Tecca",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5eb5433d9d8519ad0635d8bd869",
-          "url": "https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo"
-        },
-        {
-          "rank": 7,
           "id": "04gDigrS5kc9YWfZHwBETP",
           "name": "Maroon 5",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebf8349dfb619a7f842242de77",
           "url": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+        },
+        {
+          "rank": 7,
+          "id": "4Ga1P7PMIsmqEZqhYZQgDo",
+          "name": "Lil Tecca",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb5433d9d8519ad0635d8bd869",
+          "url": "https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo"
         },
         {
           "rank": 8,
@@ -17859,17 +17859,17 @@
         },
         {
           "rank": 9,
-          "id": "78rUTD7y6Cy67W1RVzYs7t",
-          "name": "PinkPantheress",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5eb6bf10d74063b45938f5d8656",
-          "url": "https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t"
-        },
-        {
-          "rank": 10,
           "id": "5G312D5mch8GZE501qpDIy",
           "name": "Johnny 2 Phones",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebf8201ac95de014c71ac5e182",
           "url": "https://open.spotify.com/artist/5G312D5mch8GZE501qpDIy"
+        },
+        {
+          "rank": 10,
+          "id": "78rUTD7y6Cy67W1RVzYs7t",
+          "name": "PinkPantheress",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb6bf10d74063b45938f5d8656",
+          "url": "https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t"
         },
         {
           "rank": 11,
@@ -17901,45 +17901,45 @@
         },
         {
           "rank": 15,
-          "id": "7gZfnEnfiaHzxARJ2LeXrf",
-          "name": "6ix9ine",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebf2ce0f1899ab2bf14a4eb286",
-          "url": "https://open.spotify.com/artist/7gZfnEnfiaHzxARJ2LeXrf"
-        },
-        {
-          "rank": 16,
           "id": "7d3WFRME3vBY2cgoP38RDo",
           "name": "Lil Skies",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c91ee64878b36dcee243160",
           "url": "https://open.spotify.com/artist/7d3WFRME3vBY2cgoP38RDo"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "6LqNN22kT3074XbTVUrhzX",
           "name": "Kesha",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c43cbfb50d7ac393df96ae5",
           "url": "https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "711MCceyCBcFnzjGY4Q7Un",
           "name": "AC/DC",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebc4c77549095c86acb4e77b37",
           "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "4cJKDGSv4Dz9QycXYmo565",
           "name": "glaive",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebf400be855a03bee882dc9dc3",
           "url": "https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565"
         },
         {
+          "rank": 19,
+          "id": "4DpmPt7gfAAq7WEx0E1X8s",
+          "name": "piri",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1f3a898eda73082c4618e541",
+          "url": "https://open.spotify.com/artist/4DpmPt7gfAAq7WEx0E1X8s"
+        },
+        {
           "rank": 20,
-          "id": "6cCXgBhHKKuftmzJTL9Omb",
-          "name": "ilykimchi",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebc86bb670f52a73da3f89e768",
-          "url": "https://open.spotify.com/artist/6cCXgBhHKKuftmzJTL9Omb"
+          "id": "26dSoYclwsYLMAKD3tpOr4",
+          "name": "Britney Spears",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
+          "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
         }
       ],
       "one_year": [
@@ -18086,6 +18086,506 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-08T00:24:43.436Z",
+        "id": "6SpLc7EXZIPpy0sVko0aoU",
+        "title": "Misery Business",
+        "artist": "Paramore",
+        "primary_artist": "Paramore",
+        "duration_ms": 211520,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273bee754528c08d5ff6799a1eb",
+        "url": "https://open.spotify.com/track/6SpLc7EXZIPpy0sVko0aoU"
+      },
+      {
+        "played_at": "2026-12-08T00:12:16.204Z",
+        "id": "08WEIBLx95kvXakvVs8izv",
+        "title": "FORFEIT",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 170664,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/08WEIBLx95kvXakvVs8izv"
+      },
+      {
+        "played_at": "2026-12-08T00:09:25.072Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-08T00:04:32.611Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:56:18.169Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:52:04.194Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:47:49.536Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:42:05.016Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:39:29.422Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:36:57.823Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:34:23.959Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:15:41.216Z",
+        "id": "6M5pKs5K6WFoxsmME6uIVp",
+        "title": "teenage soldier",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186067,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+      },
+      {
+        "played_at": "2026-12-07T23:13:52.594Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T23:11:07.699Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T22:26:43.837Z",
+        "id": "7LcfRTgAVTs5pQGEQgUEzN",
+        "title": "Moves Like Jagger - Studio Recording From \"The Voice\" Performance",
+        "artist": "Maroon 5, Christina Aguilera",
+        "primary_artist": "Maroon 5",
+        "duration_ms": 201160,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273ce70cb2d7063cf869f9f1239",
+        "url": "https://open.spotify.com/track/7LcfRTgAVTs5pQGEQgUEzN"
+      },
+      {
+        "played_at": "2026-12-07T21:48:58.409Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T21:45:59.714Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T21:14:21.127Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T21:12:59.834Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T19:37:32.111Z",
+        "id": "6M5pKs5K6WFoxsmME6uIVp",
+        "title": "teenage soldier",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186067,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+      },
+      {
+        "played_at": "2026-12-07T19:37:24.366Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T18:41:48.863Z",
+        "id": "3LyyPwEHvwt4p1f2F4gHiN",
+        "title": "3",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147960,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3LyyPwEHvwt4p1f2F4gHiN"
+      },
+      {
+        "played_at": "2026-12-07T18:39:20.949Z",
+        "id": "6FXoqHSCCGOeB1s0MKVnuP",
+        "title": "promise",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 146564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6FXoqHSCCGOeB1s0MKVnuP"
+      },
+      {
+        "played_at": "2026-12-07T18:36:54.376Z",
+        "id": "2206j6VX2vU9N4hnucVGxc",
+        "title": "lie",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 143000,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2206j6VX2vU9N4hnucVGxc"
+      },
+      {
+        "played_at": "2026-12-07T18:34:31.362Z",
+        "id": "6M5pKs5K6WFoxsmME6uIVp",
+        "title": "teenage soldier",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186067,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+      },
+      {
+        "played_at": "2026-12-07T18:31:25.271Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T18:06:06.137Z",
+        "id": "6FXoqHSCCGOeB1s0MKVnuP",
+        "title": "promise",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 146564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6FXoqHSCCGOeB1s0MKVnuP"
+      },
+      {
+        "played_at": "2026-12-07T18:03:39.571Z",
+        "id": "2206j6VX2vU9N4hnucVGxc",
+        "title": "lie",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 143000,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2206j6VX2vU9N4hnucVGxc"
+      },
+      {
+        "played_at": "2026-12-07T18:01:16.502Z",
+        "id": "6M5pKs5K6WFoxsmME6uIVp",
+        "title": "teenage soldier",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186067,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+      },
+      {
+        "played_at": "2026-12-07T17:58:10.433Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T17:44:28.847Z",
+        "id": "2206j6VX2vU9N4hnucVGxc",
+        "title": "lie",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 143000,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2206j6VX2vU9N4hnucVGxc"
+      },
+      {
+        "played_at": "2026-12-07T17:41:41.701Z",
+        "id": "6M5pKs5K6WFoxsmME6uIVp",
+        "title": "teenage soldier",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186067,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+      },
+      {
+        "played_at": "2026-12-07T17:38:35.568Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T17:33:56.234Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T17:31:21.337Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T17:28:21.425Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T16:58:46.677Z",
+        "id": "6sRL01QlNZUt8UtpHw1nFW",
+        "title": "mountain",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 142258,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6sRL01QlNZUt8UtpHw1nFW"
+      },
+      {
+        "played_at": "2026-12-07T16:56:24.467Z",
+        "id": "4JcS9WIUfDny6XJ82GqMpZ",
+        "title": "light",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 165428,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/4JcS9WIUfDny6XJ82GqMpZ"
+      },
+      {
+        "played_at": "2026-12-07T16:53:38.975Z",
+        "id": "3LyyPwEHvwt4p1f2F4gHiN",
+        "title": "3",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147960,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3LyyPwEHvwt4p1f2F4gHiN"
+      },
+      {
+        "played_at": "2026-12-07T16:51:11.038Z",
+        "id": "6FXoqHSCCGOeB1s0MKVnuP",
+        "title": "promise",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 146564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6FXoqHSCCGOeB1s0MKVnuP"
+      },
+      {
+        "played_at": "2026-12-07T16:48:44.481Z",
+        "id": "2206j6VX2vU9N4hnucVGxc",
+        "title": "lie",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 143000,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2206j6VX2vU9N4hnucVGxc"
+      },
+      {
+        "played_at": "2026-12-07T16:45:24.084Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T16:41:18.885Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T16:37:13.892Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T16:34:35.189Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-07T16:32:07.692Z",
+        "id": "5indg0wYwi7p244wcLM9hu",
+        "title": "say it",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 80586,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/5indg0wYwi7p244wcLM9hu"
+      },
+      {
+        "played_at": "2026-12-07T16:30:47.091Z",
+        "id": "5vb9LSvVKxPTrbY5Cm5rk7",
+        "title": "i saw it flash before me",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 158896,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/5vb9LSvVKxPTrbY5Cm5rk7"
+      },
+      {
+        "played_at": "2026-12-07T16:28:08.161Z",
+        "id": "2h7vLf7jv2KsRb7fV77w5H",
+        "title": "crush",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 146225,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2h7vLf7jv2KsRb7fV77w5H"
+      },
+      {
+        "played_at": "2026-12-07T16:25:41.945Z",
+        "id": "7iBRnYx1CRQ1H6drgplfjR",
+        "title": "sister",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 215813,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/7iBRnYx1CRQ1H6drgplfjR"
+      },
+      {
+        "played_at": "2026-12-07T16:22:06.201Z",
+        "id": "2kWOfoDtiLM6ONlmOecg2O",
+        "title": "two bad",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 214761,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2kWOfoDtiLM6ONlmOecg2O"
+      },
       {
         "played_at": "2026-12-06T22:01:18.424Z",
         "id": "6UOOSrCWM8NLLnhLRV6UXy",
@@ -42585,506 +43085,6 @@
         "duration_ms": 135407,
         "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
         "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-10-04T18:47:46.431Z",
-        "id": "4tx7S88BT44P67EzJxavHb",
-        "title": "2025",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 126030,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27310a200fedf7d309c97799eac",
-        "url": "https://open.spotify.com/track/4tx7S88BT44P67EzJxavHb"
-      },
-      {
-        "played_at": "2026-10-04T18:45:39.871Z",
-        "id": "3O0Ukz32gWn2KwPpeUh81X",
-        "title": "get some",
-        "artist": "xemnaschrist, pryme!, fss",
-        "primary_artist": "xemnaschrist",
-        "duration_ms": 126560,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f4ea605f5fe154124a6c2122",
-        "url": "https://open.spotify.com/track/3O0Ukz32gWn2KwPpeUh81X"
-      },
-      {
-        "played_at": "2026-10-04T18:36:46.121Z",
-        "id": "2YHzuwzIsz8qzpuXh4fFV9",
-        "title": "Ur All Mine",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 146549,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f8ce34b9a90d923d64fa9a3d",
-        "url": "https://open.spotify.com/track/2YHzuwzIsz8qzpuXh4fFV9"
-      },
-      {
-        "played_at": "2026-10-04T18:30:41.929Z",
-        "id": "2YHzuwzIsz8qzpuXh4fFV9",
-        "title": "Ur All Mine",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 146549,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f8ce34b9a90d923d64fa9a3d",
-        "url": "https://open.spotify.com/track/2YHzuwzIsz8qzpuXh4fFV9"
-      },
-      {
-        "played_at": "2026-10-04T18:24:53.277Z",
-        "id": "1DwscornXpj8fmOmYVlqZt",
-        "title": "Stateside + Zara Larsson",
-        "artist": "PinkPantheress, Zara Larsson",
-        "primary_artist": "PinkPantheress",
-        "duration_ms": 184761,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273684ecc5bc1b724d0106ad694",
-        "url": "https://open.spotify.com/track/1DwscornXpj8fmOmYVlqZt"
-      },
-      {
-        "played_at": "2026-10-04T18:20:22.913Z",
-        "id": "1YhNljrEyPYaYNgBNsWap5",
-        "title": "Turn it up",
-        "artist": "PinkPantheress",
-        "primary_artist": "PinkPantheress",
-        "duration_ms": 147020,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273b431072a4d9a3f62f62df133",
-        "url": "https://open.spotify.com/track/1YhNljrEyPYaYNgBNsWap5"
-      },
-      {
-        "played_at": "2026-10-04T18:17:55.292Z",
-        "id": "7zEUX3Ekdl2Kd122Ayhbrs",
-        "title": "Meteor",
-        "artist": "Kenya Grace",
-        "primary_artist": "Kenya Grace",
-        "duration_ms": 171279,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27300373a4e89400bbb9502125b",
-        "url": "https://open.spotify.com/track/7zEUX3Ekdl2Kd122Ayhbrs"
-      },
-      {
-        "played_at": "2026-10-04T18:15:03.500Z",
-        "id": "2RYZvP3DX7lj8Yzpv63UYF",
-        "title": "someone",
-        "artist": "piri & tommy",
-        "primary_artist": "piri & tommy",
-        "duration_ms": 210000,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273003b35477c4f66c331737497",
-        "url": "https://open.spotify.com/track/2RYZvP3DX7lj8Yzpv63UYF"
-      },
-      {
-        "played_at": "2026-10-04T18:06:06.812Z",
-        "id": "5OqBuqX18rRCS07hAb5orM",
-        "title": "lovergirl",
-        "artist": "piri & tommy, piri, Tommy Villiers",
-        "primary_artist": "piri & tommy",
-        "duration_ms": 134790,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27329c88970a2cfaedf187df599",
-        "url": "https://open.spotify.com/track/5OqBuqX18rRCS07hAb5orM"
-      },
-      {
-        "played_at": "2026-10-04T18:03:51.456Z",
-        "id": "0uciuyNzCb0ZUmTLCx0JOv",
-        "title": "Overgrown",
-        "artist": "YAZ",
-        "primary_artist": "YAZ",
-        "duration_ms": 161800,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27363a70170c3272404615432a8",
-        "url": "https://open.spotify.com/track/0uciuyNzCb0ZUmTLCx0JOv"
-      },
-      {
-        "played_at": "2026-10-04T18:01:08.957Z",
-        "id": "5FQ9NDyx3KZXhovWWq4Gxo",
-        "title": "Should've Been Me",
-        "artist": "Mitski",
-        "primary_artist": "Mitski",
-        "duration_ms": 191774,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273d8041a531487d0e0e4cfb41f",
-        "url": "https://open.spotify.com/track/5FQ9NDyx3KZXhovWWq4Gxo"
-      },
-      {
-        "played_at": "2026-10-04T17:57:56.705Z",
-        "id": "77jaqXz5SdIYy6mfgY2rry",
-        "title": "dazzled",
-        "artist": "Yazida, ASHSOCOZY",
-        "primary_artist": "Yazida",
-        "duration_ms": 136170,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273b4c15e20e3f663280c719309",
-        "url": "https://open.spotify.com/track/77jaqXz5SdIYy6mfgY2rry"
-      },
-      {
-        "played_at": "2026-10-04T17:32:02.888Z",
-        "id": "3fuyYaLhZ2RoP9eWpvfP1H",
-        "title": "A New Kind Of Love - Demo",
-        "artist": "Frou Frou, Imogen Heap, Guy Sigsworth",
-        "primary_artist": "Frou Frou",
-        "duration_ms": 259071,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273d5f3de2d6bacdfe22f1f0d52",
-        "url": "https://open.spotify.com/track/3fuyYaLhZ2RoP9eWpvfP1H"
-      },
-      {
-        "played_at": "2026-10-03T19:21:40.885Z",
-        "id": "5mjYQaktjmjcMKcUIcqz4s",
-        "title": "Strangers",
-        "artist": "Kenya Grace",
-        "primary_artist": "Kenya Grace",
-        "duration_ms": 172964,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273217205b69fbd0277fa4e0504",
-        "url": "https://open.spotify.com/track/5mjYQaktjmjcMKcUIcqz4s"
-      },
-      {
-        "played_at": "2026-10-03T19:18:47.453Z",
-        "id": "5YIysp8Vdw3dSMd66Bvcxx",
-        "title": "YUKON (INTERLUDE)",
-        "artist": "Joji",
-        "primary_artist": "Joji",
-        "duration_ms": 141093,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273da49ed47afa9368c2c0beaef",
-        "url": "https://open.spotify.com/track/5YIysp8Vdw3dSMd66Bvcxx"
-      },
-      {
-        "played_at": "2026-10-03T19:16:25.879Z",
-        "id": "26AmP3ukYC4Zs9lSGlh55I",
-        "title": "Take Me Home",
-        "artist": "PinkPantheress",
-        "primary_artist": "PinkPantheress",
-        "duration_ms": 200653,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27357d764a60898b1e4fa65e857",
-        "url": "https://open.spotify.com/track/26AmP3ukYC4Zs9lSGlh55I"
-      },
-      {
-        "played_at": "2026-10-03T19:09:29.317Z",
-        "id": "6AQbmUe0Qwf5PZnt4HmTXv",
-        "title": "Boy's a liar Pt. 2",
-        "artist": "PinkPantheress, Ice Spice",
-        "primary_artist": "PinkPantheress",
-        "duration_ms": 131013,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2736a605c9d974d3461b1741948",
-        "url": "https://open.spotify.com/track/6AQbmUe0Qwf5PZnt4HmTXv"
-      },
-      {
-        "played_at": "2026-10-03T19:07:13.593Z",
-        "id": "5JOGKfBRCemKR19pX9qLSy",
-        "title": "ruin my lyf",
-        "artist": "Ella Rosa",
-        "primary_artist": "Ella Rosa",
-        "duration_ms": 147954,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2731603d907a3f91385905b1d78",
-        "url": "https://open.spotify.com/track/5JOGKfBRCemKR19pX9qLSy"
-      },
-      {
-        "played_at": "2026-10-03T19:04:45.165Z",
-        "id": "2fre7Ba0EuJp578flYyYlO",
-        "title": "TELLY BAG",
-        "artist": "BAYLI",
-        "primary_artist": "BAYLI",
-        "duration_ms": 114484,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d95ab6d09de987f0021852",
-        "url": "https://open.spotify.com/track/2fre7Ba0EuJp578flYyYlO"
-      },
-      {
-        "played_at": "2026-10-03T19:02:50.204Z",
-        "id": "2kvLtYfQaojEnPJ2zkozhr",
-        "title": "player 2",
-        "artist": "piri, Tommy Villiers, piri & tommy",
-        "primary_artist": "piri",
-        "duration_ms": 180920,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273bcf683bad9ca8297e76f2408",
-        "url": "https://open.spotify.com/track/2kvLtYfQaojEnPJ2zkozhr"
-      },
-      {
-        "played_at": "2026-10-03T18:57:40.545Z",
-        "id": "3UsJUXvHb7qz4GiQtEc4a4",
-        "title": "keep steady",
-        "artist": "sosocamo",
-        "primary_artist": "sosocamo",
-        "duration_ms": 99705,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738a372f389087673289f84d09",
-        "url": "https://open.spotify.com/track/3UsJUXvHb7qz4GiQtEc4a4"
-      },
-      {
-        "played_at": "2026-10-03T18:56:00.317Z",
-        "id": "04wy3jvJoWfllmd6HeFM0y",
-        "title": "AGAIN",
-        "artist": "Moors",
-        "primary_artist": "Moors",
-        "duration_ms": 153633,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273575282232357fa5d887651d3",
-        "url": "https://open.spotify.com/track/04wy3jvJoWfllmd6HeFM0y"
-      },
-      {
-        "played_at": "2026-10-03T18:53:26.214Z",
-        "id": "6GkceH8tJN21DgdnMpxzd2",
-        "title": "OBSESSION",
-        "artist": "Moors",
-        "primary_artist": "Moors",
-        "duration_ms": 153604,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27323e980e7c6b65d72516532ea",
-        "url": "https://open.spotify.com/track/6GkceH8tJN21DgdnMpxzd2"
-      },
-      {
-        "played_at": "2026-10-03T18:50:52.138Z",
-        "id": "73ck4TGQSxatW45NG0GpVs",
-        "title": "Get There",
-        "artist": "Westwood, pryme!",
-        "primary_artist": "Westwood",
-        "duration_ms": 199700,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
-      },
-      {
-        "played_at": "2026-10-03T18:47:31.961Z",
-        "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
-        "title": "hold on",
-        "artist": "nate sib",
-        "primary_artist": "nate sib",
-        "duration_ms": 119830,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
-        "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
-      },
-      {
-        "played_at": "2026-10-03T18:41:28.827Z",
-        "id": "55rXApL8KBessVIpJpH4Fw",
-        "title": "ego",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 64000,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/55rXApL8KBessVIpJpH4Fw"
-      },
-      {
-        "played_at": "2026-10-03T18:40:24.818Z",
-        "id": "5u0eNAp8riUKygaLJTe5YB",
-        "title": "nerve",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 175874,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB"
-      },
-      {
-        "played_at": "2026-10-03T18:32:55.034Z",
-        "id": "08WEIBLx95kvXakvVs8izv",
-        "title": "FORFEIT",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 170664,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
-        "url": "https://open.spotify.com/track/08WEIBLx95kvXakvVs8izv"
-      },
-      {
-        "played_at": "2026-10-03T18:22:02.381Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-10-03T18:05:06.330Z",
-        "id": "6hZGsChumRhWG24OEh698c",
-        "title": "Ela Joga na Hora",
-        "artist": "Mc Pogba, DJ Guih Da ZO",
-        "primary_artist": "Mc Pogba",
-        "duration_ms": 132922,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273462ded042d0d02c14856f549",
-        "url": "https://open.spotify.com/track/6hZGsChumRhWG24OEh698c"
-      },
-      {
-        "played_at": "2026-10-03T18:01:30.621Z",
-        "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
-        "title": "hold on",
-        "artist": "nate sib",
-        "primary_artist": "nate sib",
-        "duration_ms": 119830,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
-        "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
-      },
-      {
-        "played_at": "2026-10-03T17:47:25.061Z",
-        "id": "6bSxzviDdul5AvB0PrjIJl",
-        "title": "hey fever",
-        "artist": "Whu Else",
-        "primary_artist": "Whu Else",
-        "duration_ms": 122416,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273d9b16e8e91bb726462caac20",
-        "url": "https://open.spotify.com/track/6bSxzviDdul5AvB0PrjIJl"
-      },
-      {
-        "played_at": "2026-10-03T17:39:47.104Z",
-        "id": "3xrn9i8zhNZsTtcoWgQEAd",
-        "title": "Since U Been Gone",
-        "artist": "Kelly Clarkson",
-        "primary_artist": "Kelly Clarkson",
-        "duration_ms": 188960,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27303dadde4d9d305c1c3e0d91c",
-        "url": "https://open.spotify.com/track/3xrn9i8zhNZsTtcoWgQEAd"
-      },
-      {
-        "played_at": "2026-10-03T17:28:56.587Z",
-        "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
-        "title": "hold on",
-        "artist": "nate sib",
-        "primary_artist": "nate sib",
-        "duration_ms": 119830,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
-        "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
-      },
-      {
-        "played_at": "2026-10-03T17:24:58.244Z",
-        "id": "19zMOwWhd7wQ2hhyUI1ey9",
-        "title": "ex",
-        "artist": "onlywoke",
-        "primary_artist": "onlywoke",
-        "duration_ms": 135407,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7021594506c00f82bfded3",
-        "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
-      },
-      {
-        "played_at": "2026-10-03T04:55:17.074Z",
-        "id": "3nAr7FWxvj3KyJrV5bjr47",
-        "title": "Pity Party",
-        "artist": "Johnny 2 Phones, Hunna G",
-        "primary_artist": "Johnny 2 Phones",
-        "duration_ms": 132385,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273a9a9afdd6e76706ae9e0ef1a",
-        "url": "https://open.spotify.com/track/3nAr7FWxvj3KyJrV5bjr47"
-      },
-      {
-        "played_at": "2026-10-02T23:45:34.081Z",
-        "id": "4sdQlIMPHfWyMoDkm7jALu",
-        "title": "do ya?",
-        "artist": "ericdoa",
-        "primary_artist": "ericdoa",
-        "duration_ms": 129287,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e3f1f9b2a8708278d8c4b8a",
-        "url": "https://open.spotify.com/track/4sdQlIMPHfWyMoDkm7jALu"
-      },
-      {
-        "played_at": "2026-10-02T23:43:24.326Z",
-        "id": "3UsJUXvHb7qz4GiQtEc4a4",
-        "title": "keep steady",
-        "artist": "sosocamo",
-        "primary_artist": "sosocamo",
-        "duration_ms": 99705,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738a372f389087673289f84d09",
-        "url": "https://open.spotify.com/track/3UsJUXvHb7qz4GiQtEc4a4"
-      },
-      {
-        "played_at": "2026-10-02T23:41:44.071Z",
-        "id": "04wy3jvJoWfllmd6HeFM0y",
-        "title": "AGAIN",
-        "artist": "Moors",
-        "primary_artist": "Moors",
-        "duration_ms": 153633,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273575282232357fa5d887651d3",
-        "url": "https://open.spotify.com/track/04wy3jvJoWfllmd6HeFM0y"
-      },
-      {
-        "played_at": "2026-10-02T23:38:20.784Z",
-        "id": "73ck4TGQSxatW45NG0GpVs",
-        "title": "Get There",
-        "artist": "Westwood, pryme!",
-        "primary_artist": "Westwood",
-        "duration_ms": 199700,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
-      },
-      {
-        "played_at": "2026-10-02T23:30:09.075Z",
-        "id": "6aE1kHca8lxdIDMgZwAwfJ",
-        "title": "Way Back",
-        "artist": "Skrillex, PinkPantheress, Trippie Redd",
-        "primary_artist": "Skrillex",
-        "duration_ms": 119314,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27394547288722dc25aac3b9ddc",
-        "url": "https://open.spotify.com/track/6aE1kHca8lxdIDMgZwAwfJ"
-      },
-      {
-        "played_at": "2026-10-02T23:30:08.581Z",
-        "id": "0gFEuAklflWLmM4nuWkKtN",
-        "title": "love hurts",
-        "artist": "ilykimchi, Niles",
-        "primary_artist": "ilykimchi",
-        "duration_ms": 140545,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8c9a2a253adaf266e89b01",
-        "url": "https://open.spotify.com/track/0gFEuAklflWLmM4nuWkKtN"
-      },
-      {
-        "played_at": "2026-10-02T23:27:56.378Z",
-        "id": "67r7ZHxVxONN9ZQk05AQVL",
-        "title": "Do You Miss Me?",
-        "artist": "PinkPantheress",
-        "primary_artist": "PinkPantheress",
-        "duration_ms": 128853,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27358b281017db489e9263b6cde",
-        "url": "https://open.spotify.com/track/67r7ZHxVxONN9ZQk05AQVL"
-      },
-      {
-        "played_at": "2026-10-02T23:25:47.036Z",
-        "id": "2w5Dbp9Y9LDbsMlfArcL9w",
-        "title": "foolish",
-        "artist": "ilykimchi",
-        "primary_artist": "ilykimchi",
-        "duration_ms": 172291,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2737573441b154bb073f9740299",
-        "url": "https://open.spotify.com/track/2w5Dbp9Y9LDbsMlfArcL9w"
-      },
-      {
-        "played_at": "2026-10-02T23:22:25.981Z",
-        "id": "1DwscornXpj8fmOmYVlqZt",
-        "title": "Stateside + Zara Larsson",
-        "artist": "PinkPantheress, Zara Larsson",
-        "primary_artist": "PinkPantheress",
-        "duration_ms": 184761,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273684ecc5bc1b724d0106ad694",
-        "url": "https://open.spotify.com/track/1DwscornXpj8fmOmYVlqZt"
-      },
-      {
-        "played_at": "2026-10-02T23:13:00.906Z",
-        "id": "3sN4o2FrMLFR0nDEkjLDIy",
-        "title": "side",
-        "artist": "ilykimchi",
-        "primary_artist": "ilykimchi",
-        "duration_ms": 117200,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8c9a2a253adaf266e89b01",
-        "url": "https://open.spotify.com/track/3sN4o2FrMLFR0nDEkjLDIy"
-      },
-      {
-        "played_at": "2026-10-02T23:09:28.266Z",
-        "id": "759azhbIMyf61kmUCfg6TK",
-        "title": "warm hole",
-        "artist": "ilykimchi",
-        "primary_artist": "ilykimchi",
-        "duration_ms": 137557,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27356ba832535abe30d2ed5e9f2",
-        "url": "https://open.spotify.com/track/759azhbIMyf61kmUCfg6TK"
-      },
-      {
-        "played_at": "2026-10-02T23:01:41.450Z",
-        "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
-        "title": "poster boy",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 121089,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
-        "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
-      },
-      {
-        "played_at": "2026-10-02T22:52:12.390Z",
-        "id": "1y4eb6hmAvsqlDOl3fx9kk",
-        "title": "Hot N Cold",
-        "artist": "Katy Perry",
-        "primary_artist": "Katy Perry",
-        "duration_ms": 220226,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273cd3978ebe35d93a07249b97f",
-        "url": "https://open.spotify.com/track/1y4eb6hmAvsqlDOl3fx9kk"
-      },
-      {
-        "played_at": "2026-10-02T22:46:16.415Z",
-        "id": "1a4RUUKHH1xkDq0hbuWKhw",
-        "title": "zehnvonzehn",
-        "artist": "franz1",
-        "primary_artist": "franz1",
-        "duration_ms": 120098,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273fab5e95f2045271a74e12f51",
-        "url": "https://open.spotify.com/track/1a4RUUKHH1xkDq0hbuWKhw"
       }
     ]
   }
