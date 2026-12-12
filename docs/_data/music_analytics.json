@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -225,7 +225,7 @@
       "name": "cloud",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/0kVBGAMtUIeJQat1V7a861",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
       "total_tracks": 19,
       "sampled_tracks": 19,
       "sample_coverage_pct": 100.0,
@@ -16929,16 +16929,16 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 122.2,
-    "distinct_tracks": 760,
-    "distinct_artists": 368,
+    "distinct_tracks": 759,
+    "distinct_artists": 367,
     "history_start": "2026-10-05",
     "history_end": "2026-12-12",
-    "last_played_at": "2026-12-12T02:12:46.624Z",
+    "last_played_at": "2026-12-12T05:49:04.583Z",
     "hour_bins": [
       {
         "hour": 0,
         "label": "12 AM",
-        "plays": 2,
+        "plays": 3,
         "height_pct": 1
       },
       {
@@ -17052,8 +17052,8 @@
       {
         "hour": 19,
         "label": "7 PM",
-        "plays": 223,
-        "height_pct": 81
+        "plays": 222,
+        "height_pct": 80
       },
       {
         "hour": 20,
@@ -17083,8 +17083,8 @@
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 461,
-        "width_pct": 97
+        "plays": 460,
+        "width_pct": 96
       },
       {
         "label": "Tue",
@@ -17108,7 +17108,7 @@
       },
       {
         "label": "Sat",
-        "plays": 238,
+        "plays": 239,
         "width_pct": 50
       },
       {
@@ -18134,6 +18134,16 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-12T05:49:04.583Z",
+        "id": "7GTLTEd8bADirnGxkFJ2rT",
+        "title": "Diamonds",
+        "artist": "Johnny 2 Phones, Hunna G",
+        "primary_artist": "Johnny 2 Phones",
+        "duration_ms": 152215,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273a9a9afdd6e76706ae9e0ef1a",
+        "url": "https://open.spotify.com/track/7GTLTEd8bADirnGxkFJ2rT"
+      },
       {
         "played_at": "2026-12-12T02:12:46.624Z",
         "id": "3SgitaYipGGrtT5LMPRadb",
@@ -43123,16 +43133,6 @@
         "duration_ms": 134308,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27386c8cd0e15776fa1e18715ec",
         "url": "https://open.spotify.com/track/6paXxvEqAIa38FfPY2vuWB"
-      },
-      {
-        "played_at": "2026-10-05T23:25:18.980Z",
-        "id": "6lYalxpvPobZsbq3YdcxvB",
-        "title": "Don't Say It's Nothing",
-        "artist": "Riovaz",
-        "primary_artist": "Riovaz",
-        "duration_ms": 183440,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738cebcc6d1562ad28bd44d503",
-        "url": "https://open.spotify.com/track/6lYalxpvPobZsbq3YdcxvB"
       }
     ]
   }
