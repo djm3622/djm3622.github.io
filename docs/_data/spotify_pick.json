@@ -1,29 +1,30 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "1LmRGDRZzF0xsVaRezQTBn",
-    "name": "this u?",
-    "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
-    "description": "A 66-track mix spanning 27 artists, led by Playboi Carti, Lil Uzi Vert, and Travis Scott."
+    "id": "27edqSuOsVHom5TGPrtpy7",
+    "name": "flamed",
+    "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+    "description": "A 50-track mix spanning 56 artists, led by Chief Keef, Kodak Black, and Lil Yachty."
   },
   "track": {
-    "id": "1KzNsOkpQthVwpCJrADJEQ",
-    "name": "dothatshit!",
+    "id": "2EgB4n6XyBsuNUbuarr4eG",
+    "name": "New Freezer (feat. Kendrick Lamar)",
     "artists": [
-      "Playboi Carti"
+      "Rich The Kid",
+      "Kendrick Lamar"
     ],
-    "artist_label": "Playboi Carti",
-    "url": "https://open.spotify.com/track/1KzNsOkpQthVwpCJrADJEQ",
-    "embed_url": "https://open.spotify.com/embed/track/1KzNsOkpQthVwpCJrADJEQ?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
+    "artist_label": "Rich The Kid, Kendrick Lamar",
+    "url": "https://open.spotify.com/track/2EgB4n6XyBsuNUbuarr4eG",
+    "embed_url": "https://open.spotify.com/embed/track/2EgB4n6XyBsuNUbuarr4eG?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b27364353426de6dfe0206f6d1d3",
     "album": {
-      "id": "4rJgzzfFHAVFhCSt2P4I3j",
-      "name": "Playboi Carti",
-      "url": "https://open.spotify.com/album/4rJgzzfFHAVFhCSt2P4I3j"
+      "id": "1Hno6CtKbaFNAEPjRHDrc6",
+      "name": "The World Is Yours",
+      "url": "https://open.spotify.com/album/1Hno6CtKbaFNAEPjRHDrc6"
     }
   }
 }
