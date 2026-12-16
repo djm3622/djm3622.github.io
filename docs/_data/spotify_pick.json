@@ -1,29 +1,30 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "1BXO1VOQIBiYkHtGtopfwS",
-    "name": "yeatpilled",
-    "url": "https://open.spotify.com/playlist/1BXO1VOQIBiYkHtGtopfwS",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
-    "description": "A 87-track mix spanning 24 artists, led by Yeat, alyx, and prodbysky."
+    "id": "4gzEOrF8mCDu96BCLdwDya",
+    "name": "92.3",
+    "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+    "description": "A 115-track mix spanning 90 artists, led by Rihanna, Pitbull, and Britney Spears."
   },
   "track": {
-    "id": "07LFoIoQpbYt3Iu6RAt7Lj",
-    "name": "Lying 4 fun",
+    "id": "2iJuuzV8P9Yz0VSurttIV5",
+    "name": "Scream & Shout",
     "artists": [
-      "Yeat"
+      "will.i.am",
+      "Britney Spears"
     ],
-    "artist_label": "Yeat",
-    "url": "https://open.spotify.com/track/07LFoIoQpbYt3Iu6RAt7Lj",
-    "embed_url": "https://open.spotify.com/embed/track/07LFoIoQpbYt3Iu6RAt7Lj?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273b20fdc3ee4c262693cfdf005",
+    "artist_label": "will.i.am, Britney Spears",
+    "url": "https://open.spotify.com/track/2iJuuzV8P9Yz0VSurttIV5",
+    "embed_url": "https://open.spotify.com/embed/track/2iJuuzV8P9Yz0VSurttIV5?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273e6082141bd7c86ae9f11ea26",
     "album": {
-      "id": "1x55Z0fYARLdeJVjG2UESs",
-      "name": "Up 2 M\u00eb",
-      "url": "https://open.spotify.com/album/1x55Z0fYARLdeJVjG2UESs"
+      "id": "6edYDxspt9uQj21mbAfFIb",
+      "name": "#willpower",
+      "url": "https://open.spotify.com/album/6edYDxspt9uQj21mbAfFIb"
     }
   }
 }
