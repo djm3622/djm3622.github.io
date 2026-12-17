@@ -1,30 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "4gzEOrF8mCDu96BCLdwDya",
-    "name": "92.3",
-    "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
-    "description": "A 115-track mix spanning 90 artists, led by Rihanna, Pitbull, and Britney Spears."
+    "id": "1ulWy0m2PhTsQvCQi3o4Fu",
+    "name": "lucio",
+    "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+    "description": "A 36-track mix spanning 24 artists, led by Limp Bizkit, Pierce The Veil, and Breaking Benjamin."
   },
   "track": {
-    "id": "2iJuuzV8P9Yz0VSurttIV5",
-    "name": "Scream & Shout",
+    "id": "635K4hTo5J8d7q8qhfcTMH",
+    "name": "The Boy Who Could Fly",
     "artists": [
-      "will.i.am",
-      "Britney Spears"
+      "Pierce The Veil"
     ],
-    "artist_label": "will.i.am, Britney Spears",
-    "url": "https://open.spotify.com/track/2iJuuzV8P9Yz0VSurttIV5",
-    "embed_url": "https://open.spotify.com/embed/track/2iJuuzV8P9Yz0VSurttIV5?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273e6082141bd7c86ae9f11ea26",
+    "artist_label": "Pierce The Veil",
+    "url": "https://open.spotify.com/track/635K4hTo5J8d7q8qhfcTMH",
+    "embed_url": "https://open.spotify.com/embed/track/635K4hTo5J8d7q8qhfcTMH?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2735eae69bbe37d5f382155e387",
     "album": {
-      "id": "6edYDxspt9uQj21mbAfFIb",
-      "name": "#willpower",
-      "url": "https://open.spotify.com/album/6edYDxspt9uQj21mbAfFIb"
+      "id": "01dcOm8Whefyve6zChrq9Q",
+      "name": "Selfish Machines",
+      "url": "https://open.spotify.com/album/01dcOm8Whefyve6zChrq9Q"
     }
   }
 }
