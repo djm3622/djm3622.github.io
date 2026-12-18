@@ -1,29 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "1ulWy0m2PhTsQvCQi3o4Fu",
-    "name": "lucio",
-    "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
-    "description": "A 36-track mix spanning 24 artists, led by Limp Bizkit, Pierce The Veil, and Breaking Benjamin."
+    "id": "1LmRGDRZzF0xsVaRezQTBn",
+    "name": "this u?",
+    "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+    "description": "A 66-track mix spanning 27 artists, led by Playboi Carti, Lil Uzi Vert, and Travis Scott."
   },
   "track": {
-    "id": "635K4hTo5J8d7q8qhfcTMH",
-    "name": "The Boy Who Could Fly",
+    "id": "2lLG56qpLP3UbcLuzMvkWX",
+    "name": "Stop Breathing",
     "artists": [
-      "Pierce The Veil"
+      "Playboi Carti"
     ],
-    "artist_label": "Pierce The Veil",
-    "url": "https://open.spotify.com/track/635K4hTo5J8d7q8qhfcTMH",
-    "embed_url": "https://open.spotify.com/embed/track/635K4hTo5J8d7q8qhfcTMH?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b2735eae69bbe37d5f382155e387",
+    "artist_label": "Playboi Carti",
+    "url": "https://open.spotify.com/track/2lLG56qpLP3UbcLuzMvkWX",
+    "embed_url": "https://open.spotify.com/embed/track/2lLG56qpLP3UbcLuzMvkWX?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
     "album": {
-      "id": "01dcOm8Whefyve6zChrq9Q",
-      "name": "Selfish Machines",
-      "url": "https://open.spotify.com/album/01dcOm8Whefyve6zChrq9Q"
+      "id": "2QRedhP5RmKJiJ1i8VgDGR",
+      "name": "Whole Lotta Red",
+      "url": "https://open.spotify.com/album/2QRedhP5RmKJiJ1i8VgDGR"
     }
   }
 }
