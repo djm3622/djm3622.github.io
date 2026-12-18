@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -45,7 +45,7 @@
       "name": "zeke",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
       "total_tracks": 110,
       "sampled_tracks": 110,
       "sample_coverage_pct": 100.0,
@@ -135,7 +135,7 @@
       "name": "yeatpilled",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1BXO1VOQIBiYkHtGtopfwS",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
       "total_tracks": 87,
       "sampled_tracks": 87,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -225,7 +225,7 @@
       "name": "cloud",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/0kVBGAMtUIeJQat1V7a861",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
       "total_tracks": 19,
       "sampled_tracks": 19,
       "sample_coverage_pct": 100.0,
@@ -5551,7 +5551,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
       "playcount": null,
-      "recent_play_count": 30
+      "recent_play_count": 28
     },
     {
       "id": "3CLSHJv5aUROAN2vfOyCOh",
@@ -10339,7 +10339,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27356d5fb0cc9cec001d8ae0c8c",
       "playcount": null,
-      "recent_play_count": 2
+      "recent_play_count": 1
     },
     {
       "id": "1DziuflrIwzTstxAspwwNl",
@@ -16928,12 +16928,12 @@
     "enabled": true,
     "history_days": 90,
     "captured_plays": 2500,
-    "captured_hours": 121.2,
+    "captured_hours": 121.1,
     "distinct_tracks": 717,
     "distinct_artists": 351,
     "history_start": "2026-10-09",
     "history_end": "2026-12-18",
-    "last_played_at": "2026-12-18T01:16:15.615Z",
+    "last_played_at": "2026-12-18T13:26:31.377Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16986,8 +16986,8 @@
       {
         "hour": 8,
         "label": "8 AM",
-        "plays": 33,
-        "height_pct": 12
+        "plays": 38,
+        "height_pct": 13
       },
       {
         "hour": 9,
@@ -17058,8 +17058,8 @@
       {
         "hour": 20,
         "label": "8 PM",
-        "plays": 80,
-        "height_pct": 28
+        "plays": 81,
+        "height_pct": 29
       },
       {
         "hour": 21,
@@ -17070,8 +17070,8 @@
       {
         "hour": 22,
         "label": "10 PM",
-        "plays": 17,
-        "height_pct": 6
+        "plays": 11,
+        "height_pct": 4
       },
       {
         "hour": 23,
@@ -17098,13 +17098,13 @@
       },
       {
         "label": "Thu",
-        "plays": 374,
-        "width_pct": 79
+        "plays": 369,
+        "width_pct": 78
       },
       {
         "label": "Fri",
-        "plays": 298,
-        "width_pct": 63
+        "plays": 303,
+        "width_pct": 64
       },
       {
         "label": "Sat",
@@ -17214,7 +17214,7 @@
       },
       {
         "name": "MKTO",
-        "plays": 65
+        "plays": 63
       }
     ],
     "top_tracks": {
@@ -18134,6 +18134,66 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-18T13:26:31.377Z",
+        "id": "4F6YLjakjqWFTgC5qfEwPQ",
+        "title": "Screw Juice",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 179464,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/4F6YLjakjqWFTgC5qfEwPQ"
+      },
+      {
+        "played_at": "2026-12-18T13:14:14.438Z",
+        "id": "2SVx3uds6jTWALFxevIWMA",
+        "title": "I Want It",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 173113,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/2SVx3uds6jTWALFxevIWMA"
+      },
+      {
+        "played_at": "2026-12-18T13:11:20.786Z",
+        "id": "0axBgt9y0GvMCLuRl2xBKG",
+        "title": "1400 / 999 Freestyle (feat. Juice WRLD)",
+        "artist": "Trippie Redd, Juice WRLD",
+        "primary_artist": "Trippie Redd",
+        "duration_ms": 175954,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273048720225cecc2f638987a39",
+        "url": "https://open.spotify.com/track/0axBgt9y0GvMCLuRl2xBKG"
+      },
+      {
+        "played_at": "2026-12-18T13:08:24.286Z",
+        "id": "1goNZsIE8w3NQOzlP40veh",
+        "title": "Make Believe",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 142025,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/1goNZsIE8w3NQOzlP40veh"
+      },
+      {
+        "played_at": "2026-12-18T13:02:54.417Z",
+        "id": "6kUS0ZagdQj7HdB2VNJObe",
+        "title": "Bad Habits",
+        "artist": "Lil Mosey",
+        "primary_artist": "Lil Mosey",
+        "duration_ms": 138629,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273bc631706a5c83499538e601e",
+        "url": "https://open.spotify.com/track/6kUS0ZagdQj7HdB2VNJObe"
+      },
+      {
+        "played_at": "2026-12-18T01:18:37.947Z",
+        "id": "0BwNCH6lqO3Ps529Hglags",
+        "title": "OBSESSION",
+        "artist": "Moors",
+        "primary_artist": "Moors",
+        "duration_ms": 153604,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738715624d051e512178535419",
+        "url": "https://open.spotify.com/track/0BwNCH6lqO3Ps529Hglags"
+      },
       {
         "played_at": "2026-12-18T01:16:15.615Z",
         "id": "73ck4TGQSxatW45NG0GpVs",
@@ -43073,66 +43133,6 @@
         "duration_ms": 236693,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273f7bfc1a13e585524bcd3d376",
         "url": "https://open.spotify.com/track/6AdLyvisRKHLAwARaZMGr6"
-      },
-      {
-        "played_at": "2026-10-09T02:30:10.091Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-09T02:27:14.158Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-09T02:23:41.069Z",
-        "id": "2NniAhAtkRACaMeYt48xlD",
-        "title": "50 Ways to Say Goodbye",
-        "artist": "Train",
-        "primary_artist": "Train",
-        "duration_ms": 247946,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273bde344cc54eedc35050f4c61",
-        "url": "https://open.spotify.com/track/2NniAhAtkRACaMeYt48xlD"
-      },
-      {
-        "played_at": "2026-10-09T02:19:32.622Z",
-        "id": "6epn3r7S14KUqlReYr77hA",
-        "title": "Baby",
-        "artist": "Justin Bieber, Ludacris",
-        "primary_artist": "Justin Bieber",
-        "duration_ms": 214240,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
-        "url": "https://open.spotify.com/track/6epn3r7S14KUqlReYr77hA"
-      },
-      {
-        "played_at": "2026-10-09T02:15:57.887Z",
-        "id": "4rHZZAmHpZrA3iH5zx8frV",
-        "title": "Mirrors",
-        "artist": "Justin Timberlake",
-        "primary_artist": "Justin Timberlake",
-        "duration_ms": 485598,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27356d5fb0cc9cec001d8ae0c8c",
-        "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV"
-      },
-      {
-        "played_at": "2026-10-09T02:07:51.772Z",
-        "id": "6KBYk8OFtod7brGuZ3Y67q",
-        "title": "Misery",
-        "artist": "Maroon 5",
-        "primary_artist": "Maroon 5",
-        "duration_ms": 216200,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27386498c6e8ee965fa665a9c3d",
-        "url": "https://open.spotify.com/track/6KBYk8OFtod7brGuZ3Y67q"
       }
     ]
   }
