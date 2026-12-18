@@ -45,7 +45,7 @@
       "name": "zeke",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
       "total_tracks": 110,
       "sampled_tracks": 110,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -225,7 +225,7 @@
       "name": "cloud",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/0kVBGAMtUIeJQat1V7a861",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
       "total_tracks": 19,
       "sampled_tracks": 19,
       "sample_coverage_pct": 100.0,
@@ -16928,12 +16928,12 @@
     "enabled": true,
     "history_days": 90,
     "captured_plays": 2500,
-    "captured_hours": 121.3,
-    "distinct_tracks": 718,
-    "distinct_artists": 352,
+    "captured_hours": 121.2,
+    "distinct_tracks": 717,
+    "distinct_artists": 351,
     "history_start": "2026-10-09",
-    "history_end": "2026-12-17",
-    "last_played_at": "2026-12-17T18:26:57.326Z",
+    "history_end": "2026-12-18",
+    "last_played_at": "2026-12-18T01:16:15.615Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -17016,7 +17016,7 @@
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 260,
+        "plays": 261,
         "height_pct": 92
       },
       {
@@ -17058,19 +17058,19 @@
       {
         "hour": 20,
         "label": "8 PM",
-        "plays": 79,
+        "plays": 80,
         "height_pct": 28
       },
       {
         "hour": 21,
         "label": "9 PM",
-        "plays": 18,
+        "plays": 17,
         "height_pct": 6
       },
       {
         "hour": 22,
         "label": "10 PM",
-        "plays": 18,
+        "plays": 17,
         "height_pct": 6
       },
       {
@@ -17190,7 +17190,7 @@
       },
       {
         "name": "Westwood",
-        "plays": 133
+        "plays": 135
       },
       {
         "name": "The Kid LAROI",
@@ -17269,11 +17269,11 @@
         },
         {
           "rank": 7,
-          "id": "5q8zJJrGLOYlYY2Sfuncjg",
-          "name": "TURNING LOVE",
-          "artist": "TWXNY, INNXCENCE",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b27361bd629b503beae7ca55a72e",
-          "url": "https://open.spotify.com/track/5q8zJJrGLOYlYY2Sfuncjg"
+          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
+          "name": "1",
+          "artist": "nate sib",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
+          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
         },
         {
           "rank": 8,
@@ -17285,19 +17285,19 @@
         },
         {
           "rank": 9,
-          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
-          "name": "1",
-          "artist": "nate sib",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
-          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
-        },
-        {
-          "rank": 10,
           "id": "6PwjJ58I4t7Mae9xfZ9l9v",
           "name": "Somebody Told Me",
           "artist": "The Killers",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
           "url": "https://open.spotify.com/track/6PwjJ58I4t7Mae9xfZ9l9v"
+        },
+        {
+          "rank": 10,
+          "id": "5q8zJJrGLOYlYY2Sfuncjg",
+          "name": "TURNING LOVE",
+          "artist": "TWXNY, INNXCENCE",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b27361bd629b503beae7ca55a72e",
+          "url": "https://open.spotify.com/track/5q8zJJrGLOYlYY2Sfuncjg"
         },
         {
           "rank": 11,
@@ -17333,14 +17333,6 @@
         },
         {
           "rank": 15,
-          "id": "5T7UhtBULDYnU6AoPyAdg7",
-          "name": "Overtime",
-          "artist": "Westwood",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-          "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
-        },
-        {
-          "rank": 16,
           "id": "4lH5L59hPQGr05aJyb2Q2E",
           "name": "GO (feat. Juice WRLD)",
           "artist": "The Kid LAROI, Juice WRLD",
@@ -17348,23 +17340,15 @@
           "url": "https://open.spotify.com/track/4lH5L59hPQGr05aJyb2Q2E"
         },
         {
-          "rank": 17,
-          "id": "3r62Q78rAMZHEuLbm1nKs2",
-          "name": "Crying Alive",
+          "rank": 16,
+          "id": "5T7UhtBULDYnU6AoPyAdg7",
+          "name": "Overtime",
           "artist": "Westwood",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2735b069cbe111574138718a2a3",
-          "url": "https://open.spotify.com/track/3r62Q78rAMZHEuLbm1nKs2"
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+          "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
         },
         {
-          "rank": 18,
-          "id": "5u0eNAp8riUKygaLJTe5YB",
-          "name": "nerve",
-          "artist": "2hollis",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-          "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB"
-        },
-        {
-          "rank": 19,
+          "rank": 17,
           "id": "6M5pKs5K6WFoxsmME6uIVp",
           "name": "teenage soldier",
           "artist": "2hollis",
@@ -17372,12 +17356,28 @@
           "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
         },
         {
-          "rank": 20,
+          "rank": 18,
+          "id": "3r62Q78rAMZHEuLbm1nKs2",
+          "name": "Crying Alive",
+          "artist": "Westwood",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2735b069cbe111574138718a2a3",
+          "url": "https://open.spotify.com/track/3r62Q78rAMZHEuLbm1nKs2"
+        },
+        {
+          "rank": 19,
           "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
           "name": "hold on",
           "artist": "nate sib",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
           "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
+        },
+        {
+          "rank": 20,
+          "id": "6OWWZtNQORY1McaZmOrwhc",
+          "name": "GO!",
+          "artist": "CORTIS",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2734b56a34b0c2b3798fd46f855",
+          "url": "https://open.spotify.com/track/6OWWZtNQORY1McaZmOrwhc"
         }
       ],
       "six_months": [
@@ -18134,6 +18134,26 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-18T01:16:15.615Z",
+        "id": "73ck4TGQSxatW45NG0GpVs",
+        "title": "Get There",
+        "artist": "Westwood, pryme!",
+        "primary_artist": "Westwood",
+        "duration_ms": 199700,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+        "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
+      },
+      {
+        "played_at": "2026-12-17T18:45:45.459Z",
+        "id": "73ck4TGQSxatW45NG0GpVs",
+        "title": "Get There",
+        "artist": "Westwood, pryme!",
+        "primary_artist": "Westwood",
+        "duration_ms": 199700,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+        "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
+      },
       {
         "played_at": "2026-12-17T18:26:57.326Z",
         "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
@@ -43113,26 +43133,6 @@
         "duration_ms": 216200,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27386498c6e8ee965fa665a9c3d",
         "url": "https://open.spotify.com/track/6KBYk8OFtod7brGuZ3Y67q"
-      },
-      {
-        "played_at": "2026-10-09T02:04:15.054Z",
-        "id": "3rDFqo8yv93PtTmdOYOPzX",
-        "title": "Tonight (I'm Fuckin' You)",
-        "artist": "Enrique Iglesias, Ludacris, DJ Frank E",
-        "primary_artist": "Enrique Iglesias",
-        "duration_ms": 231653,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273012d60d5c6f5e419f5ace62a",
-        "url": "https://open.spotify.com/track/3rDFqo8yv93PtTmdOYOPzX"
-      },
-      {
-        "played_at": "2026-10-09T01:32:52.112Z",
-        "id": "2Fs18NaCDuluPG1DHGw1XG",
-        "title": "Life is a Highway",
-        "artist": "Rascal Flatts",
-        "primary_artist": "Rascal Flatts",
-        "duration_ms": 276320,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273aa6b03f85a0f2cb16e88ec0c",
-        "url": "https://open.spotify.com/track/2Fs18NaCDuluPG1DHGw1XG"
       }
     ]
   }
