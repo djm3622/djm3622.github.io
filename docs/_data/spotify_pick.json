@@ -1,29 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "1LmRGDRZzF0xsVaRezQTBn",
-    "name": "this u?",
-    "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
-    "description": "A 66-track mix spanning 27 artists, led by Playboi Carti, Lil Uzi Vert, and Travis Scott."
+    "id": "6NDe4f42HlR8RJVhXn1ZCH",
+    "name": "he on something",
+    "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+    "description": "A 25-track mix spanning 10 artists, led by Lil Uzi Vert, Pharrell Williams, and Oh Wonder."
   },
   "track": {
-    "id": "2lLG56qpLP3UbcLuzMvkWX",
-    "name": "Stop Breathing",
+    "id": "0B8QzDH7YWih85V5SEMnyJ",
+    "name": "Money Longer",
     "artists": [
-      "Playboi Carti"
+      "Lil Uzi Vert"
     ],
-    "artist_label": "Playboi Carti",
-    "url": "https://open.spotify.com/track/2lLG56qpLP3UbcLuzMvkWX",
-    "embed_url": "https://open.spotify.com/embed/track/2lLG56qpLP3UbcLuzMvkWX?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
+    "artist_label": "Lil Uzi Vert",
+    "url": "https://open.spotify.com/track/0B8QzDH7YWih85V5SEMnyJ",
+    "embed_url": "https://open.spotify.com/embed/track/0B8QzDH7YWih85V5SEMnyJ?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273fc3a56b8b1c442030716c98b",
     "album": {
-      "id": "2QRedhP5RmKJiJ1i8VgDGR",
-      "name": "Whole Lotta Red",
-      "url": "https://open.spotify.com/album/2QRedhP5RmKJiJ1i8VgDGR"
+      "id": "7mgdTKTCdfnLoa1HXHvLYM",
+      "name": "Lil Uzi Vert vs. The World",
+      "url": "https://open.spotify.com/album/7mgdTKTCdfnLoa1HXHvLYM"
     }
   }
 }
