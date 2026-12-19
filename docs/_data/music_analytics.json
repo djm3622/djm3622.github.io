@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -117,7 +117,7 @@
       "name": "lucio",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
       "total_tracks": 36,
       "sampled_tracks": 36,
       "sample_coverage_pct": 100.0,
@@ -153,7 +153,7 @@
       "name": "calm luh",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7p4fxMRZCuY6ZtNeu99vbK",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
       "total_tracks": 37,
       "sampled_tracks": 37,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -225,7 +225,7 @@
       "name": "cloud",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/0kVBGAMtUIeJQat1V7a861",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
       "total_tracks": 19,
       "sampled_tracks": 19,
       "sample_coverage_pct": 100.0,
@@ -16929,11 +16929,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 120.9,
-    "distinct_tracks": 712,
+    "distinct_tracks": 706,
     "distinct_artists": 350,
     "history_start": "2026-10-10",
     "history_end": "2026-12-19",
-    "last_played_at": "2026-12-19T13:09:52.124Z",
+    "last_played_at": "2026-12-19T16:02:34.890Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16986,8 +16986,8 @@
       {
         "hour": 8,
         "label": "8 AM",
-        "plays": 40,
-        "height_pct": 14
+        "plays": 43,
+        "height_pct": 15
       },
       {
         "hour": 9,
@@ -16998,13 +16998,13 @@
       {
         "hour": 10,
         "label": "10 AM",
-        "plays": 167,
-        "height_pct": 59
+        "plays": 169,
+        "height_pct": 60
       },
       {
         "hour": 11,
         "label": "11 AM",
-        "plays": 212,
+        "plays": 213,
         "height_pct": 75
       },
       {
@@ -17034,14 +17034,14 @@
       {
         "hour": 16,
         "label": "4 PM",
-        "plays": 234,
-        "height_pct": 82
+        "plays": 231,
+        "height_pct": 81
       },
       {
         "hour": 17,
         "label": "5 PM",
-        "plays": 158,
-        "height_pct": 56
+        "plays": 155,
+        "height_pct": 55
       },
       {
         "hour": 18,
@@ -17186,7 +17186,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 514
+        "plays": 520
       },
       {
         "name": "Westwood",
@@ -18134,6 +18134,66 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-19T16:02:34.890Z",
+        "id": "59Aq073IvY2zYwG52RhbiF",
+        "title": "PLASTER",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 260281,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/59Aq073IvY2zYwG52RhbiF"
+      },
+      {
+        "played_at": "2026-12-19T15:41:11.979Z",
+        "id": "2qZqDXzp4QtFLrRjuHAbaS",
+        "title": "2 u",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 149181,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/2qZqDXzp4QtFLrRjuHAbaS"
+      },
+      {
+        "played_at": "2026-12-19T15:37:46.003Z",
+        "id": "7mABPLrORWP8aPNS2avdyV",
+        "title": "fame runner",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 217262,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/7mABPLrORWP8aPNS2avdyV"
+      },
+      {
+        "played_at": "2026-12-19T13:20:28.430Z",
+        "id": "7mABPLrORWP8aPNS2avdyV",
+        "title": "fame runner",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 217262,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/7mABPLrORWP8aPNS2avdyV"
+      },
+      {
+        "played_at": "2026-12-19T13:18:33.505Z",
+        "id": "2qZqDXzp4QtFLrRjuHAbaS",
+        "title": "2 u",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 149181,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/2qZqDXzp4QtFLrRjuHAbaS"
+      },
+      {
+        "played_at": "2026-12-19T13:16:04.279Z",
+        "id": "7mABPLrORWP8aPNS2avdyV",
+        "title": "fame runner",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 217262,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/7mABPLrORWP8aPNS2avdyV"
+      },
       {
         "played_at": "2026-12-19T13:09:52.124Z",
         "id": "7mABPLrORWP8aPNS2avdyV",
@@ -43073,66 +43133,6 @@
         "duration_ms": 253920,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273721b28526ac2d721c6f9ec5e",
         "url": "https://open.spotify.com/track/0Q7ykH3vqq60US9jOhxLRs"
-      },
-      {
-        "played_at": "2026-10-10T21:05:48.504Z",
-        "id": "4VFOFNwJzCPqvWopVHgXHg",
-        "title": "Simple Things",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 183920,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273b3af6b52adf703b7ce10b584",
-        "url": "https://open.spotify.com/track/4VFOFNwJzCPqvWopVHgXHg"
-      },
-      {
-        "played_at": "2026-10-10T21:02:44.071Z",
-        "id": "0LIFRHemK9IHQIHa2XDkSJ",
-        "title": "Party With My Friends",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 153324,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2732af17824e97207dc288501c3",
-        "url": "https://open.spotify.com/track/0LIFRHemK9IHQIHa2XDkSJ"
-      },
-      {
-        "played_at": "2026-10-10T21:00:10.272Z",
-        "id": "2fYIRisbhTTuOaUT20Vrub",
-        "title": "Consider Me Yours",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 186434,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273bbcf576b815aeea050971385",
-        "url": "https://open.spotify.com/track/2fYIRisbhTTuOaUT20Vrub"
-      },
-      {
-        "played_at": "2026-10-10T20:57:03.357Z",
-        "id": "5UtRpIn3CP97VYVTSoTUUi",
-        "title": "Afraid of the Dark",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 196026,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273acba4cdfd13828b5dc982249",
-        "url": "https://open.spotify.com/track/5UtRpIn3CP97VYVTSoTUUi"
-      },
-      {
-        "played_at": "2026-10-10T20:53:46.860Z",
-        "id": "3HaQpMqBJayRtw8fW62BUU",
-        "title": "Marry Those Eyes",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 178054,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2731db9b937de1a7677f82ad740",
-        "url": "https://open.spotify.com/track/3HaQpMqBJayRtw8fW62BUU"
-      },
-      {
-        "played_at": "2026-10-10T20:50:48.333Z",
-        "id": "3MO8BjfBXKGn3e3K9D0jix",
-        "title": "Hands off My Heart / Places You Go",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 359098,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273c2563029423b06a05f9026c7",
-        "url": "https://open.spotify.com/track/3MO8BjfBXKGn3e3K9D0jix"
       }
     ]
   }
