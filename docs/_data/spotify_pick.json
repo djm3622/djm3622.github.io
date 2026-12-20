@@ -1,29 +1,30 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "6NDe4f42HlR8RJVhXn1ZCH",
-    "name": "he on something",
-    "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
-    "description": "A 25-track mix spanning 10 artists, led by Lil Uzi Vert, Pharrell Williams, and Oh Wonder."
+    "id": "44j4M8lvi3YrO6Q1xzWZ6W",
+    "name": "johto",
+    "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+    "description": "A 12-track mix spanning 6 artists, led by Childish Gambino, Azealia Banks, and Jhen\u00e9 Aiko."
   },
   "track": {
-    "id": "0B8QzDH7YWih85V5SEMnyJ",
-    "name": "Money Longer",
+    "id": "3KJ9YerG9YWIK4xEgi4AM8",
+    "name": "II. Earth: The Oldest Computer (The Last Night)",
     "artists": [
-      "Lil Uzi Vert"
+      "Childish Gambino",
+      "Azealia Banks"
     ],
-    "artist_label": "Lil Uzi Vert",
-    "url": "https://open.spotify.com/track/0B8QzDH7YWih85V5SEMnyJ",
-    "embed_url": "https://open.spotify.com/embed/track/0B8QzDH7YWih85V5SEMnyJ?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273fc3a56b8b1c442030716c98b",
+    "artist_label": "Childish Gambino, Azealia Banks",
+    "url": "https://open.spotify.com/track/3KJ9YerG9YWIK4xEgi4AM8",
+    "embed_url": "https://open.spotify.com/embed/track/3KJ9YerG9YWIK4xEgi4AM8?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273fce23dadb51975ebf2e9d75c",
     "album": {
-      "id": "7mgdTKTCdfnLoa1HXHvLYM",
-      "name": "Lil Uzi Vert vs. The World",
-      "url": "https://open.spotify.com/album/7mgdTKTCdfnLoa1HXHvLYM"
+      "id": "4GNIhgEGXzWGAefgN5qjdU",
+      "name": "Because the Internet",
+      "url": "https://open.spotify.com/album/4GNIhgEGXzWGAefgN5qjdU"
     }
   }
 }
