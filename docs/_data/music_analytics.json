@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -45,7 +45,7 @@
       "name": "zeke",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
       "total_tracks": 110,
       "sampled_tracks": 110,
       "sample_coverage_pct": 100.0,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -5551,7 +5551,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
       "playcount": null,
-      "recent_play_count": 23
+      "recent_play_count": 22
     },
     {
       "id": "3CLSHJv5aUROAN2vfOyCOh",
@@ -9079,7 +9079,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
       "playcount": null,
-      "recent_play_count": 12
+      "recent_play_count": 11
     },
     {
       "id": "3gkiUzAUBH035zRHy7KyJg",
@@ -16929,11 +16929,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 121.0,
-    "distinct_tracks": 698,
+    "distinct_tracks": 696,
     "distinct_artists": 350,
-    "history_start": "2026-10-10",
+    "history_start": "2026-10-11",
     "history_end": "2026-12-20",
-    "last_played_at": "2026-12-20T13:27:02.434Z",
+    "last_played_at": "2026-12-20T17:36:55.303Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16999,55 +16999,55 @@
         "hour": 10,
         "label": "10 AM",
         "plays": 169,
-        "height_pct": 59
+        "height_pct": 60
       },
       {
         "hour": 11,
         "label": "11 AM",
-        "plays": 214,
-        "height_pct": 75
+        "plays": 219,
+        "height_pct": 77
       },
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 228,
-        "height_pct": 80
+        "plays": 231,
+        "height_pct": 82
       },
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 272,
-        "height_pct": 95
+        "plays": 267,
+        "height_pct": 94
       },
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 285,
+        "plays": 283,
         "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
         "plays": 232,
-        "height_pct": 81
+        "height_pct": 82
       },
       {
         "hour": 16,
         "label": "4 PM",
         "plays": 231,
-        "height_pct": 81
+        "height_pct": 82
       },
       {
         "hour": 17,
         "label": "5 PM",
-        "plays": 145,
+        "plays": 144,
         "height_pct": 51
       },
       {
         "hour": 18,
         "label": "6 PM",
         "plays": 269,
-        "height_pct": 94
+        "height_pct": 95
       },
       {
         "hour": 19,
@@ -17059,7 +17059,7 @@
         "hour": 20,
         "label": "8 PM",
         "plays": 81,
-        "height_pct": 28
+        "height_pct": 29
       },
       {
         "hour": 21,
@@ -17108,12 +17108,12 @@
       },
       {
         "label": "Sat",
-        "plays": 245,
+        "plays": 244,
         "width_pct": 52
       },
       {
         "label": "Sun",
-        "plays": 218,
+        "plays": 219,
         "width_pct": 46
       }
     ],
@@ -17186,7 +17186,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 527
+        "plays": 530
       },
       {
         "name": "Westwood",
@@ -17317,19 +17317,19 @@
         },
         {
           "rank": 13,
-          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
-          "name": "1",
-          "artist": "nate sib",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
-          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
-        },
-        {
-          "rank": 14,
           "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
           "name": "poster boy",
           "artist": "2hollis",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
           "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
+        },
+        {
+          "rank": 14,
+          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
+          "name": "1",
+          "artist": "nate sib",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
+          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
         },
         {
           "rank": 15,
@@ -18134,6 +18134,86 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-20T17:36:55.303Z",
+        "id": "3T06rGO2dVEntMvym0vpQu",
+        "title": "Empty",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 248431,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/3T06rGO2dVEntMvym0vpQu"
+      },
+      {
+        "played_at": "2026-12-20T17:25:19.703Z",
+        "id": "1YM6c2sxbf2Jacl9IFgn4I",
+        "title": "Titanic",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 176649,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/1YM6c2sxbf2Jacl9IFgn4I"
+      },
+      {
+        "played_at": "2026-12-20T17:20:49.632Z",
+        "id": "2WsuSYJNXGKXVYkHPnq2yp",
+        "title": "Ransom (with Juice WRLD) - Remix",
+        "artist": "Lil Tecca, Juice WRLD",
+        "primary_artist": "Lil Tecca",
+        "duration_ms": 171253,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273bd69bbde4aeee723d6d08058",
+        "url": "https://open.spotify.com/track/2WsuSYJNXGKXVYkHPnq2yp"
+      },
+      {
+        "played_at": "2026-12-20T16:59:53.257Z",
+        "id": "2WsuSYJNXGKXVYkHPnq2yp",
+        "title": "Ransom (with Juice WRLD) - Remix",
+        "artist": "Lil Tecca, Juice WRLD",
+        "primary_artist": "Lil Tecca",
+        "duration_ms": 171253,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273bd69bbde4aeee723d6d08058",
+        "url": "https://open.spotify.com/track/2WsuSYJNXGKXVYkHPnq2yp"
+      },
+      {
+        "played_at": "2026-12-20T16:57:04.030Z",
+        "id": "3oDkdAySo1VQQG0ptV7uwa",
+        "title": "Lean Wit Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 175755,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
+      },
+      {
+        "played_at": "2026-12-20T16:10:19.323Z",
+        "id": "2qZqDXzp4QtFLrRjuHAbaS",
+        "title": "2 u",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 149181,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/2qZqDXzp4QtFLrRjuHAbaS"
+      },
+      {
+        "played_at": "2026-12-20T16:10:16.513Z",
+        "id": "7mABPLrORWP8aPNS2avdyV",
+        "title": "fame runner",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 217262,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/7mABPLrORWP8aPNS2avdyV"
+      },
+      {
+        "played_at": "2026-12-20T16:06:38.601Z",
+        "id": "4ATdGhsuRfFIViwwP9WH52",
+        "title": "blackbirds",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 163441,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/4ATdGhsuRfFIViwwP9WH52"
+      },
       {
         "played_at": "2026-12-20T13:27:02.434Z",
         "id": "6kUS0ZagdQj7HdB2VNJObe",
@@ -43053,86 +43133,6 @@
         "duration_ms": 227226,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273acba4cdfd13828b5dc982249",
         "url": "https://open.spotify.com/track/3GQnWBLRh9GiaP34RlbTbK"
-      },
-      {
-        "played_at": "2026-10-11T18:03:43.248Z",
-        "id": "0ODnDY7JF3p1UIsp6izHZc",
-        "title": "How Can I Forget (Ryan Riback Remix)",
-        "artist": "MKTO, Ryan Riback",
-        "primary_artist": "MKTO",
-        "duration_ms": 162624,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273c162d6ca1233667d37402897",
-        "url": "https://open.spotify.com/track/0ODnDY7JF3p1UIsp6izHZc"
-      },
-      {
-        "played_at": "2026-10-11T18:01:00.153Z",
-        "id": "0nfS2TJUiMyHv0hBpcmmco",
-        "title": "Thank You",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 229880,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/0nfS2TJUiMyHv0hBpcmmco"
-      },
-      {
-        "played_at": "2026-10-11T17:57:09.805Z",
-        "id": "6TK8v3cAfA1XCy6nZ1JOMe",
-        "title": "How Can I Forget",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 177140,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27306aade79758b23457ddcd380",
-        "url": "https://open.spotify.com/track/6TK8v3cAfA1XCy6nZ1JOMe"
-      },
-      {
-        "played_at": "2026-10-11T17:54:12.172Z",
-        "id": "3JMAdPq5TUOKBGsTATjLEH",
-        "title": "American Dream",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 225746,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/3JMAdPq5TUOKBGsTATjLEH"
-      },
-      {
-        "played_at": "2026-10-11T17:50:25.962Z",
-        "id": "6AdLyvisRKHLAwARaZMGr6",
-        "title": "Take You There",
-        "artist": "Sean Kingston",
-        "primary_artist": "Sean Kingston",
-        "duration_ms": 236693,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7bfc1a13e585524bcd3d376",
-        "url": "https://open.spotify.com/track/6AdLyvisRKHLAwARaZMGr6"
-      },
-      {
-        "played_at": "2026-10-11T17:46:28.796Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-11T17:43:28.216Z",
-        "id": "6KBYk8OFtod7brGuZ3Y67q",
-        "title": "Misery",
-        "artist": "Maroon 5",
-        "primary_artist": "Maroon 5",
-        "duration_ms": 216200,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27386498c6e8ee965fa665a9c3d",
-        "url": "https://open.spotify.com/track/6KBYk8OFtod7brGuZ3Y67q"
-      },
-      {
-        "played_at": "2026-10-10T21:36:43.776Z",
-        "id": "234RqTZmnDTnxWlVciXHLD",
-        "title": "It's Not Over",
-        "artist": "Daughtry",
-        "primary_artist": "Daughtry",
-        "duration_ms": 215026,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
-        "url": "https://open.spotify.com/track/234RqTZmnDTnxWlVciXHLD"
       }
     ]
   }
