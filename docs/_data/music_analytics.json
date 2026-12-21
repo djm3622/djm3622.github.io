@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-20",
+  "generated_on": "2026-12-21",
   "methodology": {
     "source": "authenticated_spotify_api",
     "playlist_count": 13,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -135,7 +135,7 @@
       "name": "yeatpilled",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1BXO1VOQIBiYkHtGtopfwS",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
       "total_tracks": 87,
       "sampled_tracks": 87,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -5551,7 +5551,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
       "playcount": null,
-      "recent_play_count": 22
+      "recent_play_count": 21
     },
     {
       "id": "3CLSHJv5aUROAN2vfOyCOh",
@@ -16929,11 +16929,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 121.0,
-    "distinct_tracks": 696,
+    "distinct_tracks": 691,
     "distinct_artists": 350,
-    "history_start": "2026-10-11",
+    "history_start": "2026-10-12",
     "history_end": "2026-12-20",
-    "last_played_at": "2026-12-20T17:36:55.303Z",
+    "last_played_at": "2026-12-20T23:02:33.461Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16987,73 +16987,73 @@
         "hour": 8,
         "label": "8 AM",
         "plays": 46,
-        "height_pct": 16
+        "height_pct": 17
       },
       {
         "hour": 9,
         "label": "9 AM",
         "plays": 66,
-        "height_pct": 23
+        "height_pct": 24
       },
       {
         "hour": 10,
         "label": "10 AM",
         "plays": 169,
-        "height_pct": 60
+        "height_pct": 61
       },
       {
         "hour": 11,
         "label": "11 AM",
         "plays": 219,
-        "height_pct": 77
+        "height_pct": 79
       },
       {
         "hour": 12,
         "label": "12 PM",
         "plays": 231,
-        "height_pct": 82
+        "height_pct": 84
       },
       {
         "hour": 13,
         "label": "1 PM",
         "plays": 267,
-        "height_pct": 94
+        "height_pct": 97
       },
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 283,
+        "plays": 276,
         "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
         "plays": 232,
-        "height_pct": 82
+        "height_pct": 84
       },
       {
         "hour": 16,
         "label": "4 PM",
         "plays": 231,
-        "height_pct": 82
+        "height_pct": 84
       },
       {
         "hour": 17,
         "label": "5 PM",
-        "plays": 144,
-        "height_pct": 51
+        "plays": 149,
+        "height_pct": 54
       },
       {
         "hour": 18,
         "label": "6 PM",
-        "plays": 269,
-        "height_pct": 95
+        "plays": 271,
+        "height_pct": 98
       },
       {
         "hour": 19,
         "label": "7 PM",
         "plays": 202,
-        "height_pct": 71
+        "height_pct": 73
       },
       {
         "hour": 20,
@@ -17213,7 +17213,7 @@
         "plays": 66
       },
       {
-        "name": "Mike Posner",
+        "name": "Juice WRLD",
         "plays": 48
       }
     ],
@@ -17793,24 +17793,24 @@
         },
         {
           "rank": 13,
-          "id": "5pKCCKE2ajJHZ9KAiaK11H",
-          "name": "Rihanna",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
-          "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
-        },
-        {
-          "rank": 14,
           "id": "6cCXgBhHKKuftmzJTL9Omb",
           "name": "ilykimchi",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebc86bb670f52a73da3f89e768",
           "url": "https://open.spotify.com/artist/6cCXgBhHKKuftmzJTL9Omb"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "78rUTD7y6Cy67W1RVzYs7t",
           "name": "PinkPantheress",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb6bf10d74063b45938f5d8656",
           "url": "https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t"
+        },
+        {
+          "rank": 15,
+          "id": "5pKCCKE2ajJHZ9KAiaK11H",
+          "name": "Rihanna",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
+          "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
         },
         {
           "rank": 16,
@@ -17893,17 +17893,17 @@
         },
         {
           "rank": 7,
-          "id": "2tIP7SsRs7vjIcLrU85W8J",
-          "name": "The Kid LAROI",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1cea74b0fa7d098d5e80cd87",
-          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
-        },
-        {
-          "rank": 8,
           "id": "4Ga1P7PMIsmqEZqhYZQgDo",
           "name": "Lil Tecca",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb5433d9d8519ad0635d8bd869",
           "url": "https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo"
+        },
+        {
+          "rank": 8,
+          "id": "2tIP7SsRs7vjIcLrU85W8J",
+          "name": "The Kid LAROI",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1cea74b0fa7d098d5e80cd87",
+          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
         },
         {
           "rank": 9,
@@ -18134,6 +18134,76 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-20T23:02:33.461Z",
+        "id": "4lVonIcSSHhcqXG1mowTC0",
+        "title": "II. Earth: The Oldest Computer (The Last Night)",
+        "artist": "Childish Gambino, Azealia Banks",
+        "primary_artist": "Childish Gambino",
+        "duration_ms": 282418,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27321b2b485aef32bcc96c1875c",
+        "url": "https://open.spotify.com/track/4lVonIcSSHhcqXG1mowTC0"
+      },
+      {
+        "played_at": "2026-12-20T23:00:10.931Z",
+        "id": "285pBltuF7vW8TeWk8hdRR",
+        "title": "Lucid Dreams",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 239835,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR"
+      },
+      {
+        "played_at": "2026-12-20T22:53:18.235Z",
+        "id": "4YFdnGd92wP6KBcaFa5v64",
+        "title": "Nuketown",
+        "artist": "Ski Mask The Slump God, Juice WRLD",
+        "primary_artist": "Ski Mask The Slump God",
+        "duration_ms": 166400,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2737e70b411110de2cbbba45ab7",
+        "url": "https://open.spotify.com/track/4YFdnGd92wP6KBcaFa5v64"
+      },
+      {
+        "played_at": "2026-12-20T22:50:31.339Z",
+        "id": "0ada5XsQGLPUVbmTCkAP49",
+        "title": "Hate The Other Side (with Marshmello & The Kid Laroi)",
+        "artist": "Juice WRLD, Marshmello, The Kid LAROI, Polo G",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 160212,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/0ada5XsQGLPUVbmTCkAP49"
+      },
+      {
+        "played_at": "2026-12-20T22:47:50.637Z",
+        "id": "2MFFrpPKrGnyJuVjcfdm4w",
+        "title": "Hear Me Calling",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 189977,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/2MFFrpPKrGnyJuVjcfdm4w"
+      },
+      {
+        "played_at": "2026-12-20T22:44:40.243Z",
+        "id": "6kls8cSlUyHW2BUOkDJIZE",
+        "title": "Hate Me (with Juice WRLD)",
+        "artist": "Ellie Goulding, Juice WRLD",
+        "primary_artist": "Ellie Goulding",
+        "duration_ms": 186223,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273dc854e032e8588d5e75eebc6",
+        "url": "https://open.spotify.com/track/6kls8cSlUyHW2BUOkDJIZE"
+      },
+      {
+        "played_at": "2026-12-20T22:40:18.552Z",
+        "id": "3oDkdAySo1VQQG0ptV7uwa",
+        "title": "Lean Wit Me",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 175755,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+        "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
+      },
       {
         "played_at": "2026-12-20T17:36:55.303Z",
         "id": "3T06rGO2dVEntMvym0vpQu",
@@ -43063,76 +43133,6 @@
         "duration_ms": 165819,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
         "url": "https://open.spotify.com/track/4VXIryQMWpIdGgYR4TrjT1"
-      },
-      {
-        "played_at": "2026-10-11T18:26:48.904Z",
-        "id": "3JMAdPq5TUOKBGsTATjLEH",
-        "title": "American Dream",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 225746,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/3JMAdPq5TUOKBGsTATjLEH"
-      },
-      {
-        "played_at": "2026-10-11T18:24:33.710Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-11T18:21:17.764Z",
-        "id": "1x4L0kuqFaIdOYENE3I7xK",
-        "title": "Bad Girls",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 194613,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273acba4cdfd13828b5dc982249",
-        "url": "https://open.spotify.com/track/1x4L0kuqFaIdOYENE3I7xK"
-      },
-      {
-        "played_at": "2026-10-11T18:18:02.682Z",
-        "id": "3wGpq1glvqMJWbj7nbqlYg",
-        "title": "God Only Knows",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 195840,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/3wGpq1glvqMJWbj7nbqlYg"
-      },
-      {
-        "played_at": "2026-10-11T18:14:46.371Z",
-        "id": "5tajmvqHF6YW1iiUFzKpCB",
-        "title": "Wasted",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 184213,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/5tajmvqHF6YW1iiUFzKpCB"
-      },
-      {
-        "played_at": "2026-10-11T18:11:41.691Z",
-        "id": "0mtmrbRFsectINNpHdDkUQ",
-        "title": "Just Imagine It",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 250746,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273acba4cdfd13828b5dc982249",
-        "url": "https://open.spotify.com/track/0mtmrbRFsectINNpHdDkUQ"
-      },
-      {
-        "played_at": "2026-10-11T18:07:30.958Z",
-        "id": "3GQnWBLRh9GiaP34RlbTbK",
-        "title": "Monaco",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 227226,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273acba4cdfd13828b5dc982249",
-        "url": "https://open.spotify.com/track/3GQnWBLRh9GiaP34RlbTbK"
       }
     ]
   }

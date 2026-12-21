@@ -1,30 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "44j4M8lvi3YrO6Q1xzWZ6W",
-    "name": "johto",
-    "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
-    "description": "A 12-track mix spanning 6 artists, led by Childish Gambino, Azealia Banks, and Jhen\u00e9 Aiko."
+    "id": "27edqSuOsVHom5TGPrtpy7",
+    "name": "flamed",
+    "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+    "description": "A 50-track mix spanning 56 artists, led by Chief Keef, Kodak Black, and Lil Yachty."
   },
   "track": {
-    "id": "3KJ9YerG9YWIK4xEgi4AM8",
-    "name": "II. Earth: The Oldest Computer (The Last Night)",
+    "id": "31HzVBCXNRgBWlD5bZg94O",
+    "name": "Kills",
     "artists": [
-      "Childish Gambino",
-      "Azealia Banks"
+      "Chief Keef"
     ],
-    "artist_label": "Childish Gambino, Azealia Banks",
-    "url": "https://open.spotify.com/track/3KJ9YerG9YWIK4xEgi4AM8",
-    "embed_url": "https://open.spotify.com/embed/track/3KJ9YerG9YWIK4xEgi4AM8?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273fce23dadb51975ebf2e9d75c",
+    "artist_label": "Chief Keef",
+    "url": "https://open.spotify.com/track/31HzVBCXNRgBWlD5bZg94O",
+    "embed_url": "https://open.spotify.com/embed/track/31HzVBCXNRgBWlD5bZg94O?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2730bf717f3a050a1cac9e1c888",
     "album": {
-      "id": "4GNIhgEGXzWGAefgN5qjdU",
-      "name": "Because the Internet",
-      "url": "https://open.spotify.com/album/4GNIhgEGXzWGAefgN5qjdU"
+      "id": "1cu8gZDe4a71AQgSlBHOAC",
+      "name": "Dedication",
+      "url": "https://open.spotify.com/album/1cu8gZDe4a71AQgSlBHOAC"
     }
   }
 }
