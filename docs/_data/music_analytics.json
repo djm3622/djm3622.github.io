@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 115,
       "sampled_tracks": 115,
       "sample_coverage_pct": 100.0,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -153,7 +153,7 @@
       "name": "calm luh",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7p4fxMRZCuY6ZtNeu99vbK",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
       "total_tracks": 37,
       "sampled_tracks": 37,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -17010,8 +17010,8 @@
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 231,
-        "height_pct": 84
+        "plays": 230,
+        "height_pct": 83
       },
       {
         "hour": 13,
@@ -17046,8 +17046,8 @@
       {
         "hour": 18,
         "label": "6 PM",
-        "plays": 271,
-        "height_pct": 98
+        "plays": 272,
+        "height_pct": 99
       },
       {
         "hour": 19,
@@ -17083,8 +17083,8 @@
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 470,
-        "width_pct": 100
+        "plays": 469,
+        "width_pct": 99
       },
       {
         "label": "Tue",
@@ -17113,8 +17113,8 @@
       },
       {
         "label": "Sun",
-        "plays": 219,
-        "width_pct": 46
+        "plays": 220,
+        "width_pct": 47
       }
     ],
     "recent_top_tracks": [
@@ -18143,6 +18143,16 @@
         "duration_ms": 282418,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27321b2b485aef32bcc96c1875c",
         "url": "https://open.spotify.com/track/4lVonIcSSHhcqXG1mowTC0"
+      },
+      {
+        "played_at": "2026-12-20T23:01:54.899Z",
+        "id": "1goNZsIE8w3NQOzlP40veh",
+        "title": "Make Believe",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 142025,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/1goNZsIE8w3NQOzlP40veh"
       },
       {
         "played_at": "2026-12-20T23:00:10.931Z",
@@ -43123,16 +43133,6 @@
         "duration_ms": 188870,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273c4e6adea69105e6b6e214b96",
         "url": "https://open.spotify.com/track/4CIyxiObT9G35HrSItAblR"
-      },
-      {
-        "played_at": "2026-10-12T16:39:22.877Z",
-        "id": "4VXIryQMWpIdGgYR4TrjT1",
-        "title": "All Girls Are The Same",
-        "artist": "Juice WRLD",
-        "primary_artist": "Juice WRLD",
-        "duration_ms": 165819,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
-        "url": "https://open.spotify.com/track/4VXIryQMWpIdGgYR4TrjT1"
       }
     ]
   }
