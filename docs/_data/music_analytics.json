@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -45,7 +45,7 @@
       "name": "zeke",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
       "total_tracks": 110,
       "sampled_tracks": 110,
       "sample_coverage_pct": 100.0,
@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 115,
       "sampled_tracks": 115,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -5551,7 +5551,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
       "playcount": null,
-      "recent_play_count": 21
+      "recent_play_count": 19
     },
     {
       "id": "3CLSHJv5aUROAN2vfOyCOh",
@@ -9079,7 +9079,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
       "playcount": null,
-      "recent_play_count": 11
+      "recent_play_count": 10
     },
     {
       "id": "3gkiUzAUBH035zRHy7KyJg",
@@ -16931,9 +16931,9 @@
     "captured_hours": 120.9,
     "distinct_tracks": 685,
     "distinct_artists": 349,
-    "history_start": "2026-10-12",
-    "history_end": "2026-12-21",
-    "last_played_at": "2026-12-21T20:00:19.755Z",
+    "history_start": "2026-10-13",
+    "history_end": "2026-12-22",
+    "last_played_at": "2026-12-22T16:24:30.256Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16986,8 +16986,8 @@
       {
         "hour": 8,
         "label": "8 AM",
-        "plays": 46,
-        "height_pct": 16
+        "plays": 42,
+        "height_pct": 15
       },
       {
         "hour": 9,
@@ -16998,20 +16998,20 @@
       {
         "hour": 10,
         "label": "10 AM",
-        "plays": 169,
+        "plays": 170,
         "height_pct": 61
       },
       {
         "hour": 11,
         "label": "11 AM",
-        "plays": 219,
-        "height_pct": 78
+        "plays": 223,
+        "height_pct": 81
       },
       {
         "hour": 12,
         "label": "12 PM",
         "plays": 229,
-        "height_pct": 82
+        "height_pct": 83
       },
       {
         "hour": 13,
@@ -17022,13 +17022,13 @@
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 279,
+        "plays": 277,
         "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
-        "plays": 233,
+        "plays": 234,
         "height_pct": 84
       },
       {
@@ -17041,19 +17041,19 @@
         "hour": 17,
         "label": "5 PM",
         "plays": 149,
-        "height_pct": 53
+        "height_pct": 54
       },
       {
         "hour": 18,
         "label": "6 PM",
         "plays": 272,
-        "height_pct": 97
+        "height_pct": 98
       },
       {
         "hour": 19,
         "label": "7 PM",
         "plays": 202,
-        "height_pct": 72
+        "height_pct": 73
       },
       {
         "hour": 20,
@@ -17083,12 +17083,12 @@
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 469,
+        "plays": 468,
         "width_pct": 99
       },
       {
         "label": "Tue",
-        "plays": 411,
+        "plays": 412,
         "width_pct": 87
       },
       {
@@ -18134,6 +18134,66 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-22T16:24:30.256Z",
+        "id": "6LxSe8YmdPxy095Ux6znaQ",
+        "title": "Headlines",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 235986,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273c7ea04a9b455e3f68ef82550",
+        "url": "https://open.spotify.com/track/6LxSe8YmdPxy095Ux6znaQ"
+      },
+      {
+        "played_at": "2026-12-22T16:20:33.760Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
+      {
+        "played_at": "2026-12-22T16:09:00.560Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
+      {
+        "played_at": "2026-12-22T16:07:30.598Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
+      {
+        "played_at": "2026-12-22T15:53:27.614Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
+      {
+        "played_at": "2026-12-21T20:01:23.549Z",
+        "id": "0BwNCH6lqO3Ps529Hglags",
+        "title": "OBSESSION",
+        "artist": "Moors",
+        "primary_artist": "Moors",
+        "duration_ms": 153604,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738715624d051e512178535419",
+        "url": "https://open.spotify.com/track/0BwNCH6lqO3Ps529Hglags"
+      },
       {
         "played_at": "2026-12-21T20:00:19.755Z",
         "id": "73ck4TGQSxatW45NG0GpVs",
@@ -43073,66 +43133,6 @@
         "duration_ms": 215200,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27397c7b770b28ffeed164f4d0e",
         "url": "https://open.spotify.com/track/0WCiI0ddWiu5F2kSHgfw5S"
-      },
-      {
-        "played_at": "2026-10-13T12:37:21.306Z",
-        "id": "66TRwr5uJwPt15mfFkzhbi",
-        "title": "Crank That (Soulja Boy)",
-        "artist": "Soulja Boy",
-        "primary_artist": "Soulja Boy",
-        "duration_ms": 221933,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738a6a328ced07af494400584b",
-        "url": "https://open.spotify.com/track/66TRwr5uJwPt15mfFkzhbi"
-      },
-      {
-        "played_at": "2026-10-13T12:33:38.903Z",
-        "id": "3rDFqo8yv93PtTmdOYOPzX",
-        "title": "Tonight (I'm Fuckin' You)",
-        "artist": "Enrique Iglesias, Ludacris, DJ Frank E",
-        "primary_artist": "Enrique Iglesias",
-        "duration_ms": 231653,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273012d60d5c6f5e419f5ace62a",
-        "url": "https://open.spotify.com/track/3rDFqo8yv93PtTmdOYOPzX"
-      },
-      {
-        "played_at": "2026-10-13T12:28:12.294Z",
-        "id": "234RqTZmnDTnxWlVciXHLD",
-        "title": "It's Not Over",
-        "artist": "Daughtry",
-        "primary_artist": "Daughtry",
-        "duration_ms": 215026,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
-        "url": "https://open.spotify.com/track/234RqTZmnDTnxWlVciXHLD"
-      },
-      {
-        "played_at": "2026-10-13T12:24:23.858Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-12T18:38:29.545Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-12T18:14:44.258Z",
-        "id": "0j2T0R9dR9qdJYsB7ciXhf",
-        "title": "Stronger",
-        "artist": "Kanye West",
-        "primary_artist": "Kanye West",
-        "duration_ms": 311866,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
-        "url": "https://open.spotify.com/track/0j2T0R9dR9qdJYsB7ciXhf"
       }
     ]
   }
