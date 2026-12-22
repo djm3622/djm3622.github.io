@@ -1,29 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "27edqSuOsVHom5TGPrtpy7",
-    "name": "flamed",
-    "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
-    "description": "A 50-track mix spanning 56 artists, led by Chief Keef, Kodak Black, and Lil Yachty."
+    "id": "38PmYBLrKbhBUlywggIVkP",
+    "name": "void",
+    "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+    "description": "A 27-track mix spanning 4 artists, led by Lil Tecca, Ken Carson, and Kodak Black."
   },
   "track": {
-    "id": "31HzVBCXNRgBWlD5bZg94O",
-    "name": "Kills",
+    "id": "3zAWhIscp6ehzXv3KHorwb",
+    "name": "Half The Plot",
     "artists": [
-      "Chief Keef"
+      "Lil Tecca"
     ],
-    "artist_label": "Chief Keef",
-    "url": "https://open.spotify.com/track/31HzVBCXNRgBWlD5bZg94O",
-    "embed_url": "https://open.spotify.com/embed/track/31HzVBCXNRgBWlD5bZg94O?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b2730bf717f3a050a1cac9e1c888",
+    "artist_label": "Lil Tecca",
+    "url": "https://open.spotify.com/track/3zAWhIscp6ehzXv3KHorwb",
+    "embed_url": "https://open.spotify.com/embed/track/3zAWhIscp6ehzXv3KHorwb?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b27386c8cd0e15776fa1e18715ec",
     "album": {
-      "id": "1cu8gZDe4a71AQgSlBHOAC",
-      "name": "Dedication",
-      "url": "https://open.spotify.com/album/1cu8gZDe4a71AQgSlBHOAC"
+      "id": "0CLqdKIh14TmKqLZCs9dml",
+      "name": "DOPAMINE",
+      "url": "https://open.spotify.com/album/0CLqdKIh14TmKqLZCs9dml"
     }
   }
 }
