@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -16929,11 +16929,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 120.8,
-    "distinct_tracks": 669,
+    "distinct_tracks": 668,
     "distinct_artists": 351,
     "history_start": "2026-10-14",
     "history_end": "2026-12-23",
-    "last_played_at": "2026-12-23T02:28:48.904Z",
+    "last_played_at": "2026-12-23T03:26:41.636Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -17004,13 +17004,13 @@
       {
         "hour": 11,
         "label": "11 AM",
-        "plays": 213,
+        "plays": 212,
         "height_pct": 75
       },
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 233,
+        "plays": 232,
         "height_pct": 82
       },
       {
@@ -17064,13 +17064,13 @@
       {
         "hour": 21,
         "label": "9 PM",
-        "plays": 23,
+        "plays": 24,
         "height_pct": 8
       },
       {
         "hour": 22,
         "label": "10 PM",
-        "plays": 6,
+        "plays": 7,
         "height_pct": 2
       },
       {
@@ -17088,12 +17088,12 @@
       },
       {
         "label": "Tue",
-        "plays": 430,
+        "plays": 432,
         "width_pct": 92
       },
       {
         "label": "Wed",
-        "plays": 454,
+        "plays": 452,
         "width_pct": 97
       },
       {
@@ -17186,7 +17186,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 533
+        "plays": 534
       },
       {
         "name": "Westwood",
@@ -17214,7 +17214,7 @@
       },
       {
         "name": "Juice WRLD",
-        "plays": 54
+        "plays": 55
       }
     ],
     "top_tracks": {
@@ -17277,19 +17277,19 @@
         },
         {
           "rank": 8,
-          "id": "6PwjJ58I4t7Mae9xfZ9l9v",
-          "name": "Somebody Told Me",
-          "artist": "The Killers",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
-          "url": "https://open.spotify.com/track/6PwjJ58I4t7Mae9xfZ9l9v"
-        },
-        {
-          "rank": 9,
           "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
           "name": "poster boy",
           "artist": "2hollis",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
           "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
+        },
+        {
+          "rank": 9,
+          "id": "6PwjJ58I4t7Mae9xfZ9l9v",
+          "name": "Somebody Told Me",
+          "artist": "The Killers",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
+          "url": "https://open.spotify.com/track/6PwjJ58I4t7Mae9xfZ9l9v"
         },
         {
           "rank": 10,
@@ -17963,31 +17963,31 @@
         },
         {
           "rank": 17,
+          "id": "4O15NlyKLIASxsJ0PrXPfz",
+          "name": "Lil Uzi Vert",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
+          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
+        },
+        {
+          "rank": 18,
           "id": "711MCceyCBcFnzjGY4Q7Un",
           "name": "AC/DC",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebc4c77549095c86acb4e77b37",
           "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "5zctI4wO9XSKS8XwcnqEHk",
           "name": "Lil Mosey",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebdb253ca1b593bf197493a9fc",
           "url": "https://open.spotify.com/artist/5zctI4wO9XSKS8XwcnqEHk"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "26dSoYclwsYLMAKD3tpOr4",
           "name": "Britney Spears",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
           "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
-        },
-        {
-          "rank": 20,
-          "id": "6cCXgBhHKKuftmzJTL9Omb",
-          "name": "ilykimchi",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebc86bb670f52a73da3f89e768",
-          "url": "https://open.spotify.com/artist/6cCXgBhHKKuftmzJTL9Omb"
         }
       ],
       "one_year": [
@@ -18134,6 +18134,26 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-23T03:26:41.636Z",
+        "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
+        "title": "poster boy",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 121089,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+        "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
+      },
+      {
+        "played_at": "2026-12-23T02:34:39.485Z",
+        "id": "5JAYDuLRkODlVt6dgoalKk",
+        "title": "Tell Me U Luv Me (with Trippie Redd)",
+        "artist": "Juice WRLD, Trippie Redd",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 180129,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/5JAYDuLRkODlVt6dgoalKk"
+      },
       {
         "played_at": "2026-12-23T02:28:48.904Z",
         "id": "2uTrdatngtB000duMrfbiV",
@@ -43113,26 +43133,6 @@
         "duration_ms": 215026,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
         "url": "https://open.spotify.com/track/234RqTZmnDTnxWlVciXHLD"
-      },
-      {
-        "played_at": "2026-10-14T16:01:54.805Z",
-        "id": "1Buwv1iql0YsxftE5LHIgq",
-        "title": "Rock And Roll All Nite - 2025 Remaster",
-        "artist": "KISS",
-        "primary_artist": "KISS",
-        "duration_ms": 167790,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27383c7a3d87674e9b7ecaaa1f5",
-        "url": "https://open.spotify.com/track/1Buwv1iql0YsxftE5LHIgq"
-      },
-      {
-        "played_at": "2026-10-14T15:53:44.292Z",
-        "id": "07q0QVgO56EorrSGHC48y3",
-        "title": "I Was Made For Lovin' You",
-        "artist": "KISS",
-        "primary_artist": "KISS",
-        "duration_ms": 271240,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2734384b6976cadaec272114022",
-        "url": "https://open.spotify.com/track/07q0QVgO56EorrSGHC48y3"
       }
     ]
   }
