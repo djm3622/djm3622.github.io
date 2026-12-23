@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -99,7 +99,7 @@
       "name": "he on something",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
       "total_tracks": 25,
       "sampled_tracks": 25,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -7231,7 +7231,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273ea34361c4a339d474c3be057",
       "playcount": null,
-      "recent_play_count": 4
+      "recent_play_count": 3
     },
     {
       "id": "5n2xMZmypRAUKW4PkTMy9A",
@@ -9079,7 +9079,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
       "playcount": null,
-      "recent_play_count": 10
+      "recent_play_count": 8
     },
     {
       "id": "3gkiUzAUBH035zRHy7KyJg",
@@ -16930,10 +16930,10 @@
     "captured_plays": 2500,
     "captured_hours": 120.8,
     "distinct_tracks": 668,
-    "distinct_artists": 351,
+    "distinct_artists": 350,
     "history_start": "2026-10-14",
     "history_end": "2026-12-23",
-    "last_played_at": "2026-12-23T03:26:41.636Z",
+    "last_played_at": "2026-12-23T19:31:14.039Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16999,67 +16999,67 @@
         "hour": 10,
         "label": "10 AM",
         "plays": 165,
-        "height_pct": 58
+        "height_pct": 57
       },
       {
         "hour": 11,
         "label": "11 AM",
         "plays": 212,
-        "height_pct": 75
+        "height_pct": 74
       },
       {
         "hour": 12,
         "label": "12 PM",
-        "plays": 232,
-        "height_pct": 82
+        "plays": 233,
+        "height_pct": 81
       },
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 266,
-        "height_pct": 94
+        "plays": 260,
+        "height_pct": 91
       },
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 283,
+        "plays": 287,
         "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
         "plays": 243,
-        "height_pct": 86
+        "height_pct": 85
       },
       {
         "hour": 16,
         "label": "4 PM",
         "plays": 240,
-        "height_pct": 85
+        "height_pct": 84
       },
       {
         "hour": 17,
         "label": "5 PM",
         "plays": 158,
-        "height_pct": 56
+        "height_pct": 55
       },
       {
         "hour": 18,
         "label": "6 PM",
         "plays": 281,
-        "height_pct": 99
+        "height_pct": 98
       },
       {
         "hour": 19,
         "label": "7 PM",
         "plays": 193,
-        "height_pct": 68
+        "height_pct": 67
       },
       {
         "hour": 20,
         "label": "8 PM",
         "plays": 75,
-        "height_pct": 27
+        "height_pct": 26
       },
       {
         "hour": 21,
@@ -17070,8 +17070,8 @@
       {
         "hour": 22,
         "label": "10 PM",
-        "plays": 7,
-        "height_pct": 2
+        "plays": 8,
+        "height_pct": 3
       },
       {
         "hour": 23,
@@ -17088,13 +17088,13 @@
       },
       {
         "label": "Tue",
-        "plays": 432,
-        "width_pct": 92
+        "plays": 433,
+        "width_pct": 93
       },
       {
         "label": "Wed",
-        "plays": 452,
-        "width_pct": 97
+        "plays": 451,
+        "width_pct": 96
       },
       {
         "label": "Thu",
@@ -17214,7 +17214,7 @@
       },
       {
         "name": "Juice WRLD",
-        "plays": 55
+        "plays": 58
       }
     ],
     "top_tracks": {
@@ -17325,19 +17325,19 @@
         },
         {
           "rank": 14,
-          "id": "4lH5L59hPQGr05aJyb2Q2E",
-          "name": "GO (feat. Juice WRLD)",
-          "artist": "The Kid LAROI, Juice WRLD",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273b4d59e6fa7e5e7cbc57ac33a",
-          "url": "https://open.spotify.com/track/4lH5L59hPQGr05aJyb2Q2E"
-        },
-        {
-          "rank": 15,
           "id": "14QD03EDD6abanZ655Jx0H",
           "name": "NOKIA",
           "artist": "Drake",
           "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
           "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+        },
+        {
+          "rank": 15,
+          "id": "4lH5L59hPQGr05aJyb2Q2E",
+          "name": "GO (feat. Juice WRLD)",
+          "artist": "The Kid LAROI, Juice WRLD",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273b4d59e6fa7e5e7cbc57ac33a",
+          "url": "https://open.spotify.com/track/4lH5L59hPQGr05aJyb2Q2E"
         },
         {
           "rank": 16,
@@ -17617,19 +17617,19 @@
         },
         {
           "rank": 10,
-          "id": "26QJuQfM8PVAWkIm1JRyqq",
-          "name": "ss",
-          "artist": "Ken Carson",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2733b494c1b464d41ef641de442",
-          "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq"
-        },
-        {
-          "rank": 11,
           "id": "1a4RUUKHH1xkDq0hbuWKhw",
           "name": "zehnvonzehn",
           "artist": "franz1",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273fab5e95f2045271a74e12f51",
           "url": "https://open.spotify.com/track/1a4RUUKHH1xkDq0hbuWKhw"
+        },
+        {
+          "rank": 11,
+          "id": "26QJuQfM8PVAWkIm1JRyqq",
+          "name": "ss",
+          "artist": "Ken Carson",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2733b494c1b464d41ef641de442",
+          "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq"
         },
         {
           "rank": 12,
@@ -17657,14 +17657,6 @@
         },
         {
           "rank": 15,
-          "id": "3IM6Cc6bK88qFYXrF8wh8t",
-          "name": "TASTE",
-          "artist": "Lil Tecca",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273e55a3924103c132fd3fdc480",
-          "url": "https://open.spotify.com/track/3IM6Cc6bK88qFYXrF8wh8t"
-        },
-        {
-          "rank": 16,
           "id": "3UsJUXvHb7qz4GiQtEc4a4",
           "name": "keep steady",
           "artist": "sosocamo",
@@ -17672,7 +17664,7 @@
           "url": "https://open.spotify.com/track/3UsJUXvHb7qz4GiQtEc4a4"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
           "name": "hold on",
           "artist": "nate sib",
@@ -17680,7 +17672,7 @@
           "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "79IgD1wf3xltQdDK3l5Why",
           "name": "In My Room",
           "artist": "Julia Wolf",
@@ -17688,20 +17680,28 @@
           "url": "https://open.spotify.com/track/79IgD1wf3xltQdDK3l5Why"
         },
         {
-          "rank": 19,
-          "id": "6rjuKpPydT2SxN15TZpV7r",
-          "name": "500lbs",
+          "rank": 18,
+          "id": "3IM6Cc6bK88qFYXrF8wh8t",
+          "name": "TASTE",
           "artist": "Lil Tecca",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273c4e6adea69105e6b6e214b96",
-          "url": "https://open.spotify.com/track/6rjuKpPydT2SxN15TZpV7r"
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273e55a3924103c132fd3fdc480",
+          "url": "https://open.spotify.com/track/3IM6Cc6bK88qFYXrF8wh8t"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "3GDxQBr7aghzWH0kA0N8yk",
           "name": "Batman",
           "artist": "mikeeysmind, dadanny",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273fc56c1a5c921ab0cb6f30987",
           "url": "https://open.spotify.com/track/3GDxQBr7aghzWH0kA0N8yk"
+        },
+        {
+          "rank": 20,
+          "id": "6rjuKpPydT2SxN15TZpV7r",
+          "name": "500lbs",
+          "artist": "Lil Tecca",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273c4e6adea69105e6b6e214b96",
+          "url": "https://open.spotify.com/track/6rjuKpPydT2SxN15TZpV7r"
         }
       ]
     },
@@ -18134,6 +18134,66 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-23T19:31:14.039Z",
+        "id": "6kls8cSlUyHW2BUOkDJIZE",
+        "title": "Hate Me (with Juice WRLD)",
+        "artist": "Ellie Goulding, Juice WRLD",
+        "primary_artist": "Ellie Goulding",
+        "duration_ms": 186223,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273dc854e032e8588d5e75eebc6",
+        "url": "https://open.spotify.com/track/6kls8cSlUyHW2BUOkDJIZE"
+      },
+      {
+        "played_at": "2026-12-23T19:23:25.341Z",
+        "id": "6Gg1gjgKi2AK4e0qzsR7sd",
+        "title": "Bandit (with YoungBoy Never Broke Again)",
+        "artist": "Juice WRLD, YoungBoy Never Broke Again",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 189322,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2735b4bee4c0dfe7f1ec4b2cc6d",
+        "url": "https://open.spotify.com/track/6Gg1gjgKi2AK4e0qzsR7sd"
+      },
+      {
+        "played_at": "2026-12-23T19:17:49.950Z",
+        "id": "2MFFrpPKrGnyJuVjcfdm4w",
+        "title": "Hear Me Calling",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 189977,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/2MFFrpPKrGnyJuVjcfdm4w"
+      },
+      {
+        "played_at": "2026-12-23T19:02:34.305Z",
+        "id": "2uTrdatngtB000duMrfbiV",
+        "title": "Feeling",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 201920,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/2uTrdatngtB000duMrfbiV"
+      },
+      {
+        "played_at": "2026-12-23T17:49:48.578Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
+      {
+        "played_at": "2026-12-23T03:52:05.299Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
       {
         "played_at": "2026-12-23T03:26:41.636Z",
         "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
@@ -43073,66 +43133,6 @@
         "duration_ms": 255666,
         "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
         "url": "https://open.spotify.com/track/2mobr1UlKjhxDTOVqng3jw"
-      },
-      {
-        "played_at": "2026-10-14T17:55:04.214Z",
-        "id": "4urcG6Nfubqsuqy3juMjBi",
-        "title": "Brokenhearted",
-        "artist": "Karmin",
-        "primary_artist": "Karmin",
-        "duration_ms": 227146,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273cc50268bd94de0934dad0ca0",
-        "url": "https://open.spotify.com/track/4urcG6Nfubqsuqy3juMjBi"
-      },
-      {
-        "played_at": "2026-10-14T17:51:16.600Z",
-        "id": "234RqTZmnDTnxWlVciXHLD",
-        "title": "It's Not Over",
-        "artist": "Daughtry",
-        "primary_artist": "Daughtry",
-        "duration_ms": 215026,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
-        "url": "https://open.spotify.com/track/234RqTZmnDTnxWlVciXHLD"
-      },
-      {
-        "played_at": "2026-10-14T17:43:07.540Z",
-        "id": "09BvvHet0SXvdZKAyUzIWk",
-        "title": "Walking On Sunshine",
-        "artist": "Aly & AJ",
-        "primary_artist": "Aly & AJ",
-        "duration_ms": 233733,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273b52b84683b36aba0ce1e63f3",
-        "url": "https://open.spotify.com/track/09BvvHet0SXvdZKAyUzIWk"
-      },
-      {
-        "played_at": "2026-10-14T17:39:13.335Z",
-        "id": "1Ont4S42bnnJsQ56oIkahk",
-        "title": "S.O.S.",
-        "artist": "Jonas Brothers",
-        "primary_artist": "Jonas Brothers",
-        "duration_ms": 153346,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273c58743f823bf8e52d85f24f6",
-        "url": "https://open.spotify.com/track/1Ont4S42bnnJsQ56oIkahk"
-      },
-      {
-        "played_at": "2026-10-14T17:36:39.522Z",
-        "id": "2oENJa1T33GJ0w8dC167G4",
-        "title": "Fire Burning",
-        "artist": "Sean Kingston",
-        "primary_artist": "Sean Kingston",
-        "duration_ms": 239986,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273ea34361c4a339d474c3be057",
-        "url": "https://open.spotify.com/track/2oENJa1T33GJ0w8dC167G4"
-      },
-      {
-        "played_at": "2026-10-14T17:32:39.075Z",
-        "id": "234RqTZmnDTnxWlVciXHLD",
-        "title": "It's Not Over",
-        "artist": "Daughtry",
-        "primary_artist": "Daughtry",
-        "duration_ms": 215026,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
-        "url": "https://open.spotify.com/track/234RqTZmnDTnxWlVciXHLD"
       }
     ]
   }
