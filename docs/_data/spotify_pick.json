@@ -1,29 +1,31 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "1ulWy0m2PhTsQvCQi3o4Fu",
-    "name": "lucio",
-    "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
-    "description": "A 36-track mix spanning 24 artists, led by Limp Bizkit, Pierce The Veil, and Breaking Benjamin."
+    "id": "6NDe4f42HlR8RJVhXn1ZCH",
+    "name": "he on something",
+    "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
+    "description": "A 25-track mix spanning 10 artists, led by Lil Uzi Vert, Pharrell Williams, and Oh Wonder."
   },
   "track": {
-    "id": "2yXyz4NLTZx9CLdXfLTp5E",
-    "name": "I Will Not Bow",
+    "id": "0gqfvyewE2Sh8TwKBFajCF",
+    "name": "Of Course We Ghetto Flowers (feat. Playboi Carti & Offset)",
     "artists": [
-      "Breaking Benjamin"
+      "Lil Uzi Vert",
+      "Playboi Carti",
+      "Offset"
     ],
-    "artist_label": "Breaking Benjamin",
-    "url": "https://open.spotify.com/track/2yXyz4NLTZx9CLdXfLTp5E",
-    "embed_url": "https://open.spotify.com/embed/track/2yXyz4NLTZx9CLdXfLTp5E?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+    "artist_label": "Lil Uzi Vert, Playboi Carti, Offset",
+    "url": "https://open.spotify.com/track/0gqfvyewE2Sh8TwKBFajCF",
+    "embed_url": "https://open.spotify.com/embed/track/0gqfvyewE2Sh8TwKBFajCF?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2737efae18357229ecafd0eb31e",
     "album": {
-      "id": "0mBvlBWI6TMDrWvQ8bKOKV",
-      "name": "Dear Agony",
-      "url": "https://open.spotify.com/album/0mBvlBWI6TMDrWvQ8bKOKV"
+      "id": "6LX75kNicFqjjiAOeZgN67",
+      "name": "The Perfect LUV Tape",
+      "url": "https://open.spotify.com/album/6LX75kNicFqjjiAOeZgN67"
     }
   }
 }
