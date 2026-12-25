@@ -11,12 +11,12 @@
 .section-body > .pub-list:first-child { margin-top: -20px; }
 
 /* The plots are drawn on white, so the well stays white in both themes.
-   Each file is a 512px square with white padding baked in; --bx/--by/--bw/--bh
-   (set inline, in source pixels) give the figure's own box, and the tile crops
-   to it so no thumbnail carries empty bands. */
+   Each file is a 512px square with white padding baked in. --cx/--cy/--cs
+   (set inline, in source pixels) pick a square window on the figure, so every
+   tile stays square with no empty bands. Without them the whole file shows. */
 .pub-thumb {
   position: relative;
-  aspect-ratio: var(--bw, 1) / var(--bh, 1);
+  aspect-ratio: 1;
   overflow: hidden;
   background: #fff;
   border: 1px solid var(--rule);
@@ -25,9 +25,9 @@
 
 .pub-thumb img {
   position: absolute;
-  top: calc(var(--by, 0) / var(--bh, 512) * -100%);
-  left: calc(var(--bx, 0) / var(--bw, 512) * -100%);
-  width: calc(512 / var(--bw, 512) * 100%);
+  top: calc(var(--cy, 0) / var(--cs, 512) * -100%);
+  left: calc(var(--cx, 0) / var(--cs, 512) * -100%);
+  width: calc(512 / var(--cs, 512) * 100%);
   max-width: none;
   height: auto;
 }
