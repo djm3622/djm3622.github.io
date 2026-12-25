@@ -1,0 +1,51 @@
+/* About page styles. Shared tokens and primitives live in site.css. */
+
+.about-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--paper-2);
+  border-radius: 6px;
+}
+
+.about-identity { margin-top: 16px; }
+
+.about-profile .about-name {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-profile .about-role { margin-top: 2px; color: var(--ink-2); line-height: 1.5; }
+
+.about-links { display: grid; gap: 6px; margin-top: 16px; }
+.about-links .action-link { margin: 0; }
+
+.about-intro { margin: -6px 0 0; font-size: 1.2rem; line-height: 1.6; }
+.about-block { margin-top: 28px; }
+.about-block .eyebrow { margin-bottom: 8px; }
+.about-block p { margin: 0; }
+
+/* Wide enough to keep "Aug. 2024 – May 2025" on one line. */
+.about-roles { --ledger-cols: 10.5rem minmax(0, 1fr); }
+.about-roles h3 { margin: 0; line-height: 1.4; }
+.about-roles .about-org { margin: 2px 0 0; color: var(--ink-2); font-size: 14px; line-height: 1.5; }
+.about-roles .about-desc { margin: 6px 0 0; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+
+@media (max-width: 819.98px) {
+  .about-profile {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 20px;
+    align-content: center;
+  }
+
+  .about-photo { grid-row: 1 / 3; }
+  .about-identity { align-self: end; margin-top: 0; }
+  .about-links { align-self: start; gap: 2px; margin-top: 8px; }
+  .about-intro { margin-top: 0; font-size: 1.125rem; }
+}

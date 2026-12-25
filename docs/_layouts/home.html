@@ -2,29 +2,29 @@
 layout: default
 ---
 
-<div class="home">
-  {{ content }}
+{{ content }}
 
-  {%- assign spotify_pick = site.data.spotify_pick -%}
-  {%- if spotify_pick.enabled and spotify_pick.playlist and spotify_pick.track -%}
-    <section class="daily-listening" aria-labelledby="daily-listening-heading">
-      <div class="daily-listening-header">
-        <h2 id="daily-listening-heading">Daily listening</h2>
-        <time datetime="{{ spotify_pick.date | escape }}">{{ spotify_pick.date | date: "%B %-d" }}</time>
-      </div>
+{%- assign spotify_pick = site.data.spotify_pick -%}
+{%- if spotify_pick.enabled and spotify_pick.playlist and spotify_pick.track -%}
+  <section class="section listening" aria-labelledby="daily-listening-heading">
+    <header class="section-label">
+      <h2 id="daily-listening-heading">Daily listening</h2>
+      <p class="meta"><time datetime="{{ spotify_pick.date | escape }}">{{ spotify_pick.date | date: "%B %-d" }}</time></p>
+    </header>
 
-      <div class="daily-listening-selection">
-        <article class="daily-listening-item daily-listening-playlist">
+    <div class="section-body">
+      <div class="listening-picks">
+        <article class="pick">
           {%- if spotify_pick.playlist.image_url -%}
-            <a class="daily-listening-art" href="{{ spotify_pick.playlist.url | escape }}" target="_blank" rel="noopener" aria-label="Open {{ spotify_pick.playlist.name | escape }} on Spotify">
-              <img src="{{ spotify_pick.playlist.image_url | escape }}" alt="Cover for {{ spotify_pick.playlist.name | escape }}" width="112" height="112" loading="lazy">
+            <a class="pick-art" href="{{ spotify_pick.playlist.url | escape }}" target="_blank" rel="noopener" aria-label="Open {{ spotify_pick.playlist.name | escape }} on Spotify">
+              <img src="{{ spotify_pick.playlist.image_url | escape }}" alt="Cover for {{ spotify_pick.playlist.name | escape }}" width="64" height="64" loading="lazy">
             </a>
           {%- endif -%}
-          <div class="daily-listening-copy">
-            <p class="daily-listening-label">Today’s playlist</p>
+          <div class="pick-copy">
+            <p class="meta">Today’s playlist</p>
             <h3>
               <a href="{{ spotify_pick.playlist.url | escape }}" target="_blank" rel="noopener">
-                {{ spotify_pick.playlist.name | escape }}
+                {{- spotify_pick.playlist.name | escape -}}
               </a>
             </h3>
             {%- if spotify_pick.playlist.description -%}
@@ -33,20 +33,20 @@ layout: default
           </div>
         </article>
 
-        <article class="daily-listening-item daily-listening-track">
+        <article class="pick">
           {%- if spotify_pick.track.image_url -%}
-            <a class="daily-listening-art" href="{{ spotify_pick.track.url | escape }}" target="_blank" rel="noopener" aria-label="Open {{ spotify_pick.track.name | escape }} on Spotify">
-              <img src="{{ spotify_pick.track.image_url | escape }}" alt="Album cover for {{ spotify_pick.track.name | escape }}" width="112" height="112" loading="lazy">
+            <a class="pick-art" href="{{ spotify_pick.track.url | escape }}" target="_blank" rel="noopener" aria-label="Open {{ spotify_pick.track.name | escape }} on Spotify">
+              <img src="{{ spotify_pick.track.image_url | escape }}" alt="Album cover for {{ spotify_pick.track.name | escape }}" width="64" height="64" loading="lazy">
             </a>
           {%- endif -%}
-          <div class="daily-listening-copy">
-            <p class="daily-listening-label">Today’s song</p>
+          <div class="pick-copy">
+            <p class="meta">Today’s song</p>
             <h3>{{ spotify_pick.track.name | escape }}</h3>
             {%- if spotify_pick.track.artist_label and spotify_pick.track.artist_label != "" -%}
-              <p class="daily-listening-artist">{{ spotify_pick.track.artist_label | escape }}</p>
+              <p>{{ spotify_pick.track.artist_label | escape }}</p>
             {%- endif -%}
             {%- if spotify_pick.track.album and spotify_pick.track.album.name -%}
-              <p class="daily-listening-album">
+              <p>
                 Album:
                 {%- if spotify_pick.track.album.url %}
                   <a href="{{ spotify_pick.track.album.url | escape }}" target="_blank" rel="noopener">{{ spotify_pick.track.album.name | escape }}</a>
@@ -59,34 +59,36 @@ layout: default
         </article>
       </div>
 
-      <div class="daily-listening-actions">
-        <button class="listen-along-button" type="button" data-spotify-listen>
-          Listen along
+      <div class="actions">
+        <button class="btn" type="button" data-spotify-listen>
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Listen along
         </button>
-        <a href="{{ spotify_pick.track.url | escape }}" target="_blank" rel="noopener">Open in Spotify</a>
+        <a class="action-link" href="{{ spotify_pick.track.url | escape }}" target="_blank" rel="noopener">Open in Spotify<span class="arrow arrow--out" aria-hidden="true"></span></a>
       </div>
-      <p class="daily-listening-note">Nothing plays automatically. Press play in the Spotify player when you are ready.</p>
-    </section>
-  {%- endif -%}
+      <p class="listening-note">Nothing plays automatically. Press play in the Spotify player when you are ready.</p>
+    </div>
+  </section>
+{%- endif -%}
 
-  {%- if site.posts.size > 0 -%}
-    <section class="home-updates" aria-labelledby="updates-heading">
-      <div class="modern-section-heading">
-        <h2 id="updates-heading">Latest updates</h2>
-        <span>Research, talks, and collaborations</span>
-      </div>
+{%- if site.posts.size > 0 -%}
+  <section class="section" aria-labelledby="updates-heading">
+    <header class="section-label">
+      <h2 id="updates-heading">Latest updates</h2>
+      <p>Research, talks, and collaborations</p>
+    </header>
 
-      <ul class="modern-post-list">
+    <div class="section-body">
+      <ul class="ledger">
         {%- for post in site.posts -%}
+          {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
           <li>
-            {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-            <span class="post-meta">{{ post.date | date: date_format }}</span>
-            <a class="post-link" href="{{ post.url | relative_url }}">
-              {{ post.title | escape }}
+            <a class="ledger-row" href="{{ post.url | relative_url }}">
+              <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
+              <span class="ledger-content"><span class="ledger-title">{{ post.title | escape }}</span><span class="arrow" aria-hidden="true"></span></span>
             </a>
           </li>
-        {%- endfor -%}
+        {%- endfor %}
       </ul>
-    </section>
-  {%- endif -%}
-</div>
+    </div>
+  </section>
+{%- endif -%}

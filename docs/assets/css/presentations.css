@@ -1,0 +1,22 @@
+/* Presentations page styles. Shared tokens and primitives live in site.css. */
+
+/* Puts the mono label on the first baseline of the serif title beside it. */
+.pres .section-label .meta { margin-top: 8px; }
+
+.pres h2 { margin: 0; }
+
+.pres-summary {
+  max-width: var(--measure);
+  margin: 12px 0 0;
+  color: var(--ink-2);
+}
+
+.pres-embed { aspect-ratio: 16 / 9; margin-top: 28px; }
+.pres-embed--poster { aspect-ratio: 100 / 129; }
+.pres-embed iframe { display: block; width: 100%; height: 100%; }
+.pres .actions { margin-top: 20px; }
+
+@media (max-width: 819.98px) {
+  .pres { row-gap: 8px; }
+  .pres .section-label .meta { margin-top: 0; }
+}

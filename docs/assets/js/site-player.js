@@ -25,6 +25,7 @@
       playerFrame.setAttribute('src', player.getAttribute('data-embed-src'));
     }
     setStoredPlayerState(true);
+    document.documentElement.classList.add('is-listening');
     if (shouldFocus !== false) playerFrame.focus();
   }
 
@@ -34,6 +35,7 @@
     playerFrame.removeAttribute('src');
     player.hidden = true;
     setStoredPlayerState(false);
+    document.documentElement.classList.remove('is-listening');
   }
 
   function restorePlayerState() {
@@ -90,12 +92,27 @@
   }
 
   function updatePageStyles(nextDocument) {
-    var pageStyleSelector = 'link[data-page-style], link[href$="/assets/css/plugins.css"]';
+    // Site-wide styles are on every page; only marked page styles are exchanged.
+    var pageStyleSelector = 'link[data-page-style]';
     document.head.querySelectorAll(pageStyleSelector).forEach(function (stylesheet) {
       stylesheet.remove();
     });
     nextDocument.head.querySelectorAll(pageStyleSelector).forEach(function (stylesheet) {
       document.head.appendChild(stylesheet.cloneNode(true));
+    });
+  }
+
+  // Page scripts re-initialize on `site:navigation-complete`, so each loads only once.
+  function loadPageScripts(nextDocument) {
+    nextDocument.head.querySelectorAll('script[data-page-script]').forEach(function (script) {
+      var source = script.getAttribute('src');
+      var isLoaded = Array.from(document.head.querySelectorAll('script[data-page-script]'))
+        .some(function (loaded) { return loaded.getAttribute('src') === source; });
+      if (isLoaded) return;
+      var pageScript = document.createElement('script');
+      pageScript.src = source;
+      pageScript.setAttribute('data-page-script', '');
+      document.head.appendChild(pageScript);
     });
   }
 
@@ -142,6 +159,19 @@
     if (announcement) announcement.textContent = title + ' loaded';
   }
 
+  function runTransition(update) {
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!document.startViewTransition || reducedMotion) {
+      update();
+      return undefined;
+    }
+    var transition = document.startViewTransition(update);
+    // A skipped animation (for example in a hidden tab) still applies the update.
+    transition.ready.catch(function () {});
+    transition.finished.catch(function () {});
+    return transition.updateCallbackDone;
+  }
+
   function navigate(url, addHistory) {
     if (navigationInProgress) return;
     navigationInProgress = true;
@@ -156,15 +186,19 @@
         var nextMain = nextDocument.querySelector('main.page-content');
         if (!currentMain || !nextMain) throw new Error('Page content was not found');
 
-        currentMain.innerHTML = nextMain.innerHTML;
-        updateMetadata(nextDocument);
-        updatePageStyles(nextDocument);
-        activateContentScripts(currentMain);
-        updateNavigation(url);
-        if (addHistory) window.history.pushState({}, '', url.href);
-        window.scrollTo(0, 0);
-        announceNavigation(currentMain, nextDocument.title);
-        window.dispatchEvent(new CustomEvent('site:navigation-complete'));
+        return runTransition(function () {
+          document.documentElement.classList.add('has-swapped');
+          currentMain.innerHTML = nextMain.innerHTML;
+          updateMetadata(nextDocument);
+          updatePageStyles(nextDocument);
+          loadPageScripts(nextDocument);
+          activateContentScripts(currentMain);
+          updateNavigation(url);
+          if (addHistory) window.history.pushState({}, '', url.href);
+          window.scrollTo(0, 0);
+          announceNavigation(currentMain, nextDocument.title);
+          window.dispatchEvent(new CustomEvent('site:navigation-complete'));
+        });
       })
       .catch(function () {
         window.location.assign(url.href);

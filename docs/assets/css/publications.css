@@ -1,0 +1,61 @@
+/* Publications page styles. Shared tokens and primitives live in site.css. */
+
+.pub-list {
+  --ledger-cols: 96px minmax(0, 1fr);
+  --ledger-cols-sm: 64px minmax(0, 1fr);
+}
+
+.pub-entry { align-items: start; padding-block: 24px; }
+
+/* Level the first thumbnail with the section label. */
+.section-body > .pub-list:first-child { margin-top: -20px; }
+
+/* The plots are drawn on white, so the well stays white in both themes. */
+.pub-thumb {
+  aspect-ratio: 1;
+  padding: 4px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.pub-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+.pub-title {
+  margin: -3px 0 0;
+  font: 500 1.3rem/1.25 var(--serif);
+  font-optical-sizing: auto;
+  letter-spacing: -.01em;
+}
+
+.pub-authors { margin: 8px 0 0; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
+.pub-authors strong { color: var(--ink); }
+.pub-venue { margin: 4px 0 0; color: var(--ink-3); font-size: 14px; line-height: 1.5; }
+
+.pub-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; }
+
+.pub-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  padding-block: 3px;
+  font: 400 12px/1.5 var(--mono);
+  letter-spacing: .06em;
+  text-decoration-color: transparent;
+  text-transform: uppercase;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pub-links a:hover { text-decoration-color: var(--teal); }
+}
+
+@media (max-width: 559.98px) {
+  .pub-title { font-size: 1.2rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .pub-thumb img { transition: scale 400ms var(--ease-out); }
+  .pub-entry:hover .pub-thumb img { scale: 1.04; }
+  .pub-links a:hover .arrow { translate: var(--nudge); }
+}
