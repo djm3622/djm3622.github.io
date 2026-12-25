@@ -10,17 +10,27 @@
 /* Level the first thumbnail with the section label. */
 .section-body > .pub-list:first-child { margin-top: -20px; }
 
-/* The plots are drawn on white, so the well stays white in both themes. */
+/* The plots are drawn on white, so the well stays white in both themes.
+   Each file is a 512px square with white padding baked in; --bx/--by/--bw/--bh
+   (set inline, in source pixels) give the figure's own box, and the tile crops
+   to it so no thumbnail carries empty bands. */
 .pub-thumb {
-  aspect-ratio: 1;
-  padding: 4px;
+  position: relative;
+  aspect-ratio: var(--bw, 1) / var(--bh, 1);
   overflow: hidden;
   background: #fff;
   border: 1px solid var(--rule);
   border-radius: 6px;
 }
 
-.pub-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.pub-thumb img {
+  position: absolute;
+  top: calc(var(--by, 0) / var(--bh, 512) * -100%);
+  left: calc(var(--bx, 0) / var(--bw, 512) * -100%);
+  width: calc(512 / var(--bw, 512) * 100%);
+  max-width: none;
+  height: auto;
+}
 
 .pub-title {
   margin: -3px 0 0;
