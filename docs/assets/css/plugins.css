@@ -3,7 +3,6 @@
 .plugin { padding-bottom: 56px; }
 .plugin-head { padding-bottom: 0; }
 .plugin-head .plugin-open { margin-top: 24px; }
-.plugin-wave { margin-block: 32px; }
 
 @media (min-width: 600px) {
   .plugin-head {
@@ -18,7 +17,7 @@
 }
 
 /* The page's one extra gradient: a soft wash that shows around the frame. */
-.plugin-stage { position: relative; isolation: isolate; }
+.plugin-stage { position: relative; isolation: isolate; margin-top: 40px; }
 
 .plugin-stage::before {
   content: "";

@@ -13,8 +13,6 @@ description: Plugins and software tools from David Millard.
     <a class="action-link plugin-open" href="{{ '/SineSoda/' | relative_url }}" data-full-navigation>Open SineSoda<span class="arrow arrow--out" aria-hidden="true"></span></a>
   </header>
 
-  <div class="waveform plugin-wave" data-waveform="static" aria-hidden="true"></div>
-
   <div class="plugin-stage">
     <div class="frame plugin-window">
       <div class="plugin-bar" aria-hidden="true">
