@@ -10,11 +10,15 @@
 /* Level the first thumbnail with the section label. */
 .section-body > .pub-list:first-child { margin-top: -20px; }
 
-/* The plots are drawn on white, so the well stays white in both themes.
-   Each file is a 512px square with white padding baked in. --cx/--cy/--cs
-   (set inline, in source pixels) pick a square window on the figure, so every
-   tile stays square with no empty bands. Without them the whole file shows. */
+/* Every thumbnail is the same white square (white in both themes, since the
+   plots are drawn on white) with the whole figure visible and centered.
+   The files are 512px squares with uneven white padding baked in, so
+   --bx/--by/--bw/--bh (set inline, in source pixels) give the figure's own
+   box; it is scaled so its longer side fills the tile minus one shared
+   margin (--pub-margin). Without the variables the whole file shows. */
 .pub-thumb {
+  --pub-margin: .05;
+  --fit: calc((1 - 2 * var(--pub-margin)) / max(var(--bw, 512), var(--bh, 512)));
   position: relative;
   aspect-ratio: 1;
   overflow: hidden;
@@ -25,9 +29,9 @@
 
 .pub-thumb img {
   position: absolute;
-  top: calc(var(--cy, 0) / var(--cs, 512) * -100%);
-  left: calc(var(--cx, 0) / var(--cs, 512) * -100%);
-  width: calc(512 / var(--cs, 512) * 100%);
+  top: calc((.5 - (var(--by, 0) + var(--bh, 512) / 2) * var(--fit)) * 100%);
+  left: calc((.5 - (var(--bx, 0) + var(--bw, 512) / 2) * var(--fit)) * 100%);
+  width: calc(512 * var(--fit) * 100%);
   max-width: none;
   height: auto;
 }
