@@ -1,31 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "6NDe4f42HlR8RJVhXn1ZCH",
-    "name": "he on something",
-    "url": "https://open.spotify.com/playlist/6NDe4f42HlR8RJVhXn1ZCH",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840052d3a0a92ae63e026b40c9",
-    "description": "A 25-track mix spanning 10 artists, led by Lil Uzi Vert, Pharrell Williams, and Oh Wonder."
+    "id": "4gzEOrF8mCDu96BCLdwDya",
+    "name": "92.3",
+    "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+    "description": "A 115-track mix spanning 90 artists, led by Rihanna, Pitbull, and Britney Spears."
   },
   "track": {
-    "id": "0gqfvyewE2Sh8TwKBFajCF",
-    "name": "Of Course We Ghetto Flowers (feat. Playboi Carti & Offset)",
+    "id": "1hGy2eLcmC8eKx7qr1tOqx",
+    "name": "Beautiful Girls",
     "artists": [
-      "Lil Uzi Vert",
-      "Playboi Carti",
-      "Offset"
+      "Sean Kingston"
     ],
-    "artist_label": "Lil Uzi Vert, Playboi Carti, Offset",
-    "url": "https://open.spotify.com/track/0gqfvyewE2Sh8TwKBFajCF",
-    "embed_url": "https://open.spotify.com/embed/track/0gqfvyewE2Sh8TwKBFajCF?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b2737efae18357229ecafd0eb31e",
+    "artist_label": "Sean Kingston",
+    "url": "https://open.spotify.com/track/1hGy2eLcmC8eKx7qr1tOqx",
+    "embed_url": "https://open.spotify.com/embed/track/1hGy2eLcmC8eKx7qr1tOqx?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2736a45d20e414fbc456ecea553",
     "album": {
-      "id": "6LX75kNicFqjjiAOeZgN67",
-      "name": "The Perfect LUV Tape",
-      "url": "https://open.spotify.com/album/6LX75kNicFqjjiAOeZgN67"
+      "id": "71clfVkkopYLrgweVj2cow",
+      "name": "Beautiful Girls",
+      "url": "https://open.spotify.com/album/71clfVkkopYLrgweVj2cow"
     }
   }
 }
