@@ -1,29 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "4gzEOrF8mCDu96BCLdwDya",
-    "name": "92.3",
-    "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
-    "description": "A 115-track mix spanning 90 artists, led by Rihanna, Pitbull, and Britney Spears."
+    "id": "1K3uznQ2lcsxnDk0MMQDZB",
+    "name": "zeke",
+    "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+    "description": "A 110-track mix spanning 69 artists, led by PinkPantheress, piri, and Tommy Villiers."
   },
   "track": {
-    "id": "1hGy2eLcmC8eKx7qr1tOqx",
-    "name": "Beautiful Girls",
+    "id": "5HfOgxlPWRH2A6fW8yDVhp",
+    "name": "dumb party",
     "artists": [
-      "Sean Kingston"
+      "Internet Girl"
     ],
-    "artist_label": "Sean Kingston",
-    "url": "https://open.spotify.com/track/1hGy2eLcmC8eKx7qr1tOqx",
-    "embed_url": "https://open.spotify.com/embed/track/1hGy2eLcmC8eKx7qr1tOqx?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b2736a45d20e414fbc456ecea553",
+    "artist_label": "Internet Girl",
+    "url": "https://open.spotify.com/track/5HfOgxlPWRH2A6fW8yDVhp",
+    "embed_url": "https://open.spotify.com/embed/track/5HfOgxlPWRH2A6fW8yDVhp?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273ca48036926a34d0ebfa5f119",
     "album": {
-      "id": "71clfVkkopYLrgweVj2cow",
-      "name": "Beautiful Girls",
-      "url": "https://open.spotify.com/album/71clfVkkopYLrgweVj2cow"
+      "id": "0PGaguvVjayjOSfFjwVKRV",
+      "name": "the world i love",
+      "url": "https://open.spotify.com/album/0PGaguvVjayjOSfFjwVKRV"
     }
   }
 }
