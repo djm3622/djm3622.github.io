@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -45,7 +45,7 @@
       "name": "zeke",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
       "total_tracks": 110,
       "sampled_tracks": 110,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -5551,7 +5551,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
       "playcount": null,
-      "recent_play_count": 7
+      "recent_play_count": 6
     },
     {
       "id": "3CLSHJv5aUROAN2vfOyCOh",
@@ -16928,12 +16928,12 @@
     "enabled": true,
     "history_days": 90,
     "captured_plays": 2500,
-    "captured_hours": 120.1,
-    "distinct_tracks": 673,
+    "captured_hours": 120.0,
+    "distinct_tracks": 674,
     "distinct_artists": 361,
-    "history_start": "2026-10-16",
+    "history_start": "2026-10-17",
     "history_end": "2026-12-26",
-    "last_played_at": "2026-12-26T00:09:10.787Z",
+    "last_played_at": "2026-12-26T15:28:03.623Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -16986,8 +16986,8 @@
       {
         "hour": 8,
         "label": "8 AM",
-        "plays": 36,
-        "height_pct": 13
+        "plays": 43,
+        "height_pct": 15
       },
       {
         "hour": 9,
@@ -16998,56 +16998,56 @@
       {
         "hour": 10,
         "label": "10 AM",
-        "plays": 160,
-        "height_pct": 56
+        "plays": 166,
+        "height_pct": 58
       },
       {
         "hour": 11,
         "label": "11 AM",
         "plays": 198,
-        "height_pct": 69
+        "height_pct": 70
       },
       {
         "hour": 12,
         "label": "12 PM",
         "plays": 232,
-        "height_pct": 81
+        "height_pct": 82
       },
       {
         "hour": 13,
         "label": "1 PM",
-        "plays": 270,
-        "height_pct": 94
+        "plays": 264,
+        "height_pct": 93
       },
       {
         "hour": 14,
         "label": "2 PM",
-        "plays": 287,
+        "plays": 284,
         "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
         "plays": 253,
-        "height_pct": 88
+        "height_pct": 89
       },
       {
         "hour": 16,
         "label": "4 PM",
-        "plays": 242,
-        "height_pct": 84
+        "plays": 241,
+        "height_pct": 85
       },
       {
         "hour": 17,
         "label": "5 PM",
-        "plays": 158,
+        "plays": 155,
         "height_pct": 55
       },
       {
         "hour": 18,
         "label": "6 PM",
         "plays": 278,
-        "height_pct": 97
+        "height_pct": 98
       },
       {
         "hour": 19,
@@ -17071,7 +17071,7 @@
         "hour": 22,
         "label": "10 PM",
         "plays": 10,
-        "height_pct": 3
+        "height_pct": 4
       },
       {
         "hour": 23,
@@ -17103,13 +17103,13 @@
       },
       {
         "label": "Fri",
-        "plays": 330,
-        "width_pct": 71
+        "plays": 326,
+        "width_pct": 70
       },
       {
         "label": "Sat",
-        "plays": 244,
-        "width_pct": 52
+        "plays": 248,
+        "width_pct": 53
       },
       {
         "label": "Sun",
@@ -17140,7 +17140,7 @@
         "artist": "2hollis",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
         "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH",
-        "plays": 60
+        "plays": 61
       },
       {
         "id": "3r62Q78rAMZHEuLbm1nKs2",
@@ -17180,21 +17180,21 @@
         "artist": "2hollis",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
         "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB",
-        "plays": 40
+        "plays": 39
       }
     ],
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 538
+        "plays": 544
       },
       {
         "name": "Westwood",
-        "plays": 134
+        "plays": 130
       },
       {
         "name": "The Kid LAROI",
-        "plays": 111
+        "plays": 116
       },
       {
         "name": "nate sib",
@@ -17309,27 +17309,27 @@
         },
         {
           "rank": 12,
-          "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
-          "name": "poster boy",
-          "artist": "2hollis",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
-          "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
-        },
-        {
-          "rank": 13,
-          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
-          "name": "1",
-          "artist": "nate sib",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
-          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
-        },
-        {
-          "rank": 14,
           "id": "6WhwHYd38f4ZB2CefpDgLo",
           "name": "GIRLS",
           "artist": "The Kid LAROI",
           "image_url": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
           "url": "https://open.spotify.com/track/6WhwHYd38f4ZB2CefpDgLo"
+        },
+        {
+          "rank": 13,
+          "id": "2kWOfoDtiLM6ONlmOecg2O",
+          "name": "two bad",
+          "artist": "2hollis",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+          "url": "https://open.spotify.com/track/2kWOfoDtiLM6ONlmOecg2O"
+        },
+        {
+          "rank": 14,
+          "id": "6M5pKs5K6WFoxsmME6uIVp",
+          "name": "teenage soldier",
+          "artist": "2hollis",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+          "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
         },
         {
           "rank": 15,
@@ -17341,11 +17341,11 @@
         },
         {
           "rank": 16,
-          "id": "2kWOfoDtiLM6ONlmOecg2O",
-          "name": "two bad",
+          "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
+          "name": "poster boy",
           "artist": "2hollis",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
-          "url": "https://open.spotify.com/track/2kWOfoDtiLM6ONlmOecg2O"
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+          "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
         },
         {
           "rank": 17,
@@ -17357,11 +17357,11 @@
         },
         {
           "rank": 18,
-          "id": "6M5pKs5K6WFoxsmME6uIVp",
-          "name": "teenage soldier",
-          "artist": "2hollis",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
-          "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
+          "name": "1",
+          "artist": "nate sib",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
+          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
         },
         {
           "rank": 19,
@@ -18134,6 +18134,136 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-26T15:28:03.623Z",
+        "id": "2nRr84tbRCJuEIVgG0EHvx",
+        "title": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+        "artist": "The Kid LAROI",
+        "primary_artist": "The Kid LAROI",
+        "duration_ms": 184040,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2737c316b5d21eccdbd6d3cf1b3",
+        "url": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx"
+      },
+      {
+        "played_at": "2026-12-26T15:24:58.884Z",
+        "id": "55Tys2QDQ6nxf2efuR1RLD",
+        "title": "A COLD PLAY",
+        "artist": "The Kid LAROI",
+        "primary_artist": "The Kid LAROI",
+        "duration_ms": 178626,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2734ee3d2ae694b3b78125a5443",
+        "url": "https://open.spotify.com/track/55Tys2QDQ6nxf2efuR1RLD"
+      },
+      {
+        "played_at": "2026-12-26T15:21:59.734Z",
+        "id": "1KMkcUvF7m3SDChDOa7i5L",
+        "title": "WITHOUT YOU",
+        "artist": "The Kid LAROI",
+        "primary_artist": "The Kid LAROI",
+        "duration_ms": 161384,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273b4d59e6fa7e5e7cbc57ac33a",
+        "url": "https://open.spotify.com/track/1KMkcUvF7m3SDChDOa7i5L"
+      },
+      {
+        "played_at": "2026-12-26T15:19:17.836Z",
+        "id": "00meonIF1VYLe1eTcx3w9e",
+        "title": "NOBLE (with The Kid LAROI)",
+        "artist": "F3miii, The Kid LAROI",
+        "primary_artist": "F3miii",
+        "duration_ms": 185806,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273bc7580dac985ac06192dbbde",
+        "url": "https://open.spotify.com/track/00meonIF1VYLe1eTcx3w9e"
+      },
+      {
+        "played_at": "2026-12-26T15:13:49.340Z",
+        "id": "6WhwHYd38f4ZB2CefpDgLo",
+        "title": "GIRLS",
+        "artist": "The Kid LAROI",
+        "primary_artist": "The Kid LAROI",
+        "duration_ms": 152979,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
+        "url": "https://open.spotify.com/track/6WhwHYd38f4ZB2CefpDgLo"
+      },
+      {
+        "played_at": "2026-12-26T15:11:13.600Z",
+        "id": "567e29TDzLwZwfDuEpGTwo",
+        "title": "STAY (with Justin Bieber)",
+        "artist": "The Kid LAROI, Justin Bieber",
+        "primary_artist": "The Kid LAROI",
+        "duration_ms": 141805,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273b4d59e6fa7e5e7cbc57ac33a",
+        "url": "https://open.spotify.com/track/567e29TDzLwZwfDuEpGTwo"
+      },
+      {
+        "played_at": "2026-12-26T13:32:15.927Z",
+        "id": "4JcS9WIUfDny6XJ82GqMpZ",
+        "title": "light",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 165428,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/4JcS9WIUfDny6XJ82GqMpZ"
+      },
+      {
+        "played_at": "2026-12-26T13:31:09.315Z",
+        "id": "3LyyPwEHvwt4p1f2F4gHiN",
+        "title": "3",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147960,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3LyyPwEHvwt4p1f2F4gHiN"
+      },
+      {
+        "played_at": "2026-12-26T13:28:41.385Z",
+        "id": "6FXoqHSCCGOeB1s0MKVnuP",
+        "title": "promise",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 146564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6FXoqHSCCGOeB1s0MKVnuP"
+      },
+      {
+        "played_at": "2026-12-26T13:26:14.820Z",
+        "id": "2206j6VX2vU9N4hnucVGxc",
+        "title": "lie",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 143000,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2206j6VX2vU9N4hnucVGxc"
+      },
+      {
+        "played_at": "2026-12-26T13:23:51.822Z",
+        "id": "6M5pKs5K6WFoxsmME6uIVp",
+        "title": "teenage soldier",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 186067,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/6M5pKs5K6WFoxsmME6uIVp"
+      },
+      {
+        "played_at": "2026-12-26T13:20:45.725Z",
+        "id": "3KRsMB7fhDHi9RAlBKhVaH",
+        "title": "say it again",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 147564,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
+      },
+      {
+        "played_at": "2026-12-26T13:16:38.428Z",
+        "id": "2kWOfoDtiLM6ONlmOecg2O",
+        "title": "two bad",
+        "artist": "2hollis",
+        "primary_artist": "2hollis",
+        "duration_ms": 214761,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733db98a6290b17283bd2a3186",
+        "url": "https://open.spotify.com/track/2kWOfoDtiLM6ONlmOecg2O"
+      },
       {
         "played_at": "2026-12-26T00:09:10.787Z",
         "id": "53n8NkFXyiwQ8y5naIyNtq",
@@ -43003,136 +43133,6 @@
         "duration_ms": 119830,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
         "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
-      },
-      {
-        "played_at": "2026-10-17T18:27:17.020Z",
-        "id": "4VwG2Lt9pynZ5OUwyiu8uH",
-        "title": "My Tears Are Glitter",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 123053,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/4VwG2Lt9pynZ5OUwyiu8uH"
-      },
-      {
-        "played_at": "2026-10-17T18:23:45.054Z",
-        "id": "4VwG2Lt9pynZ5OUwyiu8uH",
-        "title": "My Tears Are Glitter",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 123053,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/4VwG2Lt9pynZ5OUwyiu8uH"
-      },
-      {
-        "played_at": "2026-10-17T18:21:12.101Z",
-        "id": "4VwG2Lt9pynZ5OUwyiu8uH",
-        "title": "My Tears Are Glitter",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 123053,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/4VwG2Lt9pynZ5OUwyiu8uH"
-      },
-      {
-        "played_at": "2026-10-17T17:59:41.001Z",
-        "id": "5u0eNAp8riUKygaLJTe5YB",
-        "title": "nerve",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 175874,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/5u0eNAp8riUKygaLJTe5YB"
-      },
-      {
-        "played_at": "2026-10-17T17:56:44.632Z",
-        "id": "6FE2iI43OZnszFLuLtvvmg",
-        "title": "Classic",
-        "artist": "MKTO",
-        "primary_artist": "MKTO",
-        "duration_ms": 175426,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739474419f15773875a495eed3",
-        "url": "https://open.spotify.com/track/6FE2iI43OZnszFLuLtvvmg"
-      },
-      {
-        "played_at": "2026-10-17T17:30:04.449Z",
-        "id": "7LRMbd3LEoV5wZJvXT1Lwb",
-        "title": "T.N.T.",
-        "artist": "AC/DC",
-        "primary_artist": "AC/DC",
-        "duration_ms": 215096,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-        "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb"
-      },
-      {
-        "played_at": "2026-10-17T17:26:14.414Z",
-        "id": "2TofEeQobQ9YoK7EFds698",
-        "title": "You Give Love A Bad Name",
-        "artist": "Bon Jovi",
-        "primary_artist": "Bon Jovi",
-        "duration_ms": 222317,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27349e6168f69625252689c2526",
-        "url": "https://open.spotify.com/track/2TofEeQobQ9YoK7EFds698"
-      },
-      {
-        "played_at": "2026-10-17T17:22:31.638Z",
-        "id": "4Yqy0GpeDEXLibWJCZyQew",
-        "title": "Kickstart My Heart",
-        "artist": "M\u00f6tley Cr\u00fce",
-        "primary_artist": "M\u00f6tley Cr\u00fce",
-        "duration_ms": 282653,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-        "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew"
-      },
-      {
-        "played_at": "2026-10-17T17:11:37.016Z",
-        "id": "4Yqy0GpeDEXLibWJCZyQew",
-        "title": "Kickstart My Heart",
-        "artist": "M\u00f6tley Cr\u00fce",
-        "primary_artist": "M\u00f6tley Cr\u00fce",
-        "duration_ms": 282653,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-        "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew"
-      },
-      {
-        "played_at": "2026-10-16T21:39:29.801Z",
-        "id": "4VwG2Lt9pynZ5OUwyiu8uH",
-        "title": "My Tears Are Glitter",
-        "artist": "Westwood",
-        "primary_artist": "Westwood",
-        "duration_ms": 123053,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-        "url": "https://open.spotify.com/track/4VwG2Lt9pynZ5OUwyiu8uH"
-      },
-      {
-        "played_at": "2026-10-16T21:33:58.381Z",
-        "id": "07q0QVgO56EorrSGHC48y3",
-        "title": "I Was Made For Lovin' You",
-        "artist": "KISS",
-        "primary_artist": "KISS",
-        "duration_ms": 271240,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2734384b6976cadaec272114022",
-        "url": "https://open.spotify.com/track/07q0QVgO56EorrSGHC48y3"
-      },
-      {
-        "played_at": "2026-10-16T21:17:29.878Z",
-        "id": "7LRMbd3LEoV5wZJvXT1Lwb",
-        "title": "T.N.T.",
-        "artist": "AC/DC",
-        "primary_artist": "AC/DC",
-        "duration_ms": 215096,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738c7f355d649e0a3cfcf6fc39",
-        "url": "https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb"
-      },
-      {
-        "played_at": "2026-10-16T20:42:35.622Z",
-        "id": "4Yqy0GpeDEXLibWJCZyQew",
-        "title": "Kickstart My Heart",
-        "artist": "M\u00f6tley Cr\u00fce",
-        "primary_artist": "M\u00f6tley Cr\u00fce",
-        "duration_ms": 282653,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
-        "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew"
       }
     ]
   }
