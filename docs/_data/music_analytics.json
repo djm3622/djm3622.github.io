@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 115,
       "sampled_tracks": 115,
       "sample_coverage_pct": 100.0,
@@ -117,7 +117,7 @@
       "name": "lucio",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1ulWy0m2PhTsQvCQi3o4Fu",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84946e639be474af24f7f8c614",
       "total_tracks": 36,
       "sampled_tracks": 36,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -225,7 +225,7 @@
       "name": "cloud",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/0kVBGAMtUIeJQat1V7a861",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8460bdfc921c91c2a507d73c50",
       "total_tracks": 19,
       "sampled_tracks": 19,
       "sample_coverage_pct": 100.0,
@@ -243,7 +243,7 @@
       "name": "flamed",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/27edqSuOsVHom5TGPrtpy7",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ca514d011af887e166208c56",
       "total_tracks": 50,
       "sampled_tracks": 50,
       "sample_coverage_pct": 100.0,
@@ -8253,7 +8253,7 @@
       "explicit": false,
       "image_url": "https://i.scdn.co/image/ab67616d0000b27382f48dd3f7ec1b908bb9a76a",
       "playcount": null,
-      "recent_play_count": 0
+      "recent_play_count": 1
     },
     {
       "id": "4m7eYTV0lPZeSf30EfK81l",
@@ -16928,12 +16928,12 @@
     "enabled": true,
     "history_days": 90,
     "captured_plays": 2500,
-    "captured_hours": 120.0,
-    "distinct_tracks": 672,
+    "captured_hours": 120.1,
+    "distinct_tracks": 673,
     "distinct_artists": 361,
     "history_start": "2026-10-16",
     "history_end": "2026-12-26",
-    "last_played_at": "2026-12-26T00:06:46.606Z",
+    "last_played_at": "2026-12-26T00:09:10.787Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -17034,8 +17034,8 @@
       {
         "hour": 16,
         "label": "4 PM",
-        "plays": 243,
-        "height_pct": 85
+        "plays": 242,
+        "height_pct": 84
       },
       {
         "hour": 17,
@@ -17052,8 +17052,8 @@
       {
         "hour": 19,
         "label": "7 PM",
-        "plays": 193,
-        "height_pct": 67
+        "plays": 194,
+        "height_pct": 68
       },
       {
         "hour": 20,
@@ -18134,6 +18134,16 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-26T00:09:10.787Z",
+        "id": "53n8NkFXyiwQ8y5naIyNtq",
+        "title": "her",
+        "artist": "Sewerslvt",
+        "primary_artist": "Sewerslvt",
+        "duration_ms": 439200,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382f48dd3f7ec1b908bb9a76a",
+        "url": "https://open.spotify.com/track/53n8NkFXyiwQ8y5naIyNtq"
+      },
       {
         "played_at": "2026-12-26T00:06:46.606Z",
         "id": "04CX60UV5k7DvARegZzgIX",
@@ -43123,16 +43133,6 @@
         "duration_ms": 282653,
         "image_url": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
         "url": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew"
-      },
-      {
-        "played_at": "2026-10-16T20:27:55.745Z",
-        "id": "6GkceH8tJN21DgdnMpxzd2",
-        "title": "OBSESSION",
-        "artist": "Moors",
-        "primary_artist": "Moors",
-        "duration_ms": 153604,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27323e980e7c6b65d72516532ea",
-        "url": "https://open.spotify.com/track/6GkceH8tJN21DgdnMpxzd2"
       }
     ]
   }
