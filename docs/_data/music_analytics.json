@@ -63,7 +63,7 @@
       "name": "92.3",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/4gzEOrF8mCDu96BCLdwDya",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8426d4c3a77fc6303cbe7c31ad",
       "total_tracks": 116,
       "sampled_tracks": 116,
       "sample_coverage_pct": 100.0,
@@ -153,7 +153,7 @@
       "name": "calm luh",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7p4fxMRZCuY6ZtNeu99vbK",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
       "total_tracks": 37,
       "sampled_tracks": 37,
       "sample_coverage_pct": 100.0,
@@ -189,7 +189,7 @@
       "name": "bobby ray",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7MW7sGh5LeEQPjDreDZPw2",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846f9b54fa8bd58c17cb4ddc63",
       "total_tracks": 10,
       "sampled_tracks": 10,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -16271,7 +16271,7 @@
       "explicit": true,
       "image_url": "https://i.scdn.co/image/ab67616d0000b273f23aee9d3be9fcbca1bc6352",
       "playcount": 2560018948,
-      "recent_play_count": 4
+      "recent_play_count": 5
     },
     {
       "id": "3uGQ2rca7o9jS20G40ruhM",
@@ -16953,11 +16953,11 @@
     "history_days": 90,
     "captured_plays": 2500,
     "captured_hours": 120.4,
-    "distinct_tracks": 671,
-    "distinct_artists": 358,
+    "distinct_tracks": 672,
+    "distinct_artists": 359,
     "history_start": "2026-10-18",
     "history_end": "2026-12-28",
-    "last_played_at": "2026-12-28T01:38:50.049Z",
+    "last_played_at": "2026-12-28T14:24:32.484Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -17010,80 +17010,80 @@
       {
         "hour": 8,
         "label": "8 AM",
-        "plays": 43,
-        "height_pct": 15
+        "plays": 44,
+        "height_pct": 16
       },
       {
         "hour": 9,
         "label": "9 AM",
-        "plays": 49,
-        "height_pct": 17
+        "plays": 55,
+        "height_pct": 20
       },
       {
         "hour": 10,
         "label": "10 AM",
         "plays": 167,
-        "height_pct": 59
+        "height_pct": 60
       },
       {
         "hour": 11,
         "label": "11 AM",
         "plays": 201,
-        "height_pct": 71
+        "height_pct": 72
       },
       {
         "hour": 12,
         "label": "12 PM",
         "plays": 248,
-        "height_pct": 87
+        "height_pct": 89
       },
       {
         "hour": 13,
         "label": "1 PM",
         "plays": 270,
-        "height_pct": 95
+        "height_pct": 97
       },
       {
         "hour": 14,
         "label": "2 PM",
         "plays": 279,
-        "height_pct": 98
+        "height_pct": 100
       },
       {
         "hour": 15,
         "label": "3 PM",
         "plays": 237,
-        "height_pct": 83
+        "height_pct": 85
       },
       {
         "hour": 16,
         "label": "4 PM",
         "plays": 230,
-        "height_pct": 81
+        "height_pct": 82
       },
       {
         "hour": 17,
         "label": "5 PM",
         "plays": 149,
-        "height_pct": 52
+        "height_pct": 53
       },
       {
         "hour": 18,
         "label": "6 PM",
-        "plays": 284,
-        "height_pct": 100
+        "plays": 277,
+        "height_pct": 99
       },
       {
         "hour": 19,
         "label": "7 PM",
         "plays": 194,
-        "height_pct": 68
+        "height_pct": 70
       },
       {
         "hour": 20,
         "label": "8 PM",
         "plays": 80,
-        "height_pct": 28
+        "height_pct": 29
       },
       {
         "hour": 21,
@@ -17107,28 +17107,28 @@
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 468,
+        "plays": 475,
         "width_pct": 100
       },
       {
         "label": "Tue",
         "plays": 433,
-        "width_pct": 93
+        "width_pct": 91
       },
       {
         "label": "Wed",
         "plays": 444,
-        "width_pct": 95
+        "width_pct": 93
       },
       {
         "label": "Thu",
         "plays": 361,
-        "width_pct": 77
+        "width_pct": 76
       },
       {
         "label": "Fri",
         "plays": 326,
-        "width_pct": 70
+        "width_pct": 69
       },
       {
         "label": "Sat",
@@ -17137,8 +17137,8 @@
       },
       {
         "label": "Sun",
-        "plays": 213,
-        "width_pct": 46
+        "plays": 206,
+        "width_pct": 43
       }
     ],
     "recent_top_tracks": [
@@ -17210,7 +17210,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 532
+        "plays": 525
       },
       {
         "name": "Westwood",
@@ -17226,7 +17226,7 @@
       },
       {
         "name": "Juice WRLD",
-        "plays": 80
+        "plays": 85
       },
       {
         "name": "underscores",
@@ -17285,14 +17285,6 @@
         },
         {
           "rank": 6,
-          "id": "3oDkdAySo1VQQG0ptV7uwa",
-          "name": "Lean Wit Me",
-          "artist": "Juice WRLD",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
-          "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
-        },
-        {
-          "rank": 7,
           "id": "63nRX2QGmzxCDOfgA4VnJf",
           "name": "Somewhere I Belong",
           "artist": "Linkin Park",
@@ -17300,7 +17292,7 @@
           "url": "https://open.spotify.com/track/63nRX2QGmzxCDOfgA4VnJf"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "4lH5L59hPQGr05aJyb2Q2E",
           "name": "GO (feat. Juice WRLD)",
           "artist": "The Kid LAROI, Juice WRLD",
@@ -17308,12 +17300,20 @@
           "url": "https://open.spotify.com/track/4lH5L59hPQGr05aJyb2Q2E"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "14QD03EDD6abanZ655Jx0H",
           "name": "NOKIA",
           "artist": "Drake",
           "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
           "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+        },
+        {
+          "rank": 9,
+          "id": "3oDkdAySo1VQQG0ptV7uwa",
+          "name": "Lean Wit Me",
+          "artist": "Juice WRLD",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+          "url": "https://open.spotify.com/track/3oDkdAySo1VQQG0ptV7uwa"
         },
         {
           "rank": 10,
@@ -17341,6 +17341,14 @@
         },
         {
           "rank": 13,
+          "id": "2Y0wPrPQBrGhoLn14xRYCG",
+          "name": "Come & Go (with Marshmello)",
+          "artist": "Juice WRLD, Marshmello",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+          "url": "https://open.spotify.com/track/2Y0wPrPQBrGhoLn14xRYCG"
+        },
+        {
+          "rank": 14,
           "id": "0Gz4Q1Bmyef5yA0G6LIIQZ",
           "name": "poster boy",
           "artist": "2hollis",
@@ -17348,20 +17356,12 @@
           "url": "https://open.spotify.com/track/0Gz4Q1Bmyef5yA0G6LIIQZ"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "6WhwHYd38f4ZB2CefpDgLo",
           "name": "GIRLS",
           "artist": "The Kid LAROI",
           "image_url": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
           "url": "https://open.spotify.com/track/6WhwHYd38f4ZB2CefpDgLo"
-        },
-        {
-          "rank": 15,
-          "id": "2Y0wPrPQBrGhoLn14xRYCG",
-          "name": "Come & Go (with Marshmello)",
-          "artist": "Juice WRLD, Marshmello",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
-          "url": "https://open.spotify.com/track/2Y0wPrPQBrGhoLn14xRYCG"
         },
         {
           "rank": 16,
@@ -17373,22 +17373,6 @@
         },
         {
           "rank": 17,
-          "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
-          "name": "hold on",
-          "artist": "nate sib",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
-          "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
-        },
-        {
-          "rank": 18,
-          "id": "5T7UhtBULDYnU6AoPyAdg7",
-          "name": "Overtime",
-          "artist": "Westwood",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
-          "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
-        },
-        {
-          "rank": 19,
           "id": "15og0pCEcTFWEXOFKdcJlU",
           "name": "Hate Me",
           "artist": "Ellie Goulding, Juice WRLD",
@@ -17396,12 +17380,28 @@
           "url": "https://open.spotify.com/track/15og0pCEcTFWEXOFKdcJlU"
         },
         {
-          "rank": 20,
-          "id": "1zBdEt1NKs2Nc0VKxT21Zn",
-          "name": "1",
+          "rank": 18,
+          "id": "7mABPLrORWP8aPNS2avdyV",
+          "name": "fame runner",
+          "artist": "2hollis",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+          "url": "https://open.spotify.com/track/7mABPLrORWP8aPNS2avdyV"
+        },
+        {
+          "rank": 19,
+          "id": "2VuOOQ8aG0Kn7pO8kyoEb9",
+          "name": "hold on",
           "artist": "nate sib",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2735454d83c1797f90c33c36457",
-          "url": "https://open.spotify.com/track/1zBdEt1NKs2Nc0VKxT21Zn"
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273e62eb311d3efd22b2e1610bb",
+          "url": "https://open.spotify.com/track/2VuOOQ8aG0Kn7pO8kyoEb9"
+        },
+        {
+          "rank": 20,
+          "id": "5T7UhtBULDYnU6AoPyAdg7",
+          "name": "Overtime",
+          "artist": "Westwood",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273850c78db7d1f81644bf457be",
+          "url": "https://open.spotify.com/track/5T7UhtBULDYnU6AoPyAdg7"
         }
       ],
       "six_months": [
@@ -17789,17 +17789,17 @@
         },
         {
           "rank": 9,
-          "id": "5G312D5mch8GZE501qpDIy",
-          "name": "Johnny 2 Phones",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebf8201ac95de014c71ac5e182",
-          "url": "https://open.spotify.com/artist/5G312D5mch8GZE501qpDIy"
-        },
-        {
-          "rank": 10,
           "id": "3TVXtAsR1Inumwj472S9r4",
           "name": "Drake",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
           "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        {
+          "rank": 10,
+          "id": "5G312D5mch8GZE501qpDIy",
+          "name": "Johnny 2 Phones",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5ebf8201ac95de014c71ac5e182",
+          "url": "https://open.spotify.com/artist/5G312D5mch8GZE501qpDIy"
         },
         {
           "rank": 11,
@@ -18158,6 +18158,76 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-28T14:24:32.484Z",
+        "id": "4S2uhQE8L9V6p7rj7SiauJ",
+        "title": "Suicidal (feat. Juice WRLD) - Remix",
+        "artist": "YNW Melly, Juice WRLD",
+        "primary_artist": "YNW Melly",
+        "duration_ms": 225857,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273b458693b51ec72c6a1e9c8e4",
+        "url": "https://open.spotify.com/track/4S2uhQE8L9V6p7rj7SiauJ"
+      },
+      {
+        "played_at": "2026-12-28T14:20:35.472Z",
+        "id": "55XOUxXsBBbC07PD3Zml3F",
+        "title": "Maze",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 144090,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/55XOUxXsBBbC07PD3Zml3F"
+      },
+      {
+        "played_at": "2026-12-28T14:08:44.655Z",
+        "id": "55XOUxXsBBbC07PD3Zml3F",
+        "title": "Maze",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 144090,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2738b27d35aa2c6dcf99895d664",
+        "url": "https://open.spotify.com/track/55XOUxXsBBbC07PD3Zml3F"
+      },
+      {
+        "played_at": "2026-12-28T14:06:20.061Z",
+        "id": "4F6YLjakjqWFTgC5qfEwPQ",
+        "title": "Screw Juice",
+        "artist": "Juice WRLD",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 179464,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/4F6YLjakjqWFTgC5qfEwPQ"
+      },
+      {
+        "played_at": "2026-12-28T14:03:20.161Z",
+        "id": "5JAYDuLRkODlVt6dgoalKk",
+        "title": "Tell Me U Luv Me (with Trippie Redd)",
+        "artist": "Juice WRLD, Trippie Redd",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 180129,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/5JAYDuLRkODlVt6dgoalKk"
+      },
+      {
+        "played_at": "2026-12-28T14:00:04.666Z",
+        "id": "5JAYDuLRkODlVt6dgoalKk",
+        "title": "Tell Me U Luv Me (with Trippie Redd)",
+        "artist": "Juice WRLD, Trippie Redd",
+        "primary_artist": "Juice WRLD",
+        "duration_ms": 180129,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2733e0698e4ae5ffb82a005aeeb",
+        "url": "https://open.spotify.com/track/5JAYDuLRkODlVt6dgoalKk"
+      },
+      {
+        "played_at": "2026-12-28T13:56:07.668Z",
+        "id": "7GX5flRQZVHRAGd6B4TmDO",
+        "title": "XO Tour Llif3",
+        "artist": "Lil Uzi Vert",
+        "primary_artist": "Lil Uzi Vert",
+        "duration_ms": 182706,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273f23aee9d3be9fcbca1bc6352",
+        "url": "https://open.spotify.com/track/7GX5flRQZVHRAGd6B4TmDO"
+      },
       {
         "played_at": "2026-12-28T01:38:50.049Z",
         "id": "7GX5flRQZVHRAGd6B4TmDO",
@@ -43087,76 +43157,6 @@
         "duration_ms": 163655,
         "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
         "url": "https://open.spotify.com/track/2GhvoJajHIXxWK4vtPWkqN"
-      },
-      {
-        "played_at": "2026-10-18T22:23:16.999Z",
-        "id": "2lNh0tlv8ZgzhiWyWzpwsK",
-        "title": "tell me",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 236151,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/2lNh0tlv8ZgzhiWyWzpwsK"
-      },
-      {
-        "played_at": "2026-10-18T22:19:20.822Z",
-        "id": "13vpSZ4nzZFBQNzmlR7HP2",
-        "title": "you",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 143731,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/13vpSZ4nzZFBQNzmlR7HP2"
-      },
-      {
-        "played_at": "2026-10-18T22:16:57.127Z",
-        "id": "7ItXdcLciX1TquFHswKHRx",
-        "title": "cope",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 165517,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/7ItXdcLciX1TquFHswKHRx"
-      },
-      {
-        "played_at": "2026-10-18T22:14:11.628Z",
-        "id": "46bUjfJt7SVePcWtBVKa7W",
-        "title": "flash",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 164117,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/46bUjfJt7SVePcWtBVKa7W"
-      },
-      {
-        "played_at": "2026-10-18T22:11:27.487Z",
-        "id": "4Mjl46Mh8sAjsEB0QkeOWJ",
-        "title": "beginning",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 88235,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/4Mjl46Mh8sAjsEB0QkeOWJ"
-      },
-      {
-        "played_at": "2026-10-18T22:09:58.746Z",
-        "id": "55MjAJmZtuJlvZHgxvivQH",
-        "title": "safe",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 172910,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/55MjAJmZtuJlvZHgxvivQH"
-      },
-      {
-        "played_at": "2026-10-18T22:07:05.837Z",
-        "id": "5XD08ZPXrYSnc5xRPQ0gu4",
-        "title": "eldest child",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 158628,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/5XD08ZPXrYSnc5xRPQ0gu4"
       }
     ]
   }
