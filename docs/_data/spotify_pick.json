@@ -1,29 +1,29 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "5IvibMktz0TzHg6JyIXzSm",
-    "name": "illumi",
-    "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
-    "description": "A 316-track mix spanning 232 artists, led by Yameii Online, siouxxie sixxsta, and DVRST."
+    "id": "44j4M8lvi3YrO6Q1xzWZ6W",
+    "name": "johto",
+    "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
+    "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+    "description": "A 12-track mix spanning 6 artists, led by Childish Gambino, Azealia Banks, and Jhen\u00e9 Aiko."
   },
   "track": {
-    "id": "2SjvBmZYIbQTJ7rrPgdmV8",
-    "name": "Baby My Phone",
+    "id": "3WWAvWDBQANpJeNbvVbjMg",
+    "name": "Heartbeat",
     "artists": [
-      "Yameii Online"
+      "Childish Gambino"
     ],
-    "artist_label": "Yameii Online",
-    "url": "https://open.spotify.com/track/2SjvBmZYIbQTJ7rrPgdmV8",
-    "embed_url": "https://open.spotify.com/embed/track/2SjvBmZYIbQTJ7rrPgdmV8?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273d1a93a12fc43df9f2e800da4",
+    "artist_label": "Childish Gambino",
+    "url": "https://open.spotify.com/track/3WWAvWDBQANpJeNbvVbjMg",
+    "embed_url": "https://open.spotify.com/embed/track/3WWAvWDBQANpJeNbvVbjMg?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2736f134f8d843353be21a9706e",
     "album": {
-      "id": "3fLglAkAwRiXwFKjGRQxQq",
-      "name": "Baby My Phone",
-      "url": "https://open.spotify.com/album/3fLglAkAwRiXwFKjGRQxQq"
+      "id": "32KdoFFhgjCLdU0DWL71tx",
+      "name": "Camp",
+      "url": "https://open.spotify.com/album/32KdoFFhgjCLdU0DWL71tx"
     }
   }
 }
