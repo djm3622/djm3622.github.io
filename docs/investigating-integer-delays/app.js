@@ -251,7 +251,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   function paint() {
     const { c, w: width, h } = begin(el), l = 12, r = width - 10, X = (i) => l + i / (n - 1) * (r - l), rows = [[24, 128], [160, 222], [256, 316]];
     const db = (v) => 20 * Math.log10(v + 1e-4), Y1 = (v) => rows[0][1] - clamp((db(v) + 34) / 62, 0, 1) * (rows[0][1] - rows[0][0]);
-    text(c, "Two strings, in dB", l, 15, { color: INK, weight: 600 }); text(c, "target", r - 62, 15, { align: "right" }); text(c, "model", r, 15, { align: "right", color: "#236b9e" });
+    text(c, "Two strings, in dB", l, 15, { color: INK, weight: 600 }); text(c, "input", r - (width < 420 ? 84 : 116), 15, { align: "right", color: "#8d979f" }); text(c, "- -", r - (width < 420 ? 116 : 150), 15, { align: "right", color: "#8d979f" }); text(c, "target", r - (width < 420 ? 40 : 62), 15, { align: "right" }); text(c, "model", r, 15, { align: "right", color: "#236b9e" });
     line(c, n, X, (i) => Y1(shown[i]), "#c3cad1", 1.2, [4, 3]); line(c, n, X, (i) => Y1(A[i] * shown[i]), MUTED, 1.4); line(c, n, X, (i) => Y1(B[i] * shown[i]), "#236b9e", 1.4);
     const linear = A.map((v, i) => (B[i] - v) * shown[i]), log = A.map((v, i) => Math.log(B[i] / v)), ml = Math.max(...linear.map(Math.abs)), mg = Math.max(...log.map(Math.abs));
     [[linear, ml, "Linear difference: keeps the input's shape", COLOR.lin], [log, mg, "Log difference: the input is gone", COLOR.std]].forEach(([d, m, label, color], k) => {
@@ -354,7 +354,7 @@ const live = (function () {
   const longer = (o) => isString() ? Engine.string(model, Math.round(o.L), Math.round(o.p), o.K, o.a, 20000) : Engine.effect(model, INPUT[input], Math.round(o.D), o.g, o.d);
   const startState = () => (isString() ? { ...start, K: 0.9, a: 0.5 } : { ...start, g: 0.495, d: model === "damped" ? 0.9 * 0.2689 : 0 });
   const range = () => (isString() ? [LOW, HIGH] : Engine.EFFECTS[model].D), P_MAX = 135;
-  const top = () => (isString() ? 5000 : 8000), size = () => (isString() ? 1024 : 512);
+  const top = () => (isString() ? (model === "triangle" ? 2000 : 5000) : 8000), size = () => (isString() ? 1024 : 512);
 
   function spec(el, o, img) { const x = isString() ? longer(o).subarray(0, 9000) : longer(o); img ||= spectrogram(x, fsOf(), top(), size()); drawSpectrogram(el, x, fsOf(), top(), size(), img)(); return img; }
   function reset() { // new target or start: forget the finished fits
@@ -474,7 +474,7 @@ const live = (function () {
     else { const [a, b] = Engine.EFFECTS[model].g; truth.D = pick(lo + 1, hi - 1); truth.g = +(a + (b - a) * Math.random()).toFixed(2); } refresh(); setup("truth");
   });
   choose(model); onceVisible($("live"), () => { visible = true; setup(); });
-  return { open(name, inp) { visible = true; choose(name, inp); setup(); $("live").scrollIntoView(); } };
+  return { open(name, inp) { visible = true; choose(name, inp); setup(); $(innerWidth < 720 ? "live-run" : "live").scrollIntoView({ block: innerWidth < 720 ? "center" : "start" }); } };
 })();
 
 /* ---------- 6. the letter's fits ---------- */
@@ -540,9 +540,9 @@ const live = (function () {
 (function models() {
   let name = "pitch_predictor", input = "impulse";
   $("model-tabs").innerHTML = EFFECTS.map((k) => `<button type="button" data-value="${k}" aria-pressed="${k === name}">${MODELS[k].name}</button>`).join("");
-  const about = { long: "Most delays of this model are longer than the windows of the loss, so its frames see the repeats one by one, and every loss has some slope.", open: "In this example with an impulse, every loss opens a funnel near the truth. Try the noise burst, where only the two weighted losses do.", needle: "Near the truth, the two weighted losses form a funnel. The published and the linear loss drop to zero only at the truth itself, like a needle." };
+  const about = { all: "Near the truth, all four losses form a funnel.", impulse: " On these four models, removing the log is enough for an impulse. Why is not yet explained.", weighted: "Near the truth, the two weighted losses form a funnel. The published and the linear loss slope toward it weakly, unevenly or hardly at all, then drop in a needle." };
   let y; function show() {
-    $("model-caption").textContent = about[name === "reflection" || name === "echo" ? "long" : name !== "pitch_predictor" && input === "impulse" ? "open" : "needle"]; bars();
+    $("model-caption").textContent = name === "pitch_predictor" || (input === "noise" && (name === "schroeder" || name === "damped")) ? about.weighted : about.all + (input === "impulse" ? about.impulse : ""); bars();
     const m = MODELS[name], fs = Engine.FS_EFFECT; $("model-text").textContent = m.text; $("model-key").textContent = `D = ${m.D} samples (${ms(m.D)})`; y = Engine.effect(name, INPUT[input], m.D, m.g, m.d); Diagrams.show($("model-diagram"), name);
     canvasOf($("model-wave"), () => { const { c, w, h } = begin($("model-wave")), n = Math.min(y.length, name === "pitch_predictor" && input === "impulse" ? 2400 : y.length), l = 38, r = w - 2, mid = h / 2; let peak = 0; for (const v of y) peak = Math.max(peak, Math.abs(v)); c.strokeStyle = "#236b9e"; c.lineWidth = 1; c.beginPath(); for (let px = 0; px < r - l; px++) { const a = Math.floor(px / (r - l) * n), b = Math.max(a + 1, Math.floor((px + 1) / (r - l) * n)); let lo = 0, hi = 0; for (let i = a; i < b; i++) { lo = Math.min(lo, y[i]); hi = Math.max(hi, y[i]); } c.moveTo(l + px + 0.5, mid - hi / peak * (mid - 4) - 0.5); c.lineTo(l + px + 0.5, mid - lo / peak * (mid - 4) + 0.5); } c.stroke(); }); painters.get($("model-wave"))();
     drawSpectrogram($("model-spec"), y, fs, 8000, 256)();
@@ -559,7 +559,7 @@ const live = (function () {
   segment("model-tabs", (v) => { name = v; show(); }); segment("model-input", (v) => { input = v; show(); });
   $("model-play").addEventListener("click", () => play(y, Engine.FS_EFFECT)); $("model-live").addEventListener("click", () => live.open(name, input)); show();
   const R = DATA.effects; if (R) { // Table I
-    const host = $("model-results"), cols = [...EFFECTS, "average"]; host.hidden = false;
+    const host = $("model-results"), cols = ["average", ...EFFECTS]; host.hidden = false;
     host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average" id="model-bars"></div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || "Average"}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
     typeset(host); bars();
   }

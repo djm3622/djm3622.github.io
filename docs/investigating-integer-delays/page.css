@@ -119,3 +119,11 @@ canvas.pick { cursor: crosshair; }
 .abstract { margin-top: 1.6rem; padding: .8rem 1.2rem; border: 1px solid #dfe3e7; border-radius: .35rem; }
 .abstract summary { cursor: pointer; font-weight: 600; }
 .equation-panel .katex-display { overflow: hidden; }
+h1 { text-wrap: balance; }
+.recipe b { font-weight: 500; font-size: .92rem; }
+.figure-caption.fine { margin-top: .4rem; font-size: .84rem; }
+@media (max-width: 900px) {
+  .results-table { min-width: 720px; }
+  .results-table th:first-child:not([colspan]):is([rowspan], tbody th) { position: sticky; left: 0; z-index: 1; background: #fff; }
+  .results-table tbody .ours th:first-child:first-child:first-child { background: #f7edf2; }
+}

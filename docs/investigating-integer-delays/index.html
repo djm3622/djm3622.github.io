@@ -45,6 +45,7 @@
         </div>
         <div class="grid-3" id="hero"></div>
         <p class="figure-caption" id="hero-caption"></p>
+        <p class="figure-caption fine">An illustration, not a result: one spectrum, one string, and only the delay is unknown. The <a href="#results">letter's fits</a> learn all parameters.</p>
       </section>
 
       <section class="content-section section-narrow" id="summary">
@@ -56,8 +57,8 @@
           delay is wrong but not in which direction to move it.
         </p>
         <div class="recipe">
-          <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><em>Remove the log.</em></div>
-          <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><em>Remove the log and weight the low frequencies.</em></div>
+          <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><b>Finds both delays of a triangle pluck: 18% as published, 68% without the log.</b><em>Remove the log.</em></div>
+          <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><b>Finds both delays of a flat pluck: 0% as published, 63% with both changes.</b><em>Remove the log. The low frequencies may also need a weight.</em></div>
         </div>
         <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking human loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation independent of the delay cancels in the squared log-spectral distance. The main part of this distance, derived in closed form, is almost constant at errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle plucks and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and adding the weight raises the flat rate to 63%. On five other delay models, with slopes taken between integer delays, both remedies together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
       </section>
@@ -100,7 +101,8 @@
             <h3>The log cancels the pluck</h3>
             <p>
               A string's spectrum is the pluck times the loop, \(X_L = B\,/\,(1-KG\,e^{-j\omega L})\), where \(B\) collects the pluck and
-              one pass through the loop filter. In decibels the product becomes a sum, so subtracting two strings removes \(B\).
+              one pass through the loop filter. In decibels the product becomes a sum, so subtracting two strings with
+              the same pluck removes \(B\). The triangle is an exception: its \(B\) changes with \(L\), so it does not cancel exactly.
             </p>
             <p>Switch the input: the linear difference changes, and the log difference does not move.</p>
             <div class="seg" id="cancel-input" role="group" aria-label="Input">
@@ -118,8 +120,8 @@
             <h3>What is left stops overlapping</h3>
             <p>
               Without the pluck, each string is a row of lobes in the cepstrum, near \(L\), \(2L\), \(3L\) and so on, and the log
-              distance measures how well the two rows overlap. Lobe \(m\) spans only \(m\) samples but moves by \(m\Delta\)
-              for a delay error \(\Delta\). From two samples on, nothing overlaps, and moving further apart changes nothing.
+              distance measures how well the two rows overlap. Two copies of lobe \(m\) overlap
+              only up to \(m\) samples apart, but a delay error \(\Delta\) moves them apart by \(m\Delta\). From two samples on, nothing overlaps, and moving further apart changes nothing.
             </p>
             <div class="slider-row"><label for="lobe-delta">Error \(\Delta\)</label><input id="lobe-delta" type="range" min="-8" max="8" step="1" value="0" /><output id="lobe-out">0</output></div>
             <button type="button" class="action small" id="lobe-play">Slide it</button>
@@ -130,7 +132,7 @@
         <div class="step">
           <div class="step-text">
             <span class="step-num" aria-hidden="true">3</span>
-            <h3>So the loss is flat, exactly</h3>
+            <h3>So the main part is flat</h3>
             <p>
               For whole-number errors, the main part of the squared log distance takes three values. It is zero at the truth, partly up one sample away, and
               \(P(K)\) everywhere else.
@@ -192,7 +194,7 @@
           <h2>Run the descent yourself</h2>
           <p class="section-intro">
             This is the letter's experiment, running in your browser. Pick a sound and a start, and four losses fit
-            it side by side. All parameters are learned at once with Adam and the multi-resolution loss.
+            it side by side. All parameters are learned at once with Adam and the multi-resolution loss. The default starts are favorable, so try random ones too.
           </p>
           <div class="toolbar" id="live-models"></div>
           <div class="toolbar" id="live-input-row" hidden>
@@ -302,8 +304,8 @@ loss = (weight * (X - Y).abs()).mean()</code></pre>
         <p>This loss has another scale than the published one, so tune the learning rates again.</p>
         <p class="scope-note">
           <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder.
-          All targets are synthetic, and the pluck or input is known. Recordings are untested. We suggest the weight for the
-          multi-resolution loss only: it did not help the smooth loss.
+          All targets are synthetic, and the pluck or input is known. Recordings are untested. The weight did not
+          help the smooth loss, and it lowered the triangle rates of the DDSP and smooth losses below those of plain linear magnitudes.
         </p>
         <div class="resource-row">
           <a href="https://github.com/djm3622/investigating-integer-delays"><strong>Code</strong><span>Models, losses and the fitting code of the letter</span></a>
