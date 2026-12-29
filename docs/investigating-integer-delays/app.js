@@ -540,7 +540,7 @@ const live = (function () {
 (function models() {
   let name = "pitch_predictor", input = "impulse";
   $("model-tabs").innerHTML = EFFECTS.map((k) => `<button type="button" data-value="${k}" aria-pressed="${k === name}">${MODELS[k].name}</button>`).join("");
-  const about = { long: "Most delays of this model are longer than the windows of the loss, so its frames see the repeats one by one, and every loss has some slope.", open: "With an impulse, every loss opens a funnel near the truth. Try the noise burst, where only the two weighted losses do.", needle: "Near the truth, the two weighted losses form a funnel. The published and the linear loss drop to zero only at the truth itself, like a needle." };
+  const about = { long: "Most delays of this model are longer than the windows of the loss, so its frames see the repeats one by one, and every loss has some slope.", open: "In this example with an impulse, every loss opens a funnel near the truth. Try the noise burst, where only the two weighted losses do.", needle: "Near the truth, the two weighted losses form a funnel. The published and the linear loss drop to zero only at the truth itself, like a needle." };
   let y; function show() {
     $("model-caption").textContent = about[name === "reflection" || name === "echo" ? "long" : name !== "pitch_predictor" && input === "impulse" ? "open" : "needle"]; bars();
     const m = MODELS[name], fs = Engine.FS_EFFECT; $("model-text").textContent = m.text; $("model-key").textContent = `D = ${m.D} samples (${ms(m.D)})`; y = Engine.effect(name, INPUT[input], m.D, m.g, m.d); Diagrams.show($("model-diagram"), name);

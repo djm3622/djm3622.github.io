@@ -59,7 +59,7 @@
           <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><em>Remove the log.</em></div>
           <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><em>Remove the log and weight the low frequencies.</em></div>
         </div>
-        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking human loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation that does not depend on the delay cancels in the squared log-spectral distance. Its main part, derived in closed form, is almost constant at errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as measured for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and adding the weight raises the flat rate to 63%. On five other delay models, with slopes taken between integers, both remedies together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
+        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking human loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation independent of the delay cancels in the squared log-spectral distance. The main part of this distance, derived in closed form, is almost constant at errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle plucks and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and adding the weight raises the flat rate to 63%. On five other delay models, with slopes taken between integer delays, both remedies together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
       </section>
 
       <section class="content-section section-wide" id="string">
@@ -269,8 +269,8 @@
         <h2>Beyond strings</h2>
         <p class="section-intro">
           Echoes, reverberation and speech coding are built on delays too, and their inputs here are flat. The pitch predictor
-          repeats the case of the flat pluck. For the other four models, whose delays are longer, linear magnitudes are enough for an
-          impulse, and a noise burst needs the weight as well.
+          behaves like the flat pluck and needs the weight. On the other four models, with longer delays, removing the log is enough for an
+          impulse, which is a finding we cannot explain yet, while a noise burst needs the weight on linear magnitudes.
         </p>
         <div class="toolbar"><div class="seg wrap" id="model-tabs" role="group" aria-label="Delay model"></div></div>
         <div class="toolbar">
