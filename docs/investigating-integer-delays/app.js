@@ -70,6 +70,9 @@ function sliders(host, specs, state, onInput) { // specs: key, label, min, max, 
   });
   typeset(host); return () => rows.forEach((r) => r());
 }
+const fitMath = window.fitMath = (el = document) => el.querySelectorAll(".katex-display").forEach((d) => { // shrink a displayed equation that is wider than its panel
+  d.style.fontSize = ""; const k = d.querySelector(".katex"), html = d.querySelector(".katex-html"); if (!html || !d.clientWidth) return; const wide = Math.max(d.scrollWidth, html.scrollWidth); if (wide > d.clientWidth + 1) d.style.fontSize = `${Math.floor(98 * d.clientWidth / wide)}%`; });
+let fitTimer; addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitMath, 150); }); addEventListener("load", () => document.fonts.ready.then(() => fitMath()));
 function typeset(el) { if (window.renderMathInElement) renderMathInElement(el, { delimiters: [{ left: "\\(", right: "\\)", display: false }, { left: "\\[", right: "\\]", display: true }], throwOnError: false }); }
 
 /* ---------- sound and spectrograms ---------- */
@@ -153,7 +156,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   $("hero").innerHTML = forms.map((f) => `<div class="panel form-panel" style="--c:${COLOR[f]}"><div class="panel-title"><span>${CURVE[f]} loss</span><span class="score" id="hero-score-${f}"></span></div><canvas id="hero-${f}" height="230" role="img" aria-label="Marbles on the ${CURVE[f].toLowerCase()} loss"></canvas></div>`).join("");
   const captions = {
     triangle: "Each marble is one guess of a string's delay, and it rolls down the slope of its loss. For a triangle pluck, the log leaves most marbles stranded, and plain linear magnitudes already form a funnel. Now try the flat pluck.",
-    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel.",
+    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel. The weight on the log loss, not shown, makes an even wider funnel here, yet it finds only half as many strings once all parameters are learned (31% against 63%).",
   };
   const cache = {};
   function load() { curves = cache[kind] ||= landscape(kind, TRUTH); $("hero-caption").textContent = captions[kind]; drop(); }
@@ -268,7 +271,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   const values = Array.from({ length: 17 }, (_, i) => S(i - 8)), P = values[0];
   function paint() {
     const { c, w, h } = begin(el), small = w < 480, right = small ? w * 0.6 : w * 0.62, l = small ? 26 : 62, X = (v) => l + (v + 34) / 72 * (right - l), rowH = (h - 50) / M;
-    text(c, "Lobes of the target and the model", 4, 14, { color: INK, weight: 600 });
+    text(c, small ? "Target and model" : "Lobes of the target and the model", 4, 14, { color: INK, weight: 600 });
     for (let m = 1; m <= M; m++) {
       const base = 22 + m * rowH - 6, H = rowH - 20, max = Math.max(...Array.from({ length: m + 1 }, (_, j) => choose(m, j)));
       c.strokeStyle = GRID; c.lineWidth = 1; c.beginPath(); c.moveTo(l, base); c.lineTo(right, base); c.stroke(); text(c, small ? `${m}` : `near ${m === 1 ? "" : m}L`, 4, base - 4, { size: 11 });
@@ -303,7 +306,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
     for (const f of FORMS) if (on.has(f)) line(c, COUNT, (i) => X(LOW + i * STEP), (i) => Y(curves[f][i]), COLOR[f], f === "std" ? 1.2 : 1.9);
     c.strokeStyle = "#236b9e"; c.lineWidth = 2; c.beginPath(); c.moveTo(X(model), box.t); c.lineTo(X(model), h - 6); c.stroke();
     for (const f of FORMS) if (on.has(f)) dot(c, X(model), Y(at(curves[f], model)), 5, COLOR[f]);
-    const top = box.b + 36; text(c, "Does the slope point to the truth?", box.l, top - 8, { size: 11 });
+    const top = box.b + 36; text(c, "Does the slope point to the truth?", box.l, top - 8, { size: 11 }); text(c, "L", box.r, top - 8, { size: 12, align: "right", color: INK });
     FORMS.forEach((f, k) => {
       const y = top + k * 26; c.globalAlpha = on.has(f) ? 1 : 0.25; text(c, CURVE[f], box.l - 8, y + 7, { align: "right", color: INK, size: 11 }); text(c, `${Math.round(100 * shares[f])}%`, box.l - 8, y + 19, { align: "right", size: 10 });
       for (let i = 0; i < COUNT - 1; i++) { const L = LOW + (i + 0.5) * STEP; c.fillStyle = (curves[f][i + 1] - curves[f][i]) * (L - s.L) > 0 ? "#5aa877" : BAD; c.fillRect(X(LOW + i * STEP), y, X(LOW + (i + 1) * STEP) - X(LOW + i * STEP) + 0.4, 18); }
@@ -311,7 +314,9 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
     });
     const off = model - s.L, right = FORMS.filter((f) => slope(curves[f], model) * off > 0).map((f) => CURVE[f].toLowerCase()); el.setAttribute("aria-valuenow", model);
     $("loss-readout").innerHTML = Math.abs(off) < 0.5 ? "<strong>The model is at the true delay.</strong> Every loss is zero here." : `The model is <strong>${Math.abs(off).toFixed(0)} samples too ${off > 0 ? "long" : "short"}</strong>. Right here, ${right.length ? `the ${right.join(", ").replace(/, ([^,]*)$/, " and $1")} loss${right.length > 1 ? "es push" : " pushes"} it the right way` : "every loss pushes it the wrong way"}. The percentages count this over all delays.`;
+    $("loss-note").hidden = s.kind !== "flat"; soon();
   }
+  let hearing; const soon = () => { clearTimeout(hearing); hearing = setTimeout(() => { for (const [id, L] of [["loss-target-spec", s.L], ["loss-model-spec", model]]) { const x = Engine.string(s.kind, L, s.p, s.K, s.a, 9000); drawSpectrogram($(id), x, Engine.FS_STRING, 5000, 1024)(); } }, 120); };
   const later = () => { if (queued) return; queued = requestAnimationFrame(() => { queued = 0; compute(); }); };
   const refresh = sliders($("loss-sliders"), [
     { key: "L", label: "True delay \\(L_0\\)", min: 80, max: 250, step: 1, format: (v) => `${v} samples` }, { key: "p", label: "Pluck at \\(p\\)", min: 5, max: 65, step: 1, format: (v) => `${v} samples` },
@@ -332,8 +337,8 @@ const MODELS = {
   triangle: { name: "Triangle pluck", string: true }, flat: { name: "Flat pluck", string: true },
   reflection: { name: "Reflection", text: "One copy of the sound comes back once, as from a wall.", D: 2400, g: 0.7, d: 0 },
   echo: { name: "Echo", text: "The delayed sound is fed back, so it repeats and fades.", D: 2400, g: 0.7, d: 0 },
-  schroeder: { name: "Schroeder comb", text: "An echo so short that the repeats blend. It is the building block of classic digital reverberation.", D: 760, g: 0.88, d: 0 },
-  damped: { name: "Damped comb", text: "A Schroeder comb with a low-pass filter in the loop: each repeat is duller than the last, as in a real room.", D: 760, g: 0.88, d: 0.3 },
+  schroeder: { name: "Schroeder comb", text: "An echo so short that the repeats blend. It is the building block of classic digital reverberation.", D: 760, start: 830, g: 0.88, d: 0 },
+  damped: { name: "Damped comb", text: "A Schroeder comb with a low-pass filter in the loop: each repeat is duller than the last, as in a real room.", D: 760, start: 830, g: 0.88, d: 0.3 },
   pitch_predictor: { name: "Pitch predictor", text: "The long-term predictor of speech codecs. Its delay is the period of the voice.", D: 150, g: 0.75, d: 0 },
 };
 const EFFECTS = Object.keys(MODELS).filter((k) => !MODELS[k].string);
@@ -343,9 +348,9 @@ const ms = (D) => `${(D / 16).toFixed(D < 400 ? 1 : 0)} ms`;
 const live = (function () {
   const fsOf = () => (MODELS[model].string ? Engine.FS_STRING : Engine.FS_EFFECT), isString = () => MODELS[model].string;
   let model = "triangle", input = "impulse", truth, start, run = 0, fits = {}, map, mapRun = 0, workers = [], mapWorkers = [], refresh = () => {}, tally = {}, active = false, debounce, visible = false;
-  const defaults = { triangle: [{ L: 140, p: 42, K: 0.9, a: 0.4 }, { L: 195, p: 80 }], flat: [{ L: 140, p: 42, K: 0.85, a: 0.4 }, { L: 175, p: 60 }] };
+  const defaults = { triangle: [{ L: 140, p: 42, K: 0.92, a: 0.4 }, { L: 195, p: 80 }], flat: [{ L: 140, p: 42, K: 0.85, a: 0.4 }, { L: 175, p: 60 }] };
   $("live-models").innerHTML = `<div class="seg wrap" id="live-model" role="group" aria-label="Model">${Object.entries(MODELS).map(([k, m]) => `<button type="button" data-value="${k}" aria-pressed="${k === model}">${m.name}</button>`).join("")}</div>`;
-  $("live-panels").innerHTML = FORMS.map((f) => `<div class="panel form-panel" style="--c:${COLOR[f]}"><div class="panel-title"><span>${NAME[f]}</span><span class="score" id="live-score-${f}"></span></div><canvas class="pick" id="live-map-${f}" height="190" role="img" aria-label="Path of the ${NAME[f].toLowerCase()} fit on its loss"></canvas><canvas id="live-spec-${f}" height="84" role="img" aria-label="Spectrogram of the ${NAME[f].toLowerCase()} fit"></canvas><p class="live-values" id="live-values-${f}"></p><button type="button" class="link-button" id="live-play-${f}">▶ Play this fit</button></div>`).join("");
+  $("live-panels").innerHTML = FORMS.map((f) => `<div class="panel form-panel" style="--c:${COLOR[f]}"><div class="panel-title"><span>${NAME[f]}</span><span class="score" id="live-score-${f}"></span></div><canvas class="pick" id="live-map-${f}" height="190" role="img" aria-label="Path of the ${NAME[f].toLowerCase()} fit on its loss"></canvas><canvas id="live-spec-${f}" height="84" role="img" aria-label="Spectrogram of the ${NAME[f].toLowerCase()} fit"></canvas><p class="live-values" id="live-values-${f}"></p><p class="live-values letter-rate" id="live-letter-${f}"></p><button type="button" class="link-button" id="live-play-${f}">▶ Play this fit</button></div>`).join("");
   const longer = (o) => isString() ? Engine.string(model, Math.round(o.L), Math.round(o.p), o.K, o.a, 20000) : Engine.effect(model, INPUT[input], Math.round(o.D), o.g, o.d);
   const startState = () => (isString() ? { ...start, K: 0.9, a: 0.5 } : { ...start, g: 0.495, d: model === "damped" ? 0.9 * 0.2689 : 0 });
   const range = () => (isString() ? [LOW, HIGH] : Engine.EFFECTS[model].D), P_MAX = 135;
@@ -356,6 +361,7 @@ const live = (function () {
     stop(); fits = Object.fromEntries(FORMS.map((f) => [f, { path: [startState()], losses: [], step: 0 }]));
     FORMS.forEach((f) => { $(`live-score-${f}`).textContent = tally[f] ? `${tally[f][0]} of ${tally[f][1]} runs` : ""; $(`live-score-${f}`).className = "score"; values(f); paint(f); });
     $("live-status").textContent = "";
+    FORMS.forEach((f) => { $(`live-letter-${f}`).textContent = `In the letter: ${Math.round(isString() ? DATA.strings[model].mr[f][0] : DATA.effects[f][model][input])}% of fits`; });
   }
   function setup(changed) {
     clearTimeout(debounce);
@@ -379,8 +385,8 @@ const live = (function () {
   }
   function choose(name, keepInput) {
     model = name; tally = {}; const m = MODELS[name], [lo, hi] = range(); $("live-input-row").hidden = !!m.string; setModel(name); $("live-diagram-name").textContent = m.name; Diagrams.show($("live-diagram"), name); if (keepInput) { input = keepInput; setInput(input); }
-    if (m.string) [truth, start] = structuredClone(defaults[name]); else { truth = { D: m.D, g: m.g, d: m.d }; start = { D: Math.round(m.D + (hi - lo) * 0.14) }; }
-    $("live-caption").innerHTML = m.string ? "The maps show each loss over the loop delay \\(L\\) (across) and the plucking position \\(p\\) (up); dark is low. The cross marks the truth and the ring the start: tap a map to move it. Below each map is the spectrogram of the current fit." + (name === "triangle" ? " For a triangle, \\(p\\) and \\(L-p\\) sound the same, so there are two crosses." : "")
+    if (m.string) [truth, start] = structuredClone(defaults[name]); else { truth = { D: m.D, g: m.g, d: m.d }; start = { D: m.start || Math.round(m.D + (hi - lo) * 0.14) }; }
+    $("live-caption").innerHTML = m.string ? "The maps show each loss over the loop delay \\(L\\) (across) and the plucking position \\(p\\) (up); dark is low, and \\(K\\) and \\(a\\) are held at the truth. The cross marks the truth and the ring the start: tap a map to move it. Below each map is the spectrogram of the current fit." + (name === "triangle" ? " For a triangle, \\(p\\) and \\(L-p\\) sound the same, so there are two crosses." : "")
       : "Each curve is the loss against the delay \\(D\\), at whole-number delays and the true gain. The trail below it shows the path of the fit, with time running down. The slope in \\(D\\) is taken between the two neighboring whole numbers. Tap a curve to move the start.";
     typeset($("live-caption")); controls(); if (visible) setup();
   }
@@ -487,10 +493,10 @@ const live = (function () {
       }
       for (const r of [0.25, 0.5, 1, 2, 4]) text(c, r < 1 ? `1/${1 / r}` : `${r}`, b.l - 5, Y(r), { align: "right", base: "middle", size: 10 });
       text(c, "steps", (b.l + b.r) / 2, h - 4, { align: "center", size: 11 }); text(c, "0", b.l, h - 16, { size: 10 }); text(c, "1,500", b.r, h - 16, { size: 10, align: "right" });
-      $(`swarm-score-${f}`).textContent = now >= frames - 1 ? `${sum([...cell.found].map(Number))} of ${cell.count}` : `${home}`;
+      $(`swarm-score-${f}`).textContent = now >= frames - 1 ? `${sum([...cell.found].map(Number))} of ${cell.count} (${Math.round(100 * sum([...cell.found].map(Number)) / cell.count)}%)` : `${home}`;
     }
   }
-  const caption = () => { $("swarm-caption").innerHTML = `Loop delay of each fit divided by the true one, for the multi-resolution loss. Colored lines find both delays, gray ones do not. ${kind === "triangle" ? "Removing the log is what matters here. Many published fits reach the right loop but the wrong plucking position. The published and tilted log fits were run again to record their paths, so their counts differ by a few fits from the letter's rates below." : "Here neither remedy is enough alone: the best result needs linear magnitudes and the weight."}`; };
+  const caption = () => { $("swarm-caption").innerHTML = `Loop delay of each fit divided by the true one, for the multi-resolution loss. Colored lines find both delays, gray ones do not. ${kind === "triangle" ? "Removing the log is what matters here. Many published fits reach the right loop but the wrong plucking position. The published and tilted log fits were run again to record their paths, so their counts differ by a few fits from the letter's rates below (18% and 27%)." : "Here neither remedy is enough alone: the best result needs linear magnitudes and the weight."}`; };
   segment("swarm-pluck", (v) => { kind = v; t = STILL ? frames - 1 : 0; caption(); paint(); }); $("swarm-play").addEventListener("click", () => { t = 0; paint(); });
   caption(); FORMS.forEach((f) => canvasOf($(`swarm-${f}`), paint)); animateWhenVisible($("swarm"), (dt) => { if (t < frames - 1) { t = Math.min(frames - 1, t + dt * frames / 4500); paint(); } });
 })();
@@ -520,30 +526,42 @@ const live = (function () {
     for (const [key, color, dash] of [["triangle", "#c97700", []], ["flat", COLOR.tilt, [5, 4]]]) {
       line(c, 8, X, (k) => Y(O[key][k][0]), color, 1.8, dash); O[key].forEach(([m, lo, hi], k) => { c.strokeStyle = color; c.lineWidth = 1; c.beginPath(); c.moveTo(X(k), Y(lo)); c.lineTo(X(k), Y(hi)); c.stroke(); dot(c, X(k), Y(m), k === i ? 6 : 3.5, color); });
     }
-    text(c, "triangle", X(7), Y(O.triangle[7][0]) - 42 * (b.b - b.t) / 198, { align: "right", color: "#a86200" }); text(c, "flat", X(7), Y(0) - 10, { align: "right", color: COLOR.tilt }); $("offset-out").textContent = `${Math.round(O.triangle[i][0])}%`;
+    text(c, "triangle", X(7), Y(O.triangle[7][0]) - 42 * (b.b - b.t) / 198, { align: "right", color: "#a86200" }); text(c, "flat", X(7), Y(0) - 10, { align: "right", color: COLOR.tilt }); $("offset-out").innerHTML = i === 0 ? "log" : i === 7 ? "linear" : `ε = ${names[i]}`; $("offset-found").innerHTML = `Found: <strong>${Math.round(O.triangle[i][0])}%</strong> of triangle plucks, <strong>${Math.round(O.flat[i][0])}%</strong> of flat plucks.`;
   };
   $("offset").addEventListener("input", (e) => { i = +e.target.value; paint(); }); canvasOf(el, paint);
+})();
+
+(function reach() {
+  const bins = ["below 10%", "10 to 25%", "25 to 50%", "50 to 100%", "above 100%"];
+  $("reach").innerHTML = [["triangle", "Triangle pluck, linear loss", COLOR.lin], ["flat", "Flat pluck, tilted linear loss", COLOR.tilt]].map(([k, n, color]) => `<div><h4>${n}</h4>${DATA.reach[k].map(([m, lo, hi], i) => `<div class="bar" style="--c:${color}"><span>${bins[i]}</span><div class="track"><i class="fill" style="width:${m}%"></i><i class="ci" style="left:${lo}%;width:${hi - lo}%"></i></div><b>${Math.round(m)}%</b></div>`).join("")}</div>`).join("");
 })();
 
 /* ---------- 7. delay models ---------- */
 (function models() {
   let name = "pitch_predictor", input = "impulse";
   $("model-tabs").innerHTML = EFFECTS.map((k) => `<button type="button" data-value="${k}" aria-pressed="${k === name}">${MODELS[k].name}</button>`).join("");
+  const about = { long: "Most delays of this model are longer than the windows of the loss, so its frames see the repeats one by one, and every loss has some slope.", open: "With an impulse, every loss opens a funnel near the truth. Try the noise burst, where only the two weighted losses do.", needle: "Near the truth, the two weighted losses form a funnel. The published and the linear loss drop to zero only at the truth itself, like a needle." };
   let y; function show() {
+    $("model-caption").textContent = about[name === "reflection" || name === "echo" ? "long" : name !== "pitch_predictor" && input === "impulse" ? "open" : "needle"]; bars();
     const m = MODELS[name], fs = Engine.FS_EFFECT; $("model-text").textContent = m.text; $("model-key").textContent = `D = ${m.D} samples (${ms(m.D)})`; y = Engine.effect(name, INPUT[input], m.D, m.g, m.d); Diagrams.show($("model-diagram"), name);
     canvasOf($("model-wave"), () => { const { c, w, h } = begin($("model-wave")), n = Math.min(y.length, name === "pitch_predictor" && input === "impulse" ? 2400 : y.length), l = 38, r = w - 2, mid = h / 2; let peak = 0; for (const v of y) peak = Math.max(peak, Math.abs(v)); c.strokeStyle = "#236b9e"; c.lineWidth = 1; c.beginPath(); for (let px = 0; px < r - l; px++) { const a = Math.floor(px / (r - l) * n), b = Math.max(a + 1, Math.floor((px + 1) / (r - l) * n)); let lo = 0, hi = 0; for (let i = a; i < b; i++) { lo = Math.min(lo, y[i]); hi = Math.max(hi, y[i]); } c.moveTo(l + px + 0.5, mid - hi / peak * (mid - 4) - 0.5); c.lineTo(l + px + 0.5, mid - lo / peak * (mid - 4) + 0.5); } c.stroke(); }); painters.get($("model-wave"))();
     drawSpectrogram($("model-spec"), y, fs, 8000, 256)();
     const G = DATA.landscapes[`${name}-${input}`]; canvasOf($("model-landscape"), () => {
-      const { c, w, h } = begin($("model-landscape")), b = { l: 44, r: w - 12, t: 24, b: h - 38 }, lo = G.D[0], hi = G.D.at(-1), X = (v) => b.l + (v - lo) / (hi - lo) * (b.r - b.l), Y = (v) => b.b - v * (b.b - b.t); axes(c, b, { X, Y, xt: [lo, G.truth, hi], yt: [0, 0.5, 1], xl: "delay D (samples)" });
+      const { c, w, h } = begin($("model-landscape")), b = { l: 44, r: w - 12, t: w < 520 ? 40 : 24, b: h - 38 }, lo = G.D[0], hi = G.D.at(-1), X = (v) => b.l + (v - lo) / (hi - lo) * (b.r - b.l), Y = (v) => b.b - v * (b.b - b.t); axes(c, b, { X, Y, xt: [lo, G.truth, hi], yt: [0, 0.5, 1], xl: "delay D (samples)" });
       c.setLineDash([2, 3]); c.strokeStyle = INK; c.lineWidth = 1; c.beginPath(); c.moveTo(X(G.truth), b.t); c.lineTo(X(G.truth), b.b); c.stroke(); c.setLineDash([]); FORMS.forEach((f) => line(c, G.D.length, (i) => X(G.D[i]), (i) => Y(G[f][i]), COLOR[f], f === "tilt" ? 2.2 : 1.6));
-      const gap = w < 520 ? (w - 44) / 4 : 112; FORMS.forEach((f, k) => { const x = b.l + k * gap; c.fillStyle = COLOR[f]; c.fillRect(x, 7, 12, 4); text(c, NAME[f], x + 15, 13, { size: w < 520 ? 9.5 : 12, color: INK }); });
+      const small = w < 520; FORMS.forEach((f, k) => { const x = b.l + (small ? k % 2 : k) * 112, y = small && k > 1 ? 16 : 0; c.fillStyle = COLOR[f]; c.fillRect(x, y + 7, 12, 4); text(c, NAME[f], x + 15, y + 13, { size: 12, color: INK }); });
     }); painters.get($("model-landscape"))();
+  }
+  function bars() { // rates of the selected model
+    const R = DATA.effects, host = $("model-bars"); if (!host) return;
+    host.innerHTML = [["impulse", "impulse"], ["noise", "noise burst"]].map(([i, n]) => `<div><h4>${MODELS[name].name}, ${n}</h4>${FORMS.map((f) => `<div class="bar" style="--c:${COLOR[f]}"><span>${NAME[f]}</span><div class="track"><i class="fill" style="width:${R[f][name][i]}%"></i></div><b>${R[f][name][i]}%</b></div>`).join("")}</div>`).join("");
   }
   segment("model-tabs", (v) => { name = v; show(); }); segment("model-input", (v) => { input = v; show(); });
   $("model-play").addEventListener("click", () => play(y, Engine.FS_EFFECT)); $("model-live").addEventListener("click", () => live.open(name, input)); show();
   const R = DATA.effects; if (R) { // Table I
     const host = $("model-results"), cols = [...EFFECTS, "average"]; host.hidden = false;
-    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average">${[["impulse", "Impulse, average of the five models"], ["noise", "Noise burst, average of the five models"]].map(([i, n]) => `<div><h4>${n}</h4>${FORMS.map((f) => `<div class="bar" style="--c:${COLOR[f]}"><span>${NAME[f]}</span><div class="track"><i class="fill" style="width:${R[f].average[i]}%"></i></div><b>${R[f].average[i]}%</b></div>`).join("")}</div>`).join("")}</div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || "Average"}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
+    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average" id="model-bars"></div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || "Average"}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
+    typeset(host); bars();
   }
 })();
 

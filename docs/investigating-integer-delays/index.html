@@ -59,6 +59,7 @@
           <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><em>Remove the log.</em></div>
           <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><em>Remove the log and weight the low frequencies.</em></div>
         </div>
+        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking human loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation that does not depend on the delay cancels in the squared log-spectral distance. Its main part, derived in closed form, is almost constant at errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as measured for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and adding the weight raises the flat rate to 63%. On five other delay models, with slopes taken between integers, both remedies together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
       </section>
 
       <section class="content-section section-wide" id="string">
@@ -142,7 +143,8 @@
             <p>
               with \(\mathrm{Li}_2(x)=\sum_m x^m/m^2\), \(P(K)=2\,\mathrm{Li}_2(u)-\ln^2(1-u)\) and \(u=\tfrac12\bigl(1-\sqrt{1-K^2}\bigr)\).
               Between whole numbers a ripple of at most 3% of \(P(K)\) remains. The rest of the distance is small except in narrow dips
-              where \(L/L_0\) is a simple ratio. The letter has the proof, for inputs that do not depend on \(L\).
+              where \(L/L_0\) is a simple ratio. The letter has the proof, for inputs that do not depend on \(L\), such as the flat pluck. The
+              triangle pluck does depend on \(L\), so the proof does not cover it, and the letter tests it numerically.
             </p>
           </div>
         </div>
@@ -169,6 +171,15 @@
           <button type="button" class="action small" id="loss-model">▶ Model at this delay</button>
         </div>
         <p class="readout" id="loss-readout" aria-live="polite"></p>
+        <div class="string-grid">
+          <div class="panel"><div class="panel-title"><span>Target</span></div><canvas id="loss-target-spec" height="120" role="img" aria-label="Spectrogram of the target"></canvas></div>
+          <div class="panel"><div class="panel-title"><span>Model at this delay</span></div><canvas id="loss-model-spec" height="120" role="img" aria-label="Spectrogram of the model"></canvas></div>
+        </div>
+        <p class="scope-note" id="loss-note">
+          <strong>Slopes alone do not rank the losses.</strong> On the flat pluck, the tilted log points to the truth most often, because the log also
+          cancels the pluck's zero at frequency zero. Yet when all four parameters are learned with the multi-resolution loss, it finds both delays of
+          31% of the strings, and the tilted linear loss of 63%. <a href="#results">See the fits</a>.
+        </p>
         <p class="figure-caption">
           Mean absolute error of one spectrum of the whole sound, with all other parameters at the truth, each curve divided by its
           maximum. The weight is \(W(\omega)=1/(\omega^2+\omega_c^2)\) with \(\omega_c=2\pi/400\). Weighting the two spectra before a log
@@ -244,16 +255,22 @@
               \(\varepsilon\)). The more linear it gets, the more triangle plucks are found. The flat pluck stays at zero, because it needs the weight.
             </p>
             <div class="slider-row"><label for="offset">\(\varepsilon\)</label><input id="offset" type="range" min="0" max="7" step="1" value="0" /><output id="offset-out"></output></div>
+            <p id="offset-found" aria-live="polite"></p>
           </div>
           <div class="panel"><canvas id="offset-plot" height="260" role="img" aria-label="Share of strings found against the offset"></canvas></div>
         </div>
+      
+        <h3 class="subhead">How far can the start be?</h3>
+        <p class="section-intro">The losses with a slope are still local. Share of fits that find both delays, by the distance of the start from the true loop delay.</p>
+        <div class="bars-2" id="reach"></div>
       </section>
 
       <section class="content-section section-wide" id="models">
         <h2>Beyond strings</h2>
         <p class="section-intro">
-          Echoes, reverberation and speech coding are built on delays too. Their inputs here are flat, so these models
-          repeat the case of the flat pluck: one remedy is not enough, and on average both together work best.
+          Echoes, reverberation and speech coding are built on delays too, and their inputs here are flat. The pitch predictor
+          repeats the case of the flat pluck. For the other four models, whose delays are longer, linear magnitudes are enough for an
+          impulse, and a noise burst needs the weight as well.
         </p>
         <div class="toolbar"><div class="seg wrap" id="model-tabs" role="group" aria-label="Delay model"></div></div>
         <div class="toolbar">
@@ -270,11 +287,7 @@
           <div class="panel"><div class="panel-title"><span>Output</span><span class="key" id="model-key"></span></div><canvas id="model-wave" height="90" role="img" aria-label="Waveform"></canvas><canvas id="model-spec" height="130" role="img" aria-label="Spectrogram"></canvas></div>
         </div>
         <div class="panel gap"><div class="panel-title"><span>Multi-resolution loss against the delay</span><span class="key">one example, whole-number delays, gain at the truth</span></div><canvas id="model-landscape" height="260" role="img" aria-label="Loss against the delay for four losses"></canvas></div>
-        <p class="figure-caption">
-          The reflection and the echo have long delays, and short frames already show when a repeat arrives, so every loss has some slope.
-          The pitch predictor's delay is shorter than most frames. There, the two weighted losses form a wide funnel, and the linear loss is
-          almost level with a needle at the truth.
-        </p>
+        <p class="figure-caption" id="model-caption"></p>
         <div id="model-results" hidden></div>
       </section>
 
@@ -282,10 +295,11 @@
         <h2>Use it</h2>
         <p>For each resolution of a multi-resolution loss, replace the log term and the spectral convergence by one line:</p>
 <pre class="code"><code># X, Y: STFT magnitudes of the output and the target, (..., bins, frames)
-omega = torch.linspace(0, torch.pi, X.shape[-2])[:, None]
+omega = torch.linspace(0, torch.pi, X.shape[-2], device=X.device)[:, None]
 weight = 1 / (omega**2 + (2 * torch.pi / 400)**2)   # flat input
 # weight = 1                                        # input that already slopes
 loss = (weight * (X - Y).abs()).mean()</code></pre>
+        <p>This loss has another scale than the published one, so tune the learning rates again.</p>
         <p class="scope-note">
           <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder.
           All targets are synthetic, and the pluck or input is known. Recordings are untested. We suggest the weight for the
@@ -295,6 +309,14 @@ loss = (weight * (X - Y).abs()).mean()</code></pre>
           <a href="https://github.com/djm3622/investigating-integer-delays"><strong>Code</strong><span>Models, losses and the fitting code of the letter</span></a>
           <a href="#live"><strong>Try another sound</strong><span>Back to the live descent</span></a>
         </div>
+        <h3 class="subhead">Cite it</h3>
+<pre class="code" id="bibtex"><code>@misc{millard2026delays,
+  title  = {Why Log-Spectral Losses Hide Delays},
+  author = {Millard, David and Cogliati, Andrea},
+  year   = {2026},
+  note   = {Manuscript},
+  url    = {https://notdavidmill.dev/investigating-integer-delays/}
+}</code></pre>
       </section>
     </main>
 

@@ -21,7 +21,9 @@ const Diagrams = (function () {
     out.push(box(x + 460, y, "y[n]", 52), wire([x + 408, y], [x + 408, 222], [x + 236, 222]), box(x + 210, 222, sup("z", "−L"), 52, BLUE), wire([x + 184, 222], [x, 222], [x, 184]), gainUp(x, 165, "K"), wire([x, 146], [x, y + 15]), adder(x, y, { l: "+", b: "+" }));
     return out.join("");
   }
-  const svg = (w, h, name, body) => `<svg class="diagram" viewBox="0 0 ${w} ${h}" style="min-width:${w > 600 ? 680 : 0}px" role="img" aria-label="Signal flow of the ${name}"><defs><marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 .8L8 4L0 7.2z" fill="${INK}"/></marker></defs>${body}</svg>`;
+  let count = 0; const CUT = { 790: 268, 1024: 505 }; // a phone shows the wide diagrams in two rows, cut where the pluck enters the loop
+  const svg = (w, h, name, body) => { const all = draw1(w, h, name, body, 0, w, ""), cut = CUT[w]; return cut ? draw1(w, h, name, body, 0, w, " whole") + draw1(w, h, name + ", first part", body, 0, cut, " part") + draw1(w, h, name + ", second part", body, cut - 8, w, " part") : all; };
+  const draw1 = (w, h, name, body, from, to, kind) => { const id = `arrow${++count}`, scale = Math.min(1, (to - from) / 530); body = body.replaceAll("url(#arrow)", `url(#${id})`); return `<svg class="diagram${kind}" viewBox="${from} 0 ${to - from} ${h}"${kind === " part" ? ` style="width:${100 * scale}%"` : ""} role="img" aria-label="Signal flow of the ${name}"><defs><marker id="${id}" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 .8L8 4L0 7.2z" fill="${INK}"/></marker></defs>${body}</svg>`; };
 
   const draw = {
     flat() {
@@ -51,5 +53,5 @@ const Diagrams = (function () {
   };
   const comb = "H(z)=\\frac{1}{1-g\\,z^{-D}}";
   return { svg: (name) => (draw[name] || (() => draw.feedback(name)))(), equation: (name) => equations[name] || comb,
-    show(host, name) { host.innerHTML = `<div class="diagram-scroll">${this.svg(name)}</div><div class="diagram-equation"></div>`; if (window.katex) katex.render(this.equation(name), host.lastChild, { displayMode: true, throwOnError: false }); } };
+    show(host, name) { host.innerHTML = `<div>${this.svg(name)}</div><div class="diagram-equation"></div>`; if (window.katex) katex.render(this.equation(name), host.lastChild, { displayMode: true, throwOnError: false }); if (window.fitMath) fitMath(host); } };
 })();

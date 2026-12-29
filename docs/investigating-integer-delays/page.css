@@ -104,7 +104,6 @@ canvas.pick { cursor: crosshair; }
   .seg button { padding: .35rem .65rem; font-size: .84rem; }
 }
 @media (prefers-reduced-motion: reduce) { .bar .fill, .bar .loop, .bar .ci { transition: none; } }
-.diagram-scroll { overflow-x: auto; }
 .diagram { max-width: 900px; margin: 0 auto; }
 .diagram text { font-family: KaTeX_Main, "Times New Roman", Times, serif; }
 .diagram-equation { margin-top: .4rem; font-size: .95rem; }
@@ -114,3 +113,9 @@ canvas.pick { cursor: crosshair; }
 @media (max-width: 430px) { .diagram-equation { font-size: .72rem; } }
 .bars-2.average { margin-bottom: 1.6rem; }
 .results-table th[colspan] { text-align: center; }
+.diagram.part { display: none; }
+@media (max-width: 720px) { .diagram.whole { display: none; } .diagram.part { display: block; margin: 0 0 .4rem; } }
+.letter-rate { min-height: 0; margin-top: .1rem !important; color: var(--ink, #30333a); font-weight: 600; }
+.abstract { margin-top: 1.6rem; padding: .8rem 1.2rem; border: 1px solid #dfe3e7; border-radius: .35rem; }
+.abstract summary { cursor: pointer; font-weight: 600; }
+.equation-panel .katex-display { overflow: hidden; }
