@@ -565,7 +565,7 @@ const live = (function () {
 (function models() {
   let name = "pitch_predictor", input = "impulse";
   $("model-tabs").innerHTML = EFFECTS.map((k) => `<button type="button" data-value="${k}" aria-pressed="${k === name}">${MODELS[k].name}</button>`).join("");
-  const about = { all: "Near the truth, all four losses form a funnel.", impulse: " On these four models, removing the log is enough for an impulse. Why is not yet explained.", weighted: "Near the truth, the two weighted losses form a funnel. The published and the linear loss slope toward it weakly, unevenly or hardly at all, then drop in a needle." };
+  const about = { all: "Near the truth, all four losses form a funnel.", impulse: " On these four models, removing the log is enough for an impulse. We have not tested why.", weighted: "Near the truth, the two weighted losses form a funnel. The published and the linear loss slope toward it weakly, unevenly or hardly at all, then drop in a needle." };
   let y; function show() {
     $("model-caption").textContent = name === "pitch_predictor" || (input === "noise" && (name === "schroeder" || name === "damped")) ? about.weighted : about.all + (input === "impulse" ? about.impulse : ""); bars();
     const m = MODELS[name], fs = Engine.FS_EFFECT; $("model-text").textContent = m.text; $("model-key").textContent = `D = ${m.D} samples (${ms(m.D)})`; y = Engine.effect(name, INPUT[input], m.D, m.g, m.d); Diagrams.show($("model-diagram"), name);
@@ -584,8 +584,8 @@ const live = (function () {
   segment("model-tabs", (v) => { name = v; show(); }); segment("model-input", (v) => { input = v; show(); });
   $("model-play").addEventListener("click", () => play(y, Engine.FS_EFFECT)); $("model-live").addEventListener("click", () => live.open(name, input)); show();
   const R = DATA.effects; if (R) { // Table I
-    const host = $("model-results"), cols = ["average", ...EFFECTS]; host.hidden = false;
-    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average" id="model-bars"></div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || "Average"}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}${{ std: "", wlog: " (weight alone)", lin: " (log removed)", tilt: " (both)" }[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
+    const host = $("model-results"), AVERAGE = { first_four: "First four, average", average: "All five, average" }, cols = ["first_four", "average", ...EFFECTS]; host.hidden = false;
+    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average" id="model-bars"></div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || AVERAGE[k]}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}${{ std: "", wlog: " (weight alone)", lin: " ℓ₁ (log removed)", tilt: " ℓ₁ (both)" }[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
     typeset(host); bars();
   }
 })();
