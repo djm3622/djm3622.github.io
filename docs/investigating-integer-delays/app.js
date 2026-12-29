@@ -156,7 +156,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   $("hero").innerHTML = forms.map((f) => `<div class="panel form-panel" style="--c:${COLOR[f]}"><div class="panel-title"><span>${CURVE[f]} loss</span><span class="score" id="hero-score-${f}"></span></div><canvas id="hero-${f}" height="230" role="img" aria-label="Marbles on the ${CURVE[f].toLowerCase()} loss"></canvas></div>`).join("");
   const captions = {
     triangle: "Each marble is one guess of a string's delay, and it rolls down the slope of its loss. For a triangle pluck, the log leaves most marbles stranded, and plain linear magnitudes already form a funnel. Now try the flat pluck.",
-    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel. The weight on the log loss, not shown, makes an even wider funnel here, yet it finds only half as many strings once all parameters are learned (31% against 63%).",
+    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel. The weight on the log loss, not shown, makes an even wider funnel here. Yet once all parameters are learned with this one-spectrum loss, it finds 3% of flat plucks, against 29% for the tilted linear loss.",
   };
   const cache = {};
   function load() { curves = cache[kind] ||= landscape(kind, TRUTH); $("hero-caption").textContent = captions[kind]; drop(); }
