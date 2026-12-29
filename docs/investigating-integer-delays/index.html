@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="Project page for Why Log-Spectral Losses Hide Delays: interactive loss landscapes, sounds, and gradient descent that runs in the browser." />
+    <meta name="citation_title" content="Why Log-Spectral Losses Hide Delays" />
+    <meta name="citation_author" content="David Millard" />
+    <meta name="citation_author" content="Andrea Cogliati" />
+    <title>Why Log-Spectral Losses Hide Delays</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="katex/katex.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <main id="content">
+      <section class="paper-header section-narrow">
+        <h1>Why Log-Spectral Losses Hide Delays</h1>
+        <div class="authors" aria-label="Authors">
+          <span><a href="https://notdavidmill.dev/">David Millard</a></span>
+          <span>and</span>
+          <span>Andrea Cogliati</span>
+        </div>
+        <div class="affiliations"><span>University of Rochester</span></div>
+        <div class="link-row">
+          <a class="paper-link" href="https://github.com/djm3622/investigating-integer-delays"><span class="link-icon" aria-hidden="true">&lt;/&gt;</span><span>Code</span></a>
+          <a class="paper-link" href="#string"><span class="link-icon" aria-hidden="true">▶</span><span>Listen</span></a>
+          <a class="paper-link" href="#losses"><span class="link-icon" aria-hidden="true">◐</span><span>Losses</span></a>
+          <a class="paper-link" href="#live"><span class="link-icon" aria-hidden="true">↘</span><span>Live descent</span></a>
+          <a class="paper-link" href="#results"><span class="link-icon" aria-hidden="true">▤</span><span>Results</span></a>
+        </div>
+      </section>
+
+      <section class="section-wide overview-figure" aria-label="Marbles rolling down three losses">
+        <div class="toolbar">
+          <div class="seg" id="hero-pluck" role="group" aria-label="Pluck">
+            <button type="button" data-value="triangle" aria-pressed="true">Triangle pluck</button>
+            <button type="button" data-value="flat" aria-pressed="false">Flat pluck</button>
+          </div>
+          <button type="button" class="action" id="hero-drop">Drop the marbles again</button>
+        </div>
+        <div class="grid-3" id="hero"></div>
+        <p class="figure-caption" id="hero-caption"></p>
+      </section>
+
+      <section class="content-section section-narrow" id="summary">
+        <h2>In short</h2>
+        <p>
+          Differentiable synthesizers are usually fitted with a loss that compares <em>log</em> spectra, because
+          that is close to how we hear. For a delay, such as the loop that sets the pitch of a plucked string, this is a
+          poor choice. The logarithm cancels the shape of the input's spectrum, and what is left says that the
+          delay is wrong but not in which direction to move it.
+        </p>
+        <div class="recipe">
+          <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><em>Remove the log.</em></div>
+          <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><em>Remove the log and weight the low frequencies.</em></div>
+        </div>
+      </section>
+
+      <section class="content-section section-wide" id="string">
+        <h2>A pluck goes round a loop</h2>
+        <p class="section-intro">
+          A Karplus&ndash;Strong string is a short pluck that circulates in a loop. Each trip takes \(L\) samples, which sets
+          the pitch, and loses a little treble. Where the string is plucked, \(p\), sets the timbre. Change the string and play it.
+        </p>
+        <div class="toolbar">
+          <div class="seg" id="string-pluck" role="group" aria-label="Pluck">
+            <button type="button" data-value="triangle" aria-pressed="true">Triangle pluck</button>
+            <button type="button" data-value="flat" aria-pressed="false">Flat pluck</button>
+          </div>
+          <button type="button" class="action" id="string-play">▶ Pluck it</button>
+        </div>
+        <div class="string-grid">
+          <div class="panel"><div class="panel-title"><span>The loop</span><span class="key" id="loop-key"></span></div><canvas id="loop" height="270" role="img" aria-label="The wave travelling round the loop"></canvas></div>
+          <div class="panel"><div class="panel-title"><span>The sound</span><span class="key" id="spec-key"></span></div><canvas id="string-spec" height="270" role="img" aria-label="Spectrogram of the string"></canvas></div>
+        </div>
+        <div class="sliders" id="string-sliders"></div>
+        <div class="string-grid">
+          <div class="panel"><div class="panel-title"><span>One pluck</span><span class="key">excitation against time</span></div><canvas id="pluck-shape" height="150" role="img" aria-label="Shape of the pluck"></canvas></div>
+          <div class="panel"><div class="panel-title"><span>Its spectrum</span><span class="key" id="slope-key"></span></div><canvas id="pluck-spectrum" height="150" role="img" aria-label="Spectrum of the pluck"></canvas></div>
+        </div>
+        <div class="panel gap"><div class="panel-title"><span>The model</span><span class="key">orange: plucking position, blue: loop delay</span></div><div id="string-diagram"></div></div>
+        <p class="figure-caption">
+          The two plucks differ in one way that matters here. The triangle's spectrum falls steeply with frequency. The flat
+          pluck, an impulse and its reflection, has notches but no slope.
+        </p>
+      </section>
+
+      <section class="content-section section-wide" id="why">
+        <h2>Why the log hides the delay</h2>
+
+        <div class="step">
+          <div class="step-text">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>The log cancels the pluck</h3>
+            <p>
+              A string's spectrum is the pluck times the loop, \(X_L = B\,/\,(1-KG\,e^{-j\omega L})\), where \(B\) collects the pluck and
+              one pass through the loop filter. In decibels the product becomes a sum, so subtracting two strings removes \(B\).
+            </p>
+            <p>Switch the input: the linear difference changes, and the log difference does not move.</p>
+            <div class="seg" id="cancel-input" role="group" aria-label="Input">
+              <button type="button" data-value="flat" aria-pressed="false">Flat pluck</button>
+              <button type="button" data-value="slope" aria-pressed="true">Sloping input</button>
+              <button type="button" data-value="impulse" aria-pressed="false">Impulse</button>
+            </div>
+          </div>
+          <div class="panel"><canvas id="cancel" height="330" role="img" aria-label="Spectra of two strings and their linear and log differences"></canvas></div>
+        </div>
+
+        <div class="step">
+          <div class="step-text">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>What is left stops overlapping</h3>
+            <p>
+              Without the pluck, each string is a row of lobes in the cepstrum, near \(L\), \(2L\), \(3L\) and so on, and the log
+              distance measures how well the two rows overlap. Lobe \(m\) spans only \(m\) samples but moves by \(m\Delta\)
+              for a delay error \(\Delta\). From two samples on, nothing overlaps, and moving further apart changes nothing.
+            </p>
+            <div class="slider-row"><label for="lobe-delta">Error \(\Delta\)</label><input id="lobe-delta" type="range" min="-8" max="8" step="1" value="0" /><output id="lobe-out">0</output></div>
+            <button type="button" class="action small" id="lobe-play">Slide it</button>
+          </div>
+          <div class="panel"><canvas id="lobes" height="330" role="img" aria-label="Cepstral lobes of two strings and the resulting log distance"></canvas></div>
+        </div>
+
+        <div class="step">
+          <div class="step-text">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>So the loss is flat, exactly</h3>
+            <p>
+              For whole-number errors, the main part of the squared log distance takes three values. It is zero at the truth, partly up one sample away, and
+              \(P(K)\) everywhere else.
+            </p>
+          </div>
+          <div class="panel equation-panel">
+            \[
+            S(\Delta)=\begin{cases}0, & \Delta=0,\\[2pt] P(K)-\mathrm{Li}_2(K^2/4), & \Delta=\pm1,\\[2pt] P(K), & |\Delta|\ge 2,\end{cases}
+            \]
+            <p>
+              with \(\mathrm{Li}_2(x)=\sum_m x^m/m^2\), \(P(K)=2\,\mathrm{Li}_2(u)-\ln^2(1-u)\) and \(u=\tfrac12\bigl(1-\sqrt{1-K^2}\bigr)\).
+              Between whole numbers a ripple of at most 3% of \(P(K)\) remains. The rest of the distance is small except in narrow dips
+              where \(L/L_0\) is a simple ratio. The letter has the proof, for inputs that do not depend on \(L\).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-wide" id="losses">
+        <h2>Two remedies, four losses</h2>
+        <p class="section-intro">
+          Compare plain magnitudes instead of logs (<em>linear</em>), weight the error toward low frequencies (<em>tilt</em>), or do both.
+          Drag across the plot to move the model's delay. The strips show where the slope of each loss points
+          to the true delay.
+        </p>
+        <div class="toolbar">
+          <div class="seg" id="loss-pluck" role="group" aria-label="Pluck">
+            <button type="button" data-value="triangle" aria-pressed="false">Triangle pluck</button>
+            <button type="button" data-value="flat" aria-pressed="true">Flat pluck</button>
+          </div>
+          <div class="chips" id="loss-chips" role="group" aria-label="Losses shown"></div>
+        </div>
+        <div class="panel"><canvas id="landscape" class="draggable" height="400" tabindex="0" role="slider" aria-label="Loop delay of the model" aria-valuemin="67" aria-valuemax="269" aria-valuenow="180"></canvas></div>
+        <div class="sliders" id="loss-sliders"></div>
+        <div class="toolbar">
+          <button type="button" class="action small" id="loss-target">▶ Target</button>
+          <button type="button" class="action small" id="loss-model">▶ Model at this delay</button>
+        </div>
+        <p class="readout" id="loss-readout" aria-live="polite"></p>
+        <p class="figure-caption">
+          Mean absolute error of one spectrum of the whole sound, with all other parameters at the truth, each curve divided by its
+          maximum. The weight is \(W(\omega)=1/(\omega^2+\omega_c^2)\) with \(\omega_c=2\pi/400\). Weighting the two spectra before a log
+          would cancel, like the pluck. The tilted log weights the log error instead.
+        </p>
+      </section>
+
+      <section class="content-section results-section" id="live">
+        <div class="section-wide">
+          <h2>Run the descent yourself</h2>
+          <p class="section-intro">
+            This is the letter's experiment, running in your browser. Pick a sound and a start, and four losses fit
+            it side by side. All parameters are learned at once with Adam and the multi-resolution loss.
+          </p>
+          <div class="toolbar" id="live-models"></div>
+          <div class="toolbar" id="live-input-row" hidden>
+            <div class="seg" id="live-input" role="group" aria-label="Input">
+              <button type="button" data-value="impulse" aria-pressed="true">Impulse</button>
+              <button type="button" data-value="noise" aria-pressed="false">Noise burst</button>
+            </div>
+          </div>
+          <div class="panel live-diagram"><div class="panel-title"><span id="live-diagram-name"></span><span class="key">the outlined delays are what the fit looks for</span></div><div id="live-diagram"></div></div>
+          <div class="live-setup">
+            <div class="panel">
+              <div class="panel-title"><span>Target</span><span><button type="button" class="link-button" id="live-target-play">▶ Play</button> <button type="button" class="link-button" id="live-new">New random target</button></span></div>
+              <canvas id="live-target-spec" height="120" role="img" aria-label="Spectrogram of the target"></canvas>
+              <div class="sliders one" id="live-target-sliders"></div>
+            </div>
+            <div class="panel">
+              <div class="panel-title"><span>Start</span><span><button type="button" class="link-button" id="live-start-play">▶ Play</button> <button type="button" class="link-button" id="live-random">Random start</button></span></div>
+              <canvas id="live-start-spec" height="120" role="img" aria-label="Spectrogram of the start"></canvas>
+              <div class="sliders one" id="live-start-sliders"></div>
+            </div>
+          </div>
+          <div class="toolbar">
+            <button type="button" class="action big" id="live-run">Run all four</button>
+            <span class="key" id="live-status" aria-live="polite"></span>
+          </div>
+          <div class="live-grid" id="live-panels"></div>
+          <p class="figure-caption" id="live-caption"></p>
+        </div>
+      </section>
+
+      <section class="content-section section-wide" id="results">
+        <h2>The letter's fits on strings</h2>
+        <p class="section-intro">
+          Every line below is one fit of the letter's experiment: a different string or a different random start. A line that ends on the
+          dotted level with the right plucking position has found both delays.
+        </p>
+        <div class="toolbar">
+          <div class="seg" id="swarm-pluck" role="group" aria-label="Pluck">
+            <button type="button" data-value="triangle" aria-pressed="true">Triangle pluck</button>
+            <button type="button" data-value="flat" aria-pressed="false">Flat pluck</button>
+          </div>
+          <button type="button" class="action" id="swarm-play">Replay</button>
+        </div>
+        <div class="grid-4" id="swarm"></div>
+        <p class="figure-caption" id="swarm-caption"></p>
+
+        <h3 class="subhead">Is it only this loss?</h3>
+        <div class="metric-tabs" id="family-tabs" role="group" aria-label="Loss family"></div>
+        <p class="section-intro family-note" id="family-note"></p>
+        <div class="bars-2" id="family-bars"></div>
+        <div class="chart-legend">
+          <span><i class="solid"></i>Finds both delays</span><span><i class="open"></i>Finds the loop delay only</span><span><i class="whisker"></i>95% interval</span>
+        </div>
+
+        <h3 class="subhead">Fade the log out</h3>
+        <div class="step">
+          <div class="step-text">
+            <p>
+              Adding an offset inside the log, \(\ln(\varepsilon+|X|)\), turns the loss from logarithmic (small \(\varepsilon\)) to linear (large
+              \(\varepsilon\)). The more linear it gets, the more triangle plucks are found. The flat pluck stays at zero, because it needs the weight.
+            </p>
+            <div class="slider-row"><label for="offset">\(\varepsilon\)</label><input id="offset" type="range" min="0" max="7" step="1" value="0" /><output id="offset-out"></output></div>
+          </div>
+          <div class="panel"><canvas id="offset-plot" height="260" role="img" aria-label="Share of strings found against the offset"></canvas></div>
+        </div>
+      </section>
+
+      <section class="content-section section-wide" id="models">
+        <h2>Beyond strings</h2>
+        <p class="section-intro">
+          Echoes, reverberation and speech coding are built on delays too. Their inputs here are flat, like the
+          flat pluck, so the low-frequency weight matters again.
+        </p>
+        <div class="toolbar"><div class="seg wrap" id="model-tabs" role="group" aria-label="Delay model"></div></div>
+        <div class="toolbar">
+          <div class="seg" id="model-input" role="group" aria-label="Input">
+            <button type="button" data-value="impulse" aria-pressed="true">Impulse</button>
+            <button type="button" data-value="noise" aria-pressed="false">Noise burst</button>
+          </div>
+          <button type="button" class="action small" id="model-play">▶ Listen</button>
+          <button type="button" class="action small" id="model-live">Fit it live ↑</button>
+        </div>
+        <p class="readout" id="model-text"></p>
+        <div class="string-grid">
+          <div class="panel"><div class="panel-title"><span>The model</span></div><div id="model-diagram"></div></div>
+          <div class="panel"><div class="panel-title"><span>Output</span><span class="key" id="model-key"></span></div><canvas id="model-wave" height="90" role="img" aria-label="Waveform"></canvas><canvas id="model-spec" height="130" role="img" aria-label="Spectrogram"></canvas></div>
+        </div>
+        <div class="panel gap"><div class="panel-title"><span>Multi-resolution loss against the delay</span><span class="key">one example, whole-number delays, gain at the truth</span></div><canvas id="model-landscape" height="260" role="img" aria-label="Loss against the delay for four losses"></canvas></div>
+        <p class="figure-caption">
+          The reflection and the echo have long delays, and short frames already show when a repeat arrives, so every loss has some slope.
+          The pitch predictor's delay is shorter than most frames. There, the two weighted losses form a wide funnel, and the linear loss is
+          almost level with a needle at the truth.
+        </p>
+        <div id="model-results" hidden></div>
+      </section>
+
+      <section class="content-section section-narrow" id="use">
+        <h2>Use it</h2>
+        <p>For each resolution of a multi-resolution loss, replace the log term and the spectral convergence by one line:</p>
+<pre class="code"><code># X, Y: STFT magnitudes of the output and the target, (..., bins, frames)
+omega = torch.linspace(0, torch.pi, X.shape[-2])[:, None]
+weight = 1 / (omega**2 + (2 * torch.pi / 400)**2)   # flat input
+# weight = 1                                        # input that already slopes
+loss = (weight * (X - Y).abs()).mean()</code></pre>
+        <p class="scope-note">
+          <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder.
+          All targets are synthetic, and the pluck or input is known. Recordings are untested. We suggest the weight for the
+          multi-resolution loss only: it did not help the smooth loss.
+        </p>
+        <div class="resource-row">
+          <a href="https://github.com/djm3622/investigating-integer-delays"><strong>Code</strong><span>Models, losses and the fitting code of the letter</span></a>
+          <a href="#live"><strong>Try another sound</strong><span>Back to the live descent</span></a>
+        </div>
+      </section>
+    </main>
+
+    <script src="katex/katex.min.js"></script>
+    <script src="katex/auto-render.min.js"></script>
+    <script src="engine.js"></script>
+    <script src="data.js"></script>
+    <script src="diagrams.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

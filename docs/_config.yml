@@ -56,6 +56,10 @@ defaults:
       path: assets
     values:
       sitemap: false
+  - scope:
+      path: investigating-integer-delays
+    values:
+      sitemap: false
 
 # Build settings
 theme: minima
