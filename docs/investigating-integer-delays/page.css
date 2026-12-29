@@ -143,3 +143,8 @@ section[id], #ref-carson { scroll-margin-top: 3.2rem; }
 #section-menu a:hover { color: var(--blue); }
 #section-menu a[aria-current] { border-color: var(--blue); color: var(--text); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { #section-menu { transition: none; } }
+@media (max-width: 860px) { /* the model buttons wrap: separate pills */
+  .seg.wrap { gap: .45rem; border: 0; border-radius: 0; overflow: visible; background: none; }
+  .seg.wrap button, .seg.wrap button:last-child { border: 1px solid var(--border); border-radius: 999px; }
+  .seg.wrap button[aria-pressed="true"] { border-color: var(--blue); }
+}

@@ -344,7 +344,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   const LETTER = { // the letter's Fig. 1(d)
     triangle: "These percentages are for this one string. On average over the letter's 32 triangle plucks, the slope points to the truth at 55% of the delays with the log, 80% with the tilted log, 81% with the linear and 92% with the tilted linear loss. A coin toss gives 50%.",
     flat: "These percentages are for this one string. On average over the letter's 32 flat plucks, the slope points to the truth at 49% of the delays with the log, 74% with the tilted log, 50% with the linear and 64% with the tilted linear loss. A coin toss gives 50%." };
-  let hearing; const soon = () => { clearTimeout(hearing); hearing = setTimeout(() => { for (const [id, L] of [["loss-target-spec", s.L], ["loss-model-spec", model]]) { const x = Engine.string(s.kind, L, s.p, s.K, s.a, 9000); drawSpectrogram($(id), x, Engine.FS_STRING, 5000, 1024)(); } }, 120); };
+  let hearing; const soon = () => { clearTimeout(hearing); hearing = setTimeout(() => { for (const [id, L] of [["loss-target-spec", s.L], ["loss-model-spec", model]]) { const x = Engine.string(s.kind, L, s.p, s.K, s.a, 9000); drawSpectrogram($(id), x, Engine.FS_STRING, 2000, 1024)(); } }, 120); };
   let cost = 0, wait; const later = () => { // a slow device redraws once the slider rests
     clearTimeout(wait); if (cost > 80) { wait = setTimeout(() => { const t = performance.now(); compute(); cost = performance.now() - t; }, 140); return; }
     if (queued) return; queued = requestAnimationFrame(() => { queued = 0; const t = performance.now(); compute(); cost = performance.now() - t; }); };
@@ -570,9 +570,20 @@ const live = (function () {
 (function models() {
   let name = "pitch_predictor", input = "impulse";
   $("model-tabs").innerHTML = EFFECTS.map((k) => `<button type="button" data-value="${k}" aria-pressed="${k === name}">${MODELS[k].name}</button>`).join("");
-  const about = { all: "Near the truth, all four losses form a funnel.", impulse: " On these four models, removing the log is enough for an impulse. We have not tested why.", weighted: "Near the truth, the two weighted losses form a funnel. The published and the linear loss slope toward it weakly, unevenly or hardly at all, then drop in a needle.", combs: "The two weighted losses slope down to the truth from below and end in a narrow dip. Above it, the tilted linear loss rises again, while the tilted log stays almost flat. The published and the linear loss slope weakly, unevenly or hardly at all, then drop in a needle." };
+  const about = { // what each plot shows
+    "reflection-impulse": "All four losses form a wide funnel around the truth and level off far from it.",
+    "reflection-noise": "All four losses fall toward the truth from almost anywhere.",
+    "echo-impulse": "All four losses form a funnel around the truth. Farther out they are bumpy, with a false dip at half the true delay.",
+    "echo-noise": "All four losses form a funnel around the truth. Below it they soon level off, above it they keep rising unevenly.",
+    "schroeder-impulse": "All four losses form a narrow funnel at the truth and slope toward it only weakly from farther away. The published loss and the tilted log have a ridge on either side of the funnel.",
+    "schroeder-noise": "All four losses fall toward the truth from below. Above it, the published loss and the tilted log are almost flat, while the other two rise. At the truth, the two weighted losses open into a narrow funnel. The published and the linear loss drop in a needle.",
+    "damped-impulse": "All four losses form a funnel at the truth and slope toward it weakly from farther away. The funnel of the tilted log is the narrowest and has a ridge on either side.",
+    "damped-noise": "All four losses fall toward the truth from below. Above it, the tilted log stays almost flat and the other three rise. The published and the linear loss still end in a needle, and when the gain and the damping are learned too, each finds only 4% of the delays.",
+    "pitch_predictor-impulse": "The two weighted losses fall to zero in a wide funnel. The published and the linear loss also slope toward the truth, but they stay high and reach zero only in a needle.",
+    "pitch_predictor-noise": "The two weighted losses fall to zero in a wide funnel. The published loss slopes toward the truth but stays high, the linear loss is almost flat and jagged, and both reach zero only in a needle." };
+  const enough = " On these four models, removing the log is enough for an impulse. We have not tested why.";
   let y; function show() {
-    $("model-caption").textContent = name === "pitch_predictor" ? about.weighted : input === "noise" && (name === "schroeder" || name === "damped") ? about.combs : about.all + (input === "impulse" ? about.impulse : ""); bars();
+    $("model-caption").textContent = about[`${name}-${input}`] + (input === "impulse" && name !== "pitch_predictor" ? enough : ""); bars();
     const m = MODELS[name], fs = Engine.FS_EFFECT; $("model-text").textContent = m.text; $("model-key").textContent = `D = ${m.D} samples (${ms(m.D)})`; y = Engine.effect(name, INPUT[input], m.D, m.g, m.d); Diagrams.show($("model-diagram"), name);
     canvasOf($("model-wave"), () => { const { c, w, h } = begin($("model-wave")), n = Math.min(y.length, name === "pitch_predictor" && input === "impulse" ? 2400 : y.length), l = 38, r = w - 2, mid = h / 2; let peak = 0; for (const v of y) peak = Math.max(peak, Math.abs(v)); c.strokeStyle = "#236b9e"; c.lineWidth = 1; c.beginPath(); for (let px = 0; px < r - l; px++) { const a = Math.floor(px / (r - l) * n), b = Math.max(a + 1, Math.floor((px + 1) / (r - l) * n)); let lo = 0, hi = 0; for (let i = a; i < b; i++) { lo = Math.min(lo, y[i]); hi = Math.max(hi, y[i]); } c.moveTo(l + px + 0.5, mid - hi / peak * (mid - 4) - 0.5); c.lineTo(l + px + 0.5, mid - lo / peak * (mid - 4) + 0.5); } c.stroke(); }); painters.get($("model-wave"))();
     drawSpectrogram($("model-spec"), y, fs, 8000, name === "pitch_predictor" ? 1024 : 256)();
