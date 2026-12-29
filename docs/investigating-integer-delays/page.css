@@ -123,7 +123,7 @@ h1 { text-wrap: balance; }
 .recipe b { font-weight: 500; font-size: .92rem; }
 .figure-caption.fine { margin-top: .4rem; font-size: .84rem; }
 @media (max-width: 900px) {
-  .results-table { min-width: 860px; }
+  .results-table { min-width: 720px; }
   .results-table th:first-child:not([colspan]):is([rowspan], tbody th) { position: sticky; left: 0; z-index: 1; background: #fff; }
   .results-table tbody .ours th:first-child:first-child:first-child { background: #f7edf2; }
 }
