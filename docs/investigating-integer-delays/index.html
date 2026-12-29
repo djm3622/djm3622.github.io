@@ -29,9 +29,11 @@
         <div class="link-row">
           <a class="paper-link" href="https://github.com/djm3622/investigating-integer-delays"><span class="link-icon" aria-hidden="true">&lt;/&gt;</span><span>Code</span></a>
           <a class="paper-link" href="#string"><span class="link-icon" aria-hidden="true">▶</span><span>Listen</span></a>
+          <a class="paper-link" href="#why"><span class="link-icon" aria-hidden="true">?</span><span>Why</span></a>
           <a class="paper-link" href="#losses"><span class="link-icon" aria-hidden="true">◐</span><span>Losses</span></a>
           <a class="paper-link" href="#live"><span class="link-icon" aria-hidden="true">↘</span><span>Live descent</span></a>
           <a class="paper-link" href="#results"><span class="link-icon" aria-hidden="true">▤</span><span>Results</span></a>
+          <a class="paper-link" href="#models"><span class="link-icon" aria-hidden="true">↻</span><span>Beyond strings</span></a>
         </div>
       </section>
 
@@ -149,6 +151,32 @@
               triangle pluck does depend on \(L\), so the proof does not cover it, and the letter tests it numerically.
             </p>
           </div>
+        </div>
+
+        <div class="step">
+          <div class="step-text">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Without the log, the input's spectrum decides</h3>
+            <p>
+              Linear magnitudes keep the input. Its spectrum now sets how wide the lobes are. A flat spectrum gives narrow ones, which overlap only
+              close to the truth, so the loss is a notch. A spectrum that falls with frequency gives wide ones, and the loss becomes a funnel.
+            </p>
+            <p>
+              The triangle falls by itself. For the flat pluck, a weight \(W(\omega)=1/(\omega^2+\omega_c^2)\) on both spectra does the same. Switch it on.
+            </p>
+            <div class="weight-controls">
+              <div class="seg" id="weight-pluck" role="group" aria-label="Pluck">
+                <button type="button" data-value="triangle" aria-pressed="false">Triangle pluck</button>
+                <button type="button" data-value="flat" aria-pressed="true">Flat pluck</button>
+              </div>
+              <div class="seg" id="weight-on" role="group" aria-label="Weight">
+                <button type="button" data-value="off" aria-pressed="true">No weight</button>
+                <button type="button" data-value="on" aria-pressed="false">× weight</button>
+              </div>
+            </div>
+            <p class="fine-note">This picture is a heuristic in the letter, not a proof, and the triangle's case is tested numerically.</p>
+          </div>
+          <div class="panel"><canvas id="weight" height="400" role="img" aria-label="Spectrum of the pluck, the weight and their product, and the linear loss against the delay"></canvas></div>
         </div>
       </section>
 
@@ -301,10 +329,13 @@ omega = torch.linspace(0, torch.pi, X.shape[-2], device=X.device)[:, None]
 weight = 1 / (omega**2 + (2 * torch.pi / 400)**2)   # flat input
 # weight = 1                                        # input that already slopes
 loss = (weight * (X - Y).abs()).mean()</code></pre>
-        <p>This loss has another scale than the published one, so tune the learning rates again.</p>
+        <p>This loss has another scale than the published one, so tune the learning rates again. For triangle plucks, deleting only the log
+          term and keeping the spectral convergence does as well (72% of fits against 68%).</p>
         <p class="scope-note">
           <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder.
-          All targets are synthetic, and the pluck or input is known. Recordings are untested. The weight did not
+          All targets are synthetic, and the pluck or input is known. Recordings are untested.
+          The gains survive noise at &minus;40 dB: linear magnitudes find 73% of the triangle plucks (published: 1%) and the tilted linear loss 60% of the
+          flat ones. To find only the loop delay of one isolated string, its cepstral peak is a simpler way. The weight did not
           help the smooth loss, and it lowered the triangle rates of the DDSP and smooth losses below those of plain linear magnitudes. So we suggest it for
           flat inputs only, and not with the smooth loss.
         </p>

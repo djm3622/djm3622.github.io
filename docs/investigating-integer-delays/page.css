@@ -127,3 +127,5 @@ h1 { text-wrap: balance; }
   .results-table th:first-child:not([colspan]):is([rowspan], tbody th) { position: sticky; left: 0; z-index: 1; background: #fff; }
   .results-table tbody .ours th:first-child:first-child:first-child { background: #f7edf2; }
 }
+.weight-controls { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1rem; }
+.fine-note { color: var(--muted); font-size: .86rem; }

@@ -79,9 +79,10 @@ function typeset(el) { if (window.renderMathInElement) renderMathInElement(el, {
 let audio, playing;
 function play(x, fs) {
   audio ||= new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); playing?.stop();
-  let peak = 1e-9; for (const v of x) peak = Math.max(peak, Math.abs(v));
-  const buffer = audio.createBuffer(1, x.length, fs), y = buffer.getChannelData(0), fade = 400;
-  for (let i = 0; i < x.length; i++) y[i] = 0.6 * x[i] / peak * Math.min(1, (x.length - i) / fade);
+  let peak = 1e-9, loud = 1e-9; for (const v of x) peak = Math.max(peak, Math.abs(v)); // similar loudness for all sounds, as far as the peaks allow
+  for (let i = 0, n = Math.floor(fs / 5); i + n <= x.length; i += n) { let s = 0; for (let j = i; j < i + n; j++) s += x[j] * x[j]; loud = Math.max(loud, Math.sqrt(s / n)); }
+  const level = Math.min(0.95 / peak, 0.09 / loud), buffer = audio.createBuffer(1, x.length, fs), y = buffer.getChannelData(0), fade = 400;
+  for (let i = 0; i < x.length; i++) y[i] = level * x[i] * Math.min(1, (x.length - i) / fade);
   playing = audio.createBufferSource(); playing.buffer = buffer; playing.connect(audio.destination); playing.start();
 }
 const STOPS = [[252, 253, 191], [254, 176, 120], [241, 96, 93], [183, 55, 121], [114, 31, 129], [44, 17, 95], [8, 6, 24]].reverse();
@@ -156,7 +157,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   $("hero").innerHTML = forms.map((f) => `<div class="panel form-panel" style="--c:${COLOR[f]}"><div class="panel-title"><span>${CURVE[f]} loss</span><span class="score" id="hero-score-${f}"></span></div><canvas id="hero-${f}" height="230" role="img" aria-label="Marbles on the ${CURVE[f].toLowerCase()} loss"></canvas></div>`).join("");
   const captions = {
     triangle: "Each marble is one guess of a string's delay, and it rolls down the slope of its loss. For a triangle pluck, the log leaves most marbles stranded, and plain linear magnitudes already form a funnel. Now try the flat pluck.",
-    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel. The weight on the log loss, not shown, makes an even wider funnel here. Yet once all parameters are learned with this one-spectrum loss, it finds 3% of flat plucks, against 29% for the tilted linear loss.",
+    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel, although far starts still fail. The weight on the log loss, not shown, makes an even wider funnel here. Yet once all parameters are learned with this one-spectrum loss, it finds 3% of flat plucks, against 29% for the tilted linear loss.",
   };
   const cache = {};
   function load() { curves = cache[kind] ||= landscape(kind, TRUTH); $("hero-caption").textContent = captions[kind]; drop(); }
@@ -292,6 +293,30 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   canvasOf(el, paint); set(0);
 })();
 
+(function weight() {
+  const el = $("weight"), n = 700, lo = 0.004, w = Array.from({ length: n }, (_, i) => lo * (Math.PI / lo) ** (i / (n - 1))), cache = {}; let kind = "flat", on = false, u = 0;
+  const p = TRUTH.p, L = TRUTH.L, spectrum = {
+    flat: (v) => Math.abs(2 * Math.sin(v * p / 2)),
+    triangle: (v) => { const r = (L - p) - L * Math.cos(v * p) + p * Math.cos(v * L), i = L * Math.sin(v * p) - p * Math.sin(v * L); return Math.hypot(r, i) / (p * (L - p)) / (4 * Math.sin(v / 2) ** 2); } };
+  const db = (y) => { const m = Math.max(...y); return y.map((v) => 20 * Math.log10(v / m + 1e-9)); }, W0 = w.map((v) => 1 / (v * v + Engine.WC ** 2)), WD = db(W0);
+  const S = Object.fromEntries(Object.entries(spectrum).map(([k, f]) => { const e = w.map(f); return [k, [db(e), db(e.map((v, i) => v * W0[i]))]]; }));
+  function paint() {
+    const { c, w: width, h } = begin(el), l = 34, r = width - 10, X = (i) => l + i / (n - 1) * (r - l), top = { t: 26, b: 176 }, Y = (v) => top.t - clamp(v, -90, 0) / 90 * (top.b - top.t), [a, b] = S[kind], mix = a.map((v, i) => v + u * (b[i] - v)), color = u > 0.5 ? COLOR.tilt : COLOR.lin;
+    text(c, u > 0.5 ? "Pluck × weight, in dB" : "Spectrum of the pluck, in dB", 6, 14, { color: INK, weight: 600 }); text(c, "- - weight W", r, 14, { align: "right", color: COLOR.tilt });
+    for (const v of [0, -30, -60, -90]) { c.strokeStyle = GRID; c.lineWidth = 1; c.beginPath(); c.moveTo(l, Y(v)); c.lineTo(r, Y(v)); c.stroke(); text(c, `${v}`, l - 5, Y(v), { align: "right", base: "middle", size: 10 }); }
+    c.fillStyle = color + "22"; c.beginPath(); c.moveTo(l, top.b); mix.forEach((v, i) => c.lineTo(X(i), Y(v))); c.lineTo(r, top.b); c.fill();
+    if (u > 0) { c.globalAlpha = 0.45; line(c, n, X, (i) => Y(a[i]), "#8d979f", 1); c.globalAlpha = 1; }
+    line(c, n, X, (i) => Y(mix[i]), color, 1.4); c.globalAlpha = on ? 1 : 0.4; line(c, n, X, (i) => Y(WD[i]), COLOR.tilt, 1.6, [6, 4]); c.globalAlpha = 1;
+    text(c, "low frequencies", l, top.b + 15, { size: 11 }); text(c, "high →", r, top.b + 15, { align: "right", size: 11 });
+    const box = { l, r, t: 232, b: h - 32 }, curves = cache[kind], XL = (q) => box.l + (q - LOW) / (HIGH - LOW) * (box.r - box.l); text(c, u > 0.5 ? "Tilted linear loss" : "Linear loss", 6, 218, { color: INK, weight: 600 });
+    axes(c, box, { X: XL, Y: (v) => box.b - v * (box.b - box.t), xt: [70, L, 210, 260], yt: [0, 1], xl: "" }); text(c, "loop delay L of the model", (box.l + box.r) / 2 + 30, h - 3, { align: "center", size: 11 });
+    if (curves) { const y = (i) => box.b - (curves.lin[i] + u * (curves.tilt[i] - curves.lin[i])) * (box.b - box.t); c.fillStyle = color + "1c"; c.beginPath(); c.moveTo(box.l, box.b); for (let i = 0; i < COUNT; i++) c.lineTo(XL(LOW + i * STEP), y(i)); c.lineTo(box.r, box.b); c.fill(); line(c, COUNT, (i) => XL(LOW + i * STEP), y, color, 1.6); }
+  }
+  const load = () => { cache[kind] ||= landscape(kind, TRUTH); paint(); };
+  segment("weight-pluck", (v) => { kind = v; load(); }); segment("weight-on", (v) => { on = v === "on"; if (STILL) u = +on; paint(); });
+  canvasOf(el, paint); onceVisible(el, load); animateWhenVisible(el, (dt) => { const goal = +on; if (u === goal) return; u = clamp(u + Math.sign(goal - u) * dt / 700, 0, 1); paint(); });
+})();
+
 /* ---------- 4. losses ---------- */
 (function losses() {
   const el = $("landscape"), s = { ...TRUTH, kind: "flat" }, on = new Set(FORMS); let model = 180, curves, shares, queued;
@@ -360,7 +385,7 @@ const live = (function () {
   function reset() { // new target or start: forget the finished fits
     stop(); fits = Object.fromEntries(FORMS.map((f) => [f, { path: [startState()], losses: [], step: 0 }]));
     FORMS.forEach((f) => { $(`live-score-${f}`).textContent = tally[f] ? `${tally[f][0]} of ${tally[f][1]} runs` : ""; $(`live-score-${f}`).className = "score"; values(f); paint(f); });
-    $("live-status").textContent = "";
+    $("live-status").textContent = ""; FORMS.forEach((f) => { $(`live-play-${f}`).textContent = "▶ Play the start"; });
     FORMS.forEach((f) => { $(`live-letter-${f}`).textContent = `In the letter: ${Math.round(isString() ? DATA.strings[model].mr[f][0] : DATA.effects[f][model][input])}% of fits`; });
   }
   function setup(changed) {
@@ -440,7 +465,7 @@ const live = (function () {
   /* runs */
   function stop() { if (!active) return; active = false; run++; workers.forEach((w) => w.postMessage({ type: "stop" })); $("live-run").textContent = "Run all four"; $("live-status").textContent = "Stopped."; }
   function go() {
-    if (active) return stop(); reset(); if (!map) { clearTimeout(debounce); computeMap(); } active = true; const id = ++run; let left = FORMS.length; $("live-run").textContent = "Stop";
+    if (active) return stop(); reset(); if (!map) { clearTimeout(debounce); computeMap(); } active = true; FORMS.forEach((f) => { $(`live-play-${f}`).textContent = "▶ Play this fit"; }); const id = ++run; let left = FORMS.length; $("live-run").textContent = "Stop";
     if (!workers.length) workers = FORMS.map(() => new Worker("worker.js"));
     FORMS.forEach((f, k) => {
       const w = workers[k], fit = fits[f]; let painted = 0;
@@ -493,7 +518,7 @@ const live = (function () {
       }
       for (const r of [0.25, 0.5, 1, 2, 4]) text(c, r < 1 ? `1/${1 / r}` : `${r}`, b.l - 5, Y(r), { align: "right", base: "middle", size: 10 });
       text(c, "steps", (b.l + b.r) / 2, h - 4, { align: "center", size: 11 }); text(c, "0", b.l, h - 16, { size: 10 }); text(c, "1,500", b.r, h - 16, { size: 10, align: "right" });
-      $(`swarm-score-${f}`).textContent = now >= frames - 1 ? `${sum([...cell.found].map(Number))} of ${cell.count} (${Math.round(100 * sum([...cell.found].map(Number)) / cell.count)}%)` : `${home}`;
+      $(`swarm-score-${f}`).textContent = now >= frames - 1 ? `${sum([...cell.found].map(Number))} of ${cell.count} (${Math.round(100 * sum([...cell.found].map(Number)) / cell.count)}%)` : `${home} of ${cell.count}`;
     }
   }
   const caption = () => { $("swarm-caption").innerHTML = `Loop delay of each fit divided by the true one, for the multi-resolution loss. Colored lines find both delays, gray ones do not. ${kind === "triangle" ? "Removing the log is what matters here. Many published fits reach the right loop but the wrong plucking position. The published and tilted log fits were run again to record their paths, so their counts differ by a few fits from the letter's rates below (18% and 27%)." : "Here neither remedy is enough alone: the best result needs linear magnitudes and the weight."}`; };
@@ -503,7 +528,7 @@ const live = (function () {
 
 (function families() {
   const F = { mr: "Multi-resolution", ddsp: "DDSP", smooth: "Smooth", one: "Single spectrum" }, notes = {
-    mr: "Three window lengths; as published, a linear term (spectral convergence) plus a log term. This is the loss we suggest, linear for sloping inputs and with the weight for flat ones.",
+    mr: "Three window lengths; as published, a linear term (spectral convergence) plus a log term. We suggest one linear ℓ₁ term per window in its place, weighted for flat inputs.",
     ddsp: "Six window lengths; as published, linear plus log magnitudes. It never finds both delays as published.",
     smooth: "The squared error of ln(1 + |X|), which is nearly linear for quiet bins. Linear magnitudes still help the triangle, but the weight does not help the flat pluck.",
     one: "One spectrum of the whole sound, the case closest to the theory.",
@@ -548,8 +573,8 @@ const live = (function () {
     drawSpectrogram($("model-spec"), y, fs, 8000, 256)();
     const G = DATA.landscapes[`${name}-${input}`]; canvasOf($("model-landscape"), () => {
       const { c, w, h } = begin($("model-landscape")), b = { l: 44, r: w - 12, t: w < 520 ? 40 : 24, b: h - 38 }, lo = G.D[0], hi = G.D.at(-1), X = (v) => b.l + (v - lo) / (hi - lo) * (b.r - b.l), Y = (v) => b.b - v * (b.b - b.t); axes(c, b, { X, Y, xt: [lo, G.truth, hi], yt: [0, 0.5, 1], xl: "delay D (samples)" });
-      c.setLineDash([2, 3]); c.strokeStyle = INK; c.lineWidth = 1; c.beginPath(); c.moveTo(X(G.truth), b.t); c.lineTo(X(G.truth), b.b); c.stroke(); c.setLineDash([]); FORMS.forEach((f) => line(c, G.D.length, (i) => X(G.D[i]), (i) => Y(G[f][i]), COLOR[f], f === "tilt" ? 2.2 : 1.6));
-      const small = w < 520; FORMS.forEach((f, k) => { const x = b.l + (small ? k % 2 : k) * 112, y = small && k > 1 ? 16 : 0; c.fillStyle = COLOR[f]; c.fillRect(x, y + 7, 12, 4); text(c, NAME[f], x + 15, y + 13, { size: 12, color: INK }); });
+      c.setLineDash([2, 3]); c.strokeStyle = INK; c.lineWidth = 1; c.beginPath(); c.moveTo(X(G.truth), b.t); c.lineTo(X(G.truth), b.b); c.stroke(); c.setLineDash([]); FORMS.forEach((f) => line(c, G.D.length, (i) => X(G.D[i]), (i) => Y(G[f][i]), COLOR[f], f === "tilt" ? 2.2 : 1.6, f === "tilt" ? [7, 5] : []));
+      const small = w < 520; FORMS.forEach((f, k) => { const x = b.l + (small ? k % 2 : k) * 112, y = small && k > 1 ? 16 : 0; c.fillStyle = COLOR[f]; if (f === "tilt") { c.fillRect(x, y + 7, 5, 4); c.fillRect(x + 7, y + 7, 5, 4); } else c.fillRect(x, y + 7, 12, 4); text(c, NAME[f], x + 15, y + 13, { size: 12, color: INK }); });
     }); painters.get($("model-landscape"))();
   }
   function bars() { // rates of the selected model
