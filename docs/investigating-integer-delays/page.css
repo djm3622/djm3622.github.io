@@ -112,4 +112,5 @@ canvas.pick { cursor: crosshair; }
 .live-diagram { margin-bottom: 1rem; }
 #model-diagram { display: flex; flex-direction: column; justify-content: center; min-height: 230px; }
 @media (max-width: 430px) { .diagram-equation { font-size: .72rem; } }
-@media (max-width: 720px) { .diagram-scroll { background: linear-gradient(to left, rgba(47,49,56,.14), transparent 22px) right / 100% no-repeat; } }
+.bars-2.average { margin-bottom: 1.6rem; }
+.results-table th[colspan] { text-align: center; }

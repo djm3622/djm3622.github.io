@@ -218,7 +218,7 @@
   }
   // multiples of the learning rates, one per form, from the letter's rate search
   const STRING_RATE = { triangle: { std: 1 / 3, wlog: 1 / 3, lin: 1, tilt: 10 / 3 }, flat: { std: 1 / 3, wlog: 1, lin: 1 / 3, tilt: 1 } };
-  const EFFECT_RATE = { std: 1 / 3, wlog: 1, lin: 1, tilt: 1 };
+  const EFFECT_RATE = { std: 1 / 3, wlog: 1, lin: 1 / 3, tilt: 1 };
 
   class StringFit {
     constructor({ kind, form, truth, start, steps = 1500, low = 67, high = 269 }) {

@@ -541,9 +541,9 @@ const live = (function () {
   }
   segment("model-tabs", (v) => { name = v; show(); }); segment("model-input", (v) => { input = v; show(); });
   $("model-play").addEventListener("click", () => play(y, Engine.FS_EFFECT)); $("model-live").addEventListener("click", () => live.open(name, input)); show();
-  const R = DATA.effects; if (R) { // rates of Table I, once final
+  const R = DATA.effects; if (R) { // Table I
     const host = $("model-results"), cols = [...EFFECTS, "average"]; host.hidden = false;
-    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || "Average"}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
+    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average">${[["impulse", "Impulse, average of the five models"], ["noise", "Noise burst, average of the five models"]].map(([i, n]) => `<div><h4>${n}</h4>${FORMS.map((f) => `<div class="bar" style="--c:${COLOR[f]}"><span>${NAME[f]}</span><div class="track"><i class="fill" style="width:${R[f].average[i]}%"></i></div><b>${R[f].average[i]}%</b></div>`).join("")}</div>`).join("")}</div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || "Average"}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
   }
 })();
 
