@@ -339,8 +339,11 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
     });
     const off = model - s.L, right = FORMS.filter((f) => slope(curves[f], model) * off > 0).map((f) => CURVE[f].toLowerCase()); el.setAttribute("aria-valuenow", model);
     $("loss-readout").innerHTML = Math.abs(off) < 0.5 ? "<strong>The model is at the true delay.</strong> Every loss is zero here." : `The model is <strong>${Math.abs(off).toFixed(0)} samples too ${off > 0 ? "long" : "short"}</strong>. Right here, ${right.length ? `the ${right.join(", ").replace(/, ([^,]*)$/, " and $1")} loss${right.length > 1 ? "es push" : " pushes"} it the right way` : "every loss pushes it the wrong way"}. The percentages count this over all delays.`;
-    $("loss-note").hidden = s.kind !== "flat"; soon();
+    $("loss-letter").textContent = LETTER[s.kind]; $("loss-note").hidden = s.kind !== "flat"; soon();
   }
+  const LETTER = { // the letter's Fig. 1(d)
+    triangle: "These percentages are for this one string. On average over the letter's 32 triangle plucks, the slope points to the truth at 55% of the delays with the log, 80% with the tilted log, 81% with the linear and 92% with the tilted linear loss. A coin toss gives 50%.",
+    flat: "These percentages are for this one string. On average over the letter's 32 flat plucks, the slope points to the truth at 49% of the delays with the log, 74% with the tilted log, 50% with the linear and 64% with the tilted linear loss. A coin toss gives 50%." };
   let hearing; const soon = () => { clearTimeout(hearing); hearing = setTimeout(() => { for (const [id, L] of [["loss-target-spec", s.L], ["loss-model-spec", model]]) { const x = Engine.string(s.kind, L, s.p, s.K, s.a, 9000); drawSpectrogram($(id), x, Engine.FS_STRING, 5000, 1024)(); } }, 120); };
   let cost = 0, wait; const later = () => { // a slow device redraws once the slider rests
     clearTimeout(wait); if (cost > 80) { wait = setTimeout(() => { const t = performance.now(); compute(); cost = performance.now() - t; }, 140); return; }
@@ -497,8 +500,8 @@ const live = (function () {
   const randomStart = () => { const [lo, hi] = range(); if (isString()) { start.L = pick(lo, hi); start.p = pick(3, Math.min(P_MAX, start.L - 3)); } else start.D = pick(lo, hi); };
   $("live-random").addEventListener("click", () => { randomStart(); refresh(); setup("start"); });
   $("live-new").addEventListener("click", () => {
-    const [lo, hi] = range(); if (isString()) { truth.L = pick(lo + 3, hi - 3); truth.p = Math.round(truth.L * [0.1, 0.3, 0.5][pick(0, 2)]); truth.K = +(0.7 + 0.29 * Math.random()).toFixed(3); truth.a = pick(1, 9) / 10; }
-    else { const [a, b] = Engine.EFFECTS[model].g; truth.D = pick(lo + 1, hi - 1); truth.g = +(a + (b - a) * Math.random()).toFixed(2); } refresh(); setup("truth");
+    const [lo, hi] = range(); if (isString()) { const T = DATA.targets[model]; [truth.L, truth.p, truth.K, truth.a] = T[pick(0, T.length - 1)]; } // one of the letter's strings
+    else { const [a, b] = Engine.EFFECTS[model].g; truth.D = pick(lo + 1, hi - 1); truth.g = +(a + (b - a) * Math.random()).toFixed(2); if (model === "damped") truth.d = +(0.1 + 0.4 * Math.random()).toFixed(2); } refresh(); setup("truth");
   });
   choose(model); onceVisible($("live"), () => { visible = true; setup(); });
   return { open(name, inp) { visible = true; choose(name, inp); setup(); $(innerWidth < 720 ? "live-run" : "live").scrollIntoView({ block: innerWidth < 720 ? "center" : "start" }); } };
@@ -523,7 +526,7 @@ const live = (function () {
       $(`swarm-score-${f}`).textContent = now >= frames - 1 ? `${sum([...cell.found].map(Number))} of ${cell.count} (${Math.round(100 * sum([...cell.found].map(Number)) / cell.count)}%)` : `${home} of ${cell.count}`;
     }
   }
-  const caption = () => { $("swarm-caption").innerHTML = `Loop delay of each fit divided by the true one, for the multi-resolution loss. Colored lines find both delays, gray ones do not. ${kind === "triangle" ? "Removing the log is what matters here. Many published fits reach the right loop but the wrong plucking position. The published and tilted log fits were run again to record their paths, so their counts differ by a few fits from the letter's rates below (18% and 27%)." : "Here neither remedy is enough alone: the best result needs linear magnitudes and the weight."}`; };
+  const caption = () => { $("swarm-caption").innerHTML = `Loop delay of each fit divided by the true one, for the multi-resolution loss. Colored lines find both delays, gray ones do not. ${kind === "triangle" ? "Removing the log is what matters here. Many published fits reach the right loop but the wrong plucking position. The published and tilted log fits were run again to record their paths, so their counts differ by a few fits from the letter's rates below (21 and 32 of 120, or 18% and 27%)." : "Here neither remedy is enough alone: the best result needs linear magnitudes and the weight."}`; };
   segment("swarm-pluck", (v) => { kind = v; t = STILL ? frames - 1 : 0; caption(); paint(); }); $("swarm-play").addEventListener("click", () => { t = 0; paint(); });
   caption(); FORMS.forEach((f) => canvasOf($(`swarm-${f}`), paint)); animateWhenVisible($("swarm"), (dt) => { if (t < frames - 1) { t = Math.min(frames - 1, t + dt * frames / 4500); paint(); } });
 })();
@@ -567,12 +570,12 @@ const live = (function () {
 (function models() {
   let name = "pitch_predictor", input = "impulse";
   $("model-tabs").innerHTML = EFFECTS.map((k) => `<button type="button" data-value="${k}" aria-pressed="${k === name}">${MODELS[k].name}</button>`).join("");
-  const about = { all: "Near the truth, all four losses form a funnel.", impulse: " On these four models, removing the log is enough for an impulse. We have not tested why.", weighted: "Near the truth, the two weighted losses form a funnel. The published and the linear loss slope toward it weakly, unevenly or hardly at all, then drop in a needle." };
+  const about = { all: "Near the truth, all four losses form a funnel.", impulse: " On these four models, removing the log is enough for an impulse. We have not tested why.", weighted: "Near the truth, the two weighted losses form a funnel. The published and the linear loss slope toward it weakly, unevenly or hardly at all, then drop in a needle.", combs: "The two weighted losses slope down to the truth from below and end in a narrow dip. Above it, the tilted linear loss rises again, while the tilted log stays almost flat. The published and the linear loss slope weakly, unevenly or hardly at all, then drop in a needle." };
   let y; function show() {
-    $("model-caption").textContent = name === "pitch_predictor" || (input === "noise" && (name === "schroeder" || name === "damped")) ? about.weighted : about.all + (input === "impulse" ? about.impulse : ""); bars();
+    $("model-caption").textContent = name === "pitch_predictor" ? about.weighted : input === "noise" && (name === "schroeder" || name === "damped") ? about.combs : about.all + (input === "impulse" ? about.impulse : ""); bars();
     const m = MODELS[name], fs = Engine.FS_EFFECT; $("model-text").textContent = m.text; $("model-key").textContent = `D = ${m.D} samples (${ms(m.D)})`; y = Engine.effect(name, INPUT[input], m.D, m.g, m.d); Diagrams.show($("model-diagram"), name);
     canvasOf($("model-wave"), () => { const { c, w, h } = begin($("model-wave")), n = Math.min(y.length, name === "pitch_predictor" && input === "impulse" ? 2400 : y.length), l = 38, r = w - 2, mid = h / 2; let peak = 0; for (const v of y) peak = Math.max(peak, Math.abs(v)); c.strokeStyle = "#236b9e"; c.lineWidth = 1; c.beginPath(); for (let px = 0; px < r - l; px++) { const a = Math.floor(px / (r - l) * n), b = Math.max(a + 1, Math.floor((px + 1) / (r - l) * n)); let lo = 0, hi = 0; for (let i = a; i < b; i++) { lo = Math.min(lo, y[i]); hi = Math.max(hi, y[i]); } c.moveTo(l + px + 0.5, mid - hi / peak * (mid - 4) - 0.5); c.lineTo(l + px + 0.5, mid - lo / peak * (mid - 4) + 0.5); } c.stroke(); }); painters.get($("model-wave"))();
-    drawSpectrogram($("model-spec"), y, fs, 8000, 256)();
+    drawSpectrogram($("model-spec"), y, fs, 8000, name === "pitch_predictor" ? 1024 : 256)();
     const G = DATA.landscapes[`${name}-${input}`]; canvasOf($("model-landscape"), () => {
       const { c, w, h } = begin($("model-landscape")), b = { l: 44, r: w - 12, t: w < 520 ? 40 : 24, b: h - 38 }, lo = G.D[0], hi = G.D.at(-1), X = (v) => b.l + (v - lo) / (hi - lo) * (b.r - b.l), Y = (v) => b.b - v * (b.b - b.t); axes(c, b, { X, Y, xt: [lo, G.truth, hi], yt: [0, 0.5, 1], xl: "delay D (samples)" });
       c.setLineDash([2, 3]); c.strokeStyle = INK; c.lineWidth = 1; c.beginPath(); c.moveTo(X(G.truth), b.t); c.lineTo(X(G.truth), b.b); c.stroke(); c.setLineDash([]); FORMS.forEach((f) => line(c, G.D.length, (i) => X(G.D[i]), (i) => Y(G[f][i]), COLOR[f], f === "tilt" ? 2.2 : 1.6, f === "tilt" ? [7, 5] : []));

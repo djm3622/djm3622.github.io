@@ -64,7 +64,7 @@
           <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><b>Finds both delays of a triangle pluck: 18% as published, 68% without the log <small>(multi-resolution loss, one random start)</small>.</b><em>Remove the log.</em></div>
           <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><b>Finds both delays of a flat pluck: 0% as published, 63% with both changes <small>(multi-resolution loss, one random start)</small>.</b><em>Remove the log. The low frequencies may also need a weight.</em></div>
         </div>
-        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation independent of the delay cancels in the squared log-spectral distance. The main part of this distance, derived in closed form, is almost constant for errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle plucks and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and the weight raises the flat rate to 63%. On five other delay models, with loss slopes measured between integer delays, both together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
+        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking loudness perception. We show that this choice suits delays poorly. For a plucked string, any excitation independent of the delay cancels in the squared log-spectral distance. The main part of this distance, derived in closed form, is almost constant for errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as for a triangle pluck, whereas a flat input may need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle plucks and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and adding the weight raises the flat rate to 63%. On five other delay models, with slopes measured between integer delays, both changes together raise the average success rate from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
       </section>
 
       <section class="content-section section-wide" id="string">
@@ -207,6 +207,7 @@
           <button type="button" class="action small" id="loss-model">▶ Model at this delay</button>
         </div>
         <p class="readout" id="loss-readout" aria-live="polite"></p>
+        <p class="figure-caption" id="loss-letter"></p>
         <div class="string-grid">
           <div class="panel"><div class="panel-title"><span>Target</span></div><canvas id="loss-target-spec" height="120" role="img" aria-label="Spectrogram of the target"></canvas></div>
           <div class="panel"><div class="panel-title"><span>Model at this delay</span></div><canvas id="loss-model-spec" height="120" role="img" aria-label="Spectrogram of the model"></canvas></div>
@@ -228,7 +229,7 @@
           <h2>Run the descent yourself</h2>
           <p class="section-intro">
             This is the letter's experiment, running in your browser. Pick a sound and a start, and four losses fit
-            it side by side. All parameters are learned at once with Adam and the multi-resolution loss. The default starts are favorable, so try random ones too.
+            it side by side. All parameters are learned at once with Adam and the multi-resolution loss. The default starts are favorable, so try random ones too. For the two plucks, a new random target is one of the letter's strings.
           </p>
           <div class="toolbar" id="live-models"></div>
           <div class="toolbar" id="live-input-row" hidden>
@@ -335,18 +336,21 @@
       <section class="content-section section-narrow" id="use">
         <h2>Use it</h2>
         <p>For each resolution of a multi-resolution loss, replace the log term and the spectral convergence by one line:</p>
-<pre class="code"><code># X, Y: STFT magnitudes of the output and the target, (..., bins, frames)
+<pre class="code"><code># X, Y: STFT magnitudes of the output
+# and the target, (..., bins, frames)
 omega = torch.linspace(0, torch.pi, X.shape[-2], device=X.device)[:, None]
-weight = 1 / (omega**2 + (2 * torch.pi / 400)**2)   # flat input
-# weight = 1                                        # input that already slopes
+# flat input
+weight = 1 / (omega**2 + (2 * torch.pi / 400)**2)
+# input that already slopes: weight = 1
 loss = (weight * (X - Y).abs()).mean()</code></pre>
         <p>This loss has another scale than the published one, so tune the learning rates again. For triangle plucks, deleting only the log
           term and keeping the spectral convergence does as well (72% of fits against 68%).</p>
         <p>For echoes, combs and other delays with flat inputs, also take the slope between whole-number delays,
           \([\mathcal{L}(n+1)-\mathcal{L}(n-1)]/2\), and use the weight. Of the four losses, only the tilted linear one also works well with the
-          fractional-delay derivative. On strings, this choice changes little.</p>
+          fractional-delay derivative. On strings, this choice changes little for the published loss. The letter did not test it there with the others.</p>
         <p class="scope-note">
-          <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder.
+          <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder:
+          the tilted linear loss finds 79% of the flat plucks if \(K<0.96\), but only 22% from there on.
           All targets are synthetic, and the pluck or input is known. Recordings are untested.
           The gains survive noise at &minus;40 dB: linear magnitudes find 73% of the triangle plucks (published: 1%) and the tilted linear loss 60% of the
           flat ones. To find only the loop delay of one isolated string, its cepstral peak is a simpler way. The weight did not
@@ -354,7 +358,7 @@ loss = (weight * (X - Y).abs()).mean()</code></pre>
           flat inputs only, and not with the smooth loss.
         </p>
         <div class="resource-row">
-          <a href="https://github.com/djm3622/investigating-integer-delays"><strong>Code</strong><span>Models, losses and the fitting code of the letter</span></a>
+          <a href="https://github.com/djm3622/investigating-integer-delays"><strong>Code</strong><span>The models, the losses, and the letter's fits and slope test</span></a>
           <a href="#live"><strong>Try another sound</strong><span>Back to the live descent</span></a>
         </div>
         <h3 class="subhead">Built on</h3>
