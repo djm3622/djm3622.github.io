@@ -17,6 +17,8 @@
   <body>
     <a class="skip-link" href="#content">Skip to content</a>
 
+    <nav id="section-menu" aria-label="Sections"><a href="#string">Listen</a><a href="#why">Why</a><a href="#losses">Losses</a><a href="#live">Live descent</a><a href="#results">Results</a><a href="#models">Beyond strings</a><a href="#use">Use it</a></nav>
+
     <main id="content">
       <section class="paper-header section-narrow">
         <h1>Why Log-Spectral Losses Hide Delays</h1>
@@ -59,10 +61,10 @@
           delay is wrong but not in which direction to move it.
         </p>
         <div class="recipe">
-          <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><b>Finds both delays of a triangle pluck: 18% as published, 68% without the log.</b><em>Remove the log.</em></div>
-          <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><b>Finds both delays of a flat pluck: 0% as published, 63% with both changes.</b><em>Remove the log. The low frequencies may also need a weight.</em></div>
+          <div><strong>The input already slopes</strong><span>Its spectrum falls with frequency, as for a triangle pluck.</span><b>Finds both delays of a triangle pluck: 18% as published, 68% without the log <small>(multi-resolution loss, one random start)</small>.</b><em>Remove the log.</em></div>
+          <div><strong>The input is flat</strong><span>All frequencies are about equally strong, as for an impulse, noise or a flat pluck.</span><b>Finds both delays of a flat pluck: 0% as published, 63% with both changes <small>(multi-resolution loss, one random start)</small>.</b><em>Remove the log. The low frequencies may also need a weight.</em></div>
         </div>
-        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation independent of the delay cancels in the squared log-spectral distance. The main part of this distance, derived in closed form, is almost constant at errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle plucks and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and adding the weight raises the flat rate to 63%. On five other delay models, with loss slopes measured between integer delays, both remedies together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
+        <details class="abstract"><summary>Abstract of the letter</summary><p id="abstract">Differentiable audio models are often fitted with spectral losses that compare log magnitudes, mimicking loudness perception. We show that this choice is poorly suited to delays. For a plucked string, any excitation independent of the delay cancels in the squared log-spectral distance. The main part of this distance, derived in closed form, is almost constant for errors of two samples or more, and the rest is small except near simple delay ratios. Linear magnitudes keep the excitation, restoring a slope if its spectrum falls with frequency, as for a triangle pluck, whereas a flat input can also need a low-frequency weight. From one random start, a published multi-resolution loss finds both loop delay and plucking position for 18% of triangle plucks and no flat plucks. Linear magnitudes raise the triangle rate to 68%, and the weight raises the flat rate to 63%. On five other delay models, with loss slopes measured between integer delays, both together raise the average from 39% to 64% for an impulse and from 26% to 67% for noise.</p></details>
       </section>
 
       <section class="content-section section-wide" id="string">
@@ -187,6 +189,10 @@
           Drag across the plot to move the model's delay. The strips show where the slope of each loss points
           to the true delay.
         </p>
+        <p class="section-intro credit">
+          The weight follows <a href="#ref-carson">Carson, Wright and Bilbao</a>. They showed for a pure delay that a low-pass filter on the input or in the loss
+          widens the basin around the truth. The letter shows that a logarithm cancels such a filter.
+        </p>
         <div class="toolbar">
           <div class="seg" id="loss-pluck" role="group" aria-label="Pluck">
             <button type="button" data-value="triangle" aria-pressed="false">Triangle pluck</button>
@@ -206,7 +212,7 @@
           <div class="panel"><div class="panel-title"><span>Model at this delay</span></div><canvas id="loss-model-spec" height="120" role="img" aria-label="Spectrogram of the model"></canvas></div>
         </div>
         <p class="scope-note" id="loss-note">
-          <strong>Slopes alone do not rank the losses.</strong> On the flat pluck, the tilted log points to the truth most often, because the log also
+          <strong>Slopes alone need not rank losses.</strong> On the flat pluck, the tilted log points to the truth most often, because the log also
           cancels the pluck's zero at frequency zero. Yet when all four parameters are learned with this same one-spectrum loss, it finds both delays of only
           3% of the flat plucks, and the tilted linear loss of 29%. <a href="#results">See the rates</a> under "Single spectrum".
         </p>
@@ -302,6 +308,11 @@
           behaves like the flat pluck and needs the weight. On the other four models, with longer delays, removing the log is enough for an
           impulse (we have not tested why), while a noise burst needs the weight on linear magnitudes.
         </p>
+        <p class="section-intro">
+          All this holds when the slope is measured between whole-number delays, the <em>integer-difference slope</em>. With the fractional-delay
+          derivative of an ideal delay, which rings, only both remedies together work well: for an impulse, the tilted linear loss then finds 65% on average
+          over the five models, the linear loss 26% and the published one 7%.
+        </p>
         <div class="toolbar"><div class="seg wrap" id="model-tabs" role="group" aria-label="Delay model"></div></div>
         <div class="toolbar">
           <div class="seg" id="model-input" role="group" aria-label="Input">
@@ -331,6 +342,9 @@ weight = 1 / (omega**2 + (2 * torch.pi / 400)**2)   # flat input
 loss = (weight * (X - Y).abs()).mean()</code></pre>
         <p>This loss has another scale than the published one, so tune the learning rates again. For triangle plucks, deleting only the log
           term and keeping the spectral convergence does as well (72% of fits against 68%).</p>
+        <p>For echoes, combs and other delays with flat inputs, also take the slope between whole-number delays,
+          \([\mathcal{L}(n+1)-\mathcal{L}(n-1)]/2\), and use the weight. Of the four losses, only the tilted linear one also works well with the
+          fractional-delay derivative. On strings, this choice changes little.</p>
         <p class="scope-note">
           <strong>Limits.</strong> The losses with a slope are still local, so a far start can fail, and strings that ring for a long time are harder.
           All targets are synthetic, and the pluck or input is known. Recordings are untested.
@@ -343,6 +357,13 @@ loss = (weight * (X - Y).abs()).mean()</code></pre>
           <a href="https://github.com/djm3622/investigating-integer-delays"><strong>Code</strong><span>Models, losses and the fitting code of the letter</span></a>
           <a href="#live"><strong>Try another sound</strong><span>Back to the live descent</span></a>
         </div>
+        <h3 class="subhead">Built on</h3>
+        <ul class="references">
+          <li id="ref-carson">A. Carson, A. Wright and S. Bilbao, <a href="https://arxiv.org/abs/2601.04867">Gradient-Based Optimization of Modulation Effects</a>, J. Audio Eng. Soc., 2026. <span>The low-pass weight, for a pure delay.</span></li>
+          <li>R. Yamamoto, E. Song and J.-M. Kim, <a href="https://arxiv.org/abs/1910.11480">Parallel WaveGAN</a>, ICASSP, 2020, and C. J. Steinmetz and J. D. Reiss, <a href="https://github.com/csteinmetz1/auraloss">auraloss</a>, DMRN+15, 2020. <span>The multi-resolution loss.</span></li>
+          <li>J. Engel, L. Hantrakul, C. Gu and A. Roberts, <a href="https://arxiv.org/abs/2001.04643">DDSP: Differentiable Digital Signal Processing</a>, ICLR, 2020. <span>The DDSP loss.</span></li>
+          <li>S. Schwär and M. Müller, <a href="https://doi.org/10.1109/LSP.2023.3333205">Multi-Scale Spectral Loss Revisited</a>, IEEE Signal Process. Lett., 2023. <span>The smooth loss.</span></li>
+        </ul>
         <h3 class="subhead">Cite it</h3>
 <pre class="code" id="bibtex"><code>@misc{millard2026delays,
   title  = {Why Log-Spectral Losses Hide Delays},

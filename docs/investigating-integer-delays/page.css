@@ -129,3 +129,17 @@ h1 { text-wrap: balance; }
 }
 .weight-controls { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1rem; }
 .fine-note { color: var(--muted); font-size: .86rem; }
+.recipe small { color: var(--muted); font-size: .84rem; }
+.credit { margin-top: -.4rem; }
+.references { margin: 0; padding-left: 1.2rem; font-size: .92rem; }
+.references li { margin-bottom: .5rem; }
+.references span { color: var(--muted); }
+section[id], #ref-carson { scroll-margin-top: 3.2rem; }
+#section-menu { position: fixed; top: 0; left: 0; right: 0; z-index: 20; display: flex; gap: .2rem; padding: 0 .6rem; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--border); background: #fffffff2; transform: translateY(-110%); transition: transform 180ms ease; }
+#section-menu.shown { transform: none; }
+#section-menu a { flex: none; padding: .65rem .7rem; border-bottom: 2px solid transparent; color: var(--muted); font-size: .86rem; text-decoration: none; }
+#section-menu a:first-child { margin-left: auto; }
+#section-menu a:last-child { margin-right: auto; }
+#section-menu a:hover { color: var(--blue); }
+#section-menu a[aria-current] { border-color: var(--blue); color: var(--text); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { #section-menu { transition: none; } }

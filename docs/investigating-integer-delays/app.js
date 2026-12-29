@@ -157,7 +157,7 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
   $("hero").innerHTML = forms.map((f) => `<div class="panel form-panel" style="--c:${COLOR[f]}"><div class="panel-title"><span>${CURVE[f]} loss</span><span class="score" id="hero-score-${f}"></span></div><canvas id="hero-${f}" height="230" role="img" aria-label="Marbles on the ${CURVE[f].toLowerCase()} loss"></canvas></div>`).join("");
   const captions = {
     triangle: "Each marble is one guess of a string's delay, and it rolls down the slope of its loss. For a triangle pluck, the log leaves most marbles stranded, and plain linear magnitudes already form a funnel. Now try the flat pluck.",
-    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel, although far starts still fail. The weight on the log loss, not shown, makes an even wider funnel here. Yet once all parameters are learned with this one-spectrum loss, it finds 3% of flat plucks, against 29% for the tilted linear loss.",
+    flat: "For a flat pluck, removing the log is not enough: both the log and the linear loss are level with a narrow notch at the true delay (dotted line). A weight on the low frequencies opens the funnel, although far starts still fail. The weight on the log loss, not shown, makes an even wider funnel here. Yet once all parameters are learned with this one-spectrum loss, the tilted log finds 3% of flat plucks, against 29% for the tilted linear loss.",
   };
   const cache = {};
   function load() { curves = cache[kind] ||= landscape(kind, TRUTH); $("hero-caption").textContent = captions[kind]; drop(); }
@@ -342,7 +342,9 @@ const share = (curve, L0) => { let n = 0, good = 0; for (let i = 0; i < COUNT - 
     $("loss-note").hidden = s.kind !== "flat"; soon();
   }
   let hearing; const soon = () => { clearTimeout(hearing); hearing = setTimeout(() => { for (const [id, L] of [["loss-target-spec", s.L], ["loss-model-spec", model]]) { const x = Engine.string(s.kind, L, s.p, s.K, s.a, 9000); drawSpectrogram($(id), x, Engine.FS_STRING, 5000, 1024)(); } }, 120); };
-  const later = () => { if (queued) return; queued = requestAnimationFrame(() => { queued = 0; compute(); }); };
+  let cost = 0, wait; const later = () => { // a slow device redraws once the slider rests
+    clearTimeout(wait); if (cost > 80) { wait = setTimeout(() => { const t = performance.now(); compute(); cost = performance.now() - t; }, 140); return; }
+    if (queued) return; queued = requestAnimationFrame(() => { queued = 0; const t = performance.now(); compute(); cost = performance.now() - t; }); };
   const refresh = sliders($("loss-sliders"), [
     { key: "L", label: "True delay \\(L_0\\)", min: 80, max: 250, step: 1, format: (v) => `${v} samples` }, { key: "p", label: "Pluck at \\(p\\)", min: 5, max: 65, step: 1, format: (v) => `${v} samples` },
     { key: "K", label: "Loop gain \\(K\\)", min: 0.7, max: 0.95, step: 0.01, format: (v) => v.toFixed(2) }, { key: "a", label: "All-pass \\(a\\)", min: 0.1, max: 0.9, step: 0.05, format: (v) => v.toFixed(2) },
@@ -470,11 +472,11 @@ const live = (function () {
     FORMS.forEach((f, k) => {
       const w = workers[k], fit = fits[f]; let painted = 0;
       w.onmessage = ({ data }) => {
-        if (data.run !== id) return; fit.path.push(...data.states); fit.step = data.step; paint(f); values(f);
-        const s = $(`live-score-${f}`); s.textContent = `${Math.round(100 * data.step / data.steps)}%`; const now = performance.now(); if (now - painted > 350 || data.done) { painted = now; spec($(`live-spec-${f}`), data.state); }
+        if (id !== run) return; fit.path.push(...data.states); fit.step = data.step; paint(f); values(f);
+        const s = $(`live-score-${f}`); s.textContent = `step ${data.step.toLocaleString("en-US")} of ${data.steps.toLocaleString("en-US")}`; const now = performance.now(); if (now - painted > 350 || data.done) { painted = now; spec($(`live-spec-${f}`), data.state); }
         if (data.done) {
-          fit.found = data.found; tally[f] ||= [0, 0]; tally[f][1]++; tally[f][0] += data.found.both; s.textContent = data.found.both ? "found it" : data.found.delay && isString() ? "loop only" : "missed"; s.className = "score " + (data.found.both ? "win" : "lose"); paint(f);
-          if (!--left) { active = false; $("live-run").textContent = "Run all four"; const n = tally[f][1]; $("live-status").textContent = `After ${n} run${n > 1 ? "s" : ""}: ` + FORMS.map((q) => `${NAME[q].toLowerCase()} ${tally[q][0]}`).join(", ") + ". Try another start."; }
+          fit.found = data.found; s.textContent = data.found.both ? "found it" : data.found.delay && isString() ? "loop only" : "missed"; s.className = "score " + (data.found.both ? "win" : "lose"); paint(f);
+          if (!--left) { FORMS.forEach((q) => { tally[q] ||= [0, 0]; tally[q][1]++; tally[q][0] += fits[q].found.both; }); active = false; $("live-run").textContent = "Run all four"; const n = tally[f][1]; $("live-status").textContent = `After ${n} run${n > 1 ? "s" : ""}: ` + FORMS.map((q) => `${NAME[q].toLowerCase()} ${tally[q][0]}`).join(", ") + ". Try another start."; }
         }
       };
       w.postMessage({ type: "fit", run: id, form: f, ...(isString() ? { kind: model } : { name: model, input: INPUT[input] }), truth: { ...truth }, start: { ...start } });
@@ -517,7 +519,7 @@ const live = (function () {
         line(c, now + 1, X, y, wins ? COLOR[f] : "#9aa3ad66", wins ? 1.1 : 0.8); if (now < frames - 1) dot(c, X(now), y(now), 1.7, wins ? COLOR[f] : "#8b95a0", null); if (wins && Math.abs(y(now) - Y(1)) < 1) home++;
       }
       for (const r of [0.25, 0.5, 1, 2, 4]) text(c, r < 1 ? `1/${1 / r}` : `${r}`, b.l - 5, Y(r), { align: "right", base: "middle", size: 10 });
-      text(c, "steps", (b.l + b.r) / 2, h - 4, { align: "center", size: 11 }); text(c, "0", b.l, h - 16, { size: 10 }); text(c, "1,500", b.r, h - 16, { size: 10, align: "right" });
+      if (kind === "triangle" && (f === "std" || f === "wlog")) text(c, "our rerun", b.r, b.t + 8, { size: 11, align: "right" }); text(c, "steps", (b.l + b.r) / 2, h - 4, { align: "center", size: 11 }); text(c, "0", b.l, h - 16, { size: 10 }); text(c, "1,500", b.r, h - 16, { size: 10, align: "right" });
       $(`swarm-score-${f}`).textContent = now >= frames - 1 ? `${sum([...cell.found].map(Number))} of ${cell.count} (${Math.round(100 * sum([...cell.found].map(Number)) / cell.count)}%)` : `${home} of ${cell.count}`;
     }
   }
@@ -584,10 +586,21 @@ const live = (function () {
   segment("model-tabs", (v) => { name = v; show(); }); segment("model-input", (v) => { input = v; show(); });
   $("model-play").addEventListener("click", () => play(y, Engine.FS_EFFECT)); $("model-live").addEventListener("click", () => live.open(name, input)); show();
   const R = DATA.effects; if (R) { // Table I
-    const host = $("model-results"), AVERAGE = { first_four: "First four, average", average: "All five, average" }, cols = ["first_four", "average", ...EFFECTS]; host.hidden = false;
-    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average" id="model-bars"></div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || AVERAGE[k]}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}${{ std: "", wlog: " (weight alone)", lin: " ℓ₁ (log removed)", tilt: " ℓ₁ (both)" }[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
+    const host = $("model-results"), AVERAGE = { first_four: "Average, first four", average: "Average, all five" }, cols = ["first_four", "average", ...EFFECTS]; host.hidden = false;
+    host.innerHTML = `<h3 class="subhead">How often each loss finds the delay</h3><div class="bars-2 average" id="model-bars"></div><div class="table-scroll"><table class="results-table"><thead><tr><th rowspan="2">Loss</th>${cols.map((k) => `<th colspan="2">${MODELS[k]?.name || AVERAGE[k]}</th>`).join("")}</tr><tr>${cols.map(() => "<th>Impulse</th><th>Noise</th>").join("")}</tr></thead><tbody>${FORMS.map((f) => `<tr class="${f === "tilt" ? "ours" : ""}"><th>${NAME[f]}</th>${cols.map((k) => ["impulse", "noise"].map((i) => { const v = R[f][k][i], best = Math.max(...FORMS.map((q) => R[q][k][i])); return `<td class="${v === best ? "best" : ""}">${v}%</td>`; }).join("")).join("")}</tr>`).join("")}</tbody></table></div><p class="figure-caption">${R.note}</p>`;
     typeset(host); bars();
   }
 })();
 
 typeset(document.body);
+
+/* ---------- section menu: appears once the header has scrolled away ---------- */
+(function menu() {
+  const bar = $("section-menu"), links = [...bar.querySelectorAll("a")], parts = links.map((a) => document.querySelector(a.hash)); let now, queued;
+  const update = () => {
+    queued = 0; const shown = document.querySelector(".link-row").getBoundingClientRect().bottom < 0; bar.classList.toggle("shown", shown); bar.inert = !shown;
+    const i = parts.findLastIndex((p) => p.getBoundingClientRect().top < innerHeight * 0.35); if (i === now) return; now = i;
+    links.forEach((a, k) => { if (k === i) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }); const a = links[i]; if (a) bar.scrollTo({ left: a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2 });
+  };
+  addEventListener("scroll", () => { queued ||= requestAnimationFrame(update); }, { passive: true }); update();
+})();
