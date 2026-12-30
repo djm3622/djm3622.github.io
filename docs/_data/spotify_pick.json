@@ -1,29 +1,31 @@
 {
   "schema_version": 3,
   "enabled": true,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "playlist_pool_hash": "2df553059d2de305",
   "playlist": {
-    "id": "38PmYBLrKbhBUlywggIVkP",
-    "name": "void",
-    "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
-    "description": "A 27-track mix spanning 4 artists, led by Lil Tecca, Ken Carson, and Kodak Black."
+    "id": "1K3uznQ2lcsxnDk0MMQDZB",
+    "name": "zeke",
+    "url": "https://open.spotify.com/playlist/1K3uznQ2lcsxnDk0MMQDZB",
+    "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d6170f553e7eaddb0ebc5c6d",
+    "description": "A 110-track mix spanning 69 artists, led by PinkPantheress, piri, and Tommy Villiers."
   },
   "track": {
-    "id": "1KRZrgvPhUt0HbIdDQZJ0S",
-    "name": "Irish Goodbye",
+    "id": "2kvLtYfQaojEnPJ2zkozhr",
+    "name": "player 2",
     "artists": [
-      "Lil Tecca"
+      "piri",
+      "Tommy Villiers",
+      "piri & tommy"
     ],
-    "artist_label": "Lil Tecca",
-    "url": "https://open.spotify.com/track/1KRZrgvPhUt0HbIdDQZJ0S",
-    "embed_url": "https://open.spotify.com/embed/track/1KRZrgvPhUt0HbIdDQZJ0S?utm_source=generator",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b27386c8cd0e15776fa1e18715ec",
+    "artist_label": "piri, Tommy Villiers, piri & tommy",
+    "url": "https://open.spotify.com/track/2kvLtYfQaojEnPJ2zkozhr",
+    "embed_url": "https://open.spotify.com/embed/track/2kvLtYfQaojEnPJ2zkozhr?utm_source=generator",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b273bcf683bad9ca8297e76f2408",
     "album": {
-      "id": "0CLqdKIh14TmKqLZCs9dml",
-      "name": "DOPAMINE",
-      "url": "https://open.spotify.com/album/0CLqdKIh14TmKqLZCs9dml"
+      "id": "4AueWk2dGXqbMFx7ogEAs7",
+      "name": "froge.mp3",
+      "url": "https://open.spotify.com/album/4AueWk2dGXqbMFx7ogEAs7"
     }
   }
 }
