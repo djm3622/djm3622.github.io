@@ -27,7 +27,7 @@
       "name": "illumi",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/5IvibMktz0TzHg6JyIXzSm",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84afb44b01a3d32c32793567d3",
       "total_tracks": 316,
       "sampled_tracks": 316,
       "sample_coverage_pct": 100.0,
@@ -81,7 +81,7 @@
       "name": "void",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/38PmYBLrKbhBUlywggIVkP",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845aecdf088fdbb79ab6fe31a0",
       "total_tracks": 27,
       "sampled_tracks": 27,
       "sample_coverage_pct": 100.0,
@@ -135,7 +135,7 @@
       "name": "yeatpilled",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1BXO1VOQIBiYkHtGtopfwS",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8455f1ef1b079c0c2563a99345",
       "total_tracks": 87,
       "sampled_tracks": 87,
       "sample_coverage_pct": 100.0,
@@ -153,7 +153,7 @@
       "name": "calm luh",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/7p4fxMRZCuY6ZtNeu99vbK",
-      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
+      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434125c1fd00ce0a0db9f2620",
       "total_tracks": 37,
       "sampled_tracks": 37,
       "sample_coverage_pct": 100.0,
@@ -171,7 +171,7 @@
       "name": "this u?",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/1LmRGDRZzF0xsVaRezQTBn",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845140cc702a01b71375c44834",
       "total_tracks": 66,
       "sampled_tracks": 66,
       "sample_coverage_pct": 100.0,
@@ -207,7 +207,7 @@
       "name": "johto",
       "owner": "ppdunder",
       "url": "https://open.spotify.com/playlist/44j4M8lvi3YrO6Q1xzWZ6W",
-      "image_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
+      "image_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847d099521ed3d0f33b8d1c1a2",
       "total_tracks": 12,
       "sampled_tracks": 12,
       "sample_coverage_pct": 100.0,
@@ -16957,7 +16957,7 @@
     "distinct_artists": 360,
     "history_start": "2026-10-19",
     "history_end": "2026-12-30",
-    "last_played_at": "2026-12-30T00:55:02.243Z",
+    "last_played_at": "2026-12-30T01:26:06.455Z",
     "hour_bins": [
       {
         "hour": 0,
@@ -17058,7 +17058,7 @@
       {
         "hour": 16,
         "label": "4 PM",
-        "plays": 244,
+        "plays": 243,
         "height_pct": 88
       },
       {
@@ -17082,7 +17082,7 @@
       {
         "hour": 20,
         "label": "8 PM",
-        "plays": 79,
+        "plays": 80,
         "height_pct": 29
       },
       {
@@ -17107,12 +17107,12 @@
     "weekday_bins": [
       {
         "label": "Mon",
-        "plays": 457,
+        "plays": 456,
         "width_pct": 100
       },
       {
         "label": "Tue",
-        "plays": 455,
+        "plays": 456,
         "width_pct": 100
       },
       {
@@ -17210,7 +17210,7 @@
     "recent_top_artists": [
       {
         "name": "2hollis",
-        "plays": 481
+        "plays": 480
       },
       {
         "name": "Westwood",
@@ -17471,14 +17471,6 @@
         },
         {
           "rank": 9,
-          "id": "4wpZvII3Uf0JroY2F4Itch",
-          "name": "Loyal 2026",
-          "artist": "Siky Revange",
-          "image_url": "https://i.scdn.co/image/ab67616d0000b2738712dffc1337860d84515a3a",
-          "url": "https://open.spotify.com/track/4wpZvII3Uf0JroY2F4Itch"
-        },
-        {
-          "rank": 10,
           "id": "3Wjb9LujZhkRya23MOeTEw",
           "name": "maybe",
           "artist": "aidn., doug suh",
@@ -17486,7 +17478,7 @@
           "url": "https://open.spotify.com/track/3Wjb9LujZhkRya23MOeTEw"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "3KRsMB7fhDHi9RAlBKhVaH",
           "name": "say it again",
           "artist": "2hollis",
@@ -17494,7 +17486,7 @@
           "url": "https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "id": "3wkKkFAtYSTRwqOydW6T0I",
           "name": "Please Don't Go",
           "artist": "Mike Posner",
@@ -17502,7 +17494,7 @@
           "url": "https://open.spotify.com/track/3wkKkFAtYSTRwqOydW6T0I"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "73ck4TGQSxatW45NG0GpVs",
           "name": "Get There",
           "artist": "Westwood, pryme!",
@@ -17510,7 +17502,7 @@
           "url": "https://open.spotify.com/track/73ck4TGQSxatW45NG0GpVs"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "19zMOwWhd7wQ2hhyUI1ey9",
           "name": "ex",
           "artist": "onlywoke",
@@ -17518,7 +17510,7 @@
           "url": "https://open.spotify.com/track/19zMOwWhd7wQ2hhyUI1ey9"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "id": "0O5B83O8M33ICBEUYlvPaO",
           "name": "AGAIN",
           "artist": "Moors",
@@ -17526,7 +17518,7 @@
           "url": "https://open.spotify.com/track/0O5B83O8M33ICBEUYlvPaO"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "5hhv2mBCNoiWfRZmBzutW8",
           "name": "Every Night",
           "artist": "Lil Mosey",
@@ -17534,7 +17526,7 @@
           "url": "https://open.spotify.com/track/5hhv2mBCNoiWfRZmBzutW8"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "20I6sIOMTCkB6w7ryavxtO",
           "name": "Call Me Maybe",
           "artist": "Carly Rae Jepsen",
@@ -17542,7 +17534,7 @@
           "url": "https://open.spotify.com/track/20I6sIOMTCkB6w7ryavxtO"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "2GhvoJajHIXxWK4vtPWkqN",
           "name": "destroy me",
           "artist": "2hollis",
@@ -17550,7 +17542,7 @@
           "url": "https://open.spotify.com/track/2GhvoJajHIXxWK4vtPWkqN"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "5q8zJJrGLOYlYY2Sfuncjg",
           "name": "TURNING LOVE",
           "artist": "TWXNY, INNXCENCE",
@@ -17558,12 +17550,20 @@
           "url": "https://open.spotify.com/track/5q8zJJrGLOYlYY2Sfuncjg"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "08WEIBLx95kvXakvVs8izv",
           "name": "FORFEIT",
           "artist": "2hollis",
           "image_url": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
           "url": "https://open.spotify.com/track/08WEIBLx95kvXakvVs8izv"
+        },
+        {
+          "rank": 20,
+          "id": "2JreXnkSzK2oVk2yQInpsi",
+          "name": "Evacuate the Dancefloor - Radio Edit",
+          "artist": "Cascada",
+          "image_url": "https://i.scdn.co/image/ab67616d0000b273093920c6d1f62f023e5a9a68",
+          "url": "https://open.spotify.com/track/2JreXnkSzK2oVk2yQInpsi"
         }
       ],
       "one_year": [
@@ -17882,17 +17882,17 @@
         },
         {
           "rank": 2,
-          "id": "3qiHUAX7zY4Qnjx8TNUzVx",
-          "name": "Yeat",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
-          "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
-        },
-        {
-          "rank": 3,
           "id": "4MCBfE4596Uoi2O4DtmEMz",
           "name": "Juice WRLD",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb23a60030944f7853c21565ef",
           "url": "https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz"
+        },
+        {
+          "rank": 3,
+          "id": "3qiHUAX7zY4Qnjx8TNUzVx",
+          "name": "Yeat",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
+          "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
         },
         {
           "rank": 4,
@@ -17959,17 +17959,17 @@
         },
         {
           "rank": 13,
-          "id": "4O15NlyKLIASxsJ0PrXPfz",
-          "name": "Lil Uzi Vert",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
-          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
-        },
-        {
-          "rank": 14,
           "id": "0TnOYISbd1XYRBk9myaseg",
           "name": "Pitbull",
           "image_url": "https://i.scdn.co/image/ab6761610000e5eb700606d9484bcfff3fba700d",
           "url": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
+        },
+        {
+          "rank": 14,
+          "id": "7d3WFRME3vBY2cgoP38RDo",
+          "name": "Lil Skies",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c91ee64878b36dcee243160",
+          "url": "https://open.spotify.com/artist/7d3WFRME3vBY2cgoP38RDo"
         },
         {
           "rank": 15,
@@ -17980,31 +17980,31 @@
         },
         {
           "rank": 16,
-          "id": "7d3WFRME3vBY2cgoP38RDo",
-          "name": "Lil Skies",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c91ee64878b36dcee243160",
-          "url": "https://open.spotify.com/artist/7d3WFRME3vBY2cgoP38RDo"
-        },
-        {
-          "rank": 17,
-          "id": "6LqNN22kT3074XbTVUrhzX",
-          "name": "Kesha",
-          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c43cbfb50d7ac393df96ae5",
-          "url": "https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX"
-        },
-        {
-          "rank": 18,
           "id": "5zctI4wO9XSKS8XwcnqEHk",
           "name": "Lil Mosey",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebdb253ca1b593bf197493a9fc",
           "url": "https://open.spotify.com/artist/5zctI4wO9XSKS8XwcnqEHk"
         },
         {
-          "rank": 19,
+          "rank": 17,
           "id": "711MCceyCBcFnzjGY4Q7Un",
           "name": "AC/DC",
           "image_url": "https://i.scdn.co/image/ab6761610000e5ebc4c77549095c86acb4e77b37",
           "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
+        },
+        {
+          "rank": 18,
+          "id": "6LqNN22kT3074XbTVUrhzX",
+          "name": "Kesha",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb1c43cbfb50d7ac393df96ae5",
+          "url": "https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX"
+        },
+        {
+          "rank": 19,
+          "id": "4O15NlyKLIASxsJ0PrXPfz",
+          "name": "Lil Uzi Vert",
+          "image_url": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
+          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
           "rank": 20,
@@ -18158,6 +18158,16 @@
       ]
     },
     "recent_plays": [
+      {
+        "played_at": "2026-12-30T01:26:06.455Z",
+        "id": "14QD03EDD6abanZ655Jx0H",
+        "title": "NOKIA",
+        "artist": "Drake",
+        "primary_artist": "Drake",
+        "duration_ms": 241023,
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+        "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+      },
       {
         "played_at": "2026-12-30T00:55:02.243Z",
         "id": "1wa6QQsdSE3X2GbRljGpFk",
@@ -43140,16 +43150,6 @@
       },
       {
         "played_at": "2026-10-19T22:17:55.331Z",
-        "id": "2lNh0tlv8ZgzhiWyWzpwsK",
-        "title": "tell me",
-        "artist": "2hollis",
-        "primary_artist": "2hollis",
-        "duration_ms": 236151,
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2739381559182855f08996018ee",
-        "url": "https://open.spotify.com/track/2lNh0tlv8ZgzhiWyWzpwsK"
-      },
-      {
-        "played_at": "2026-10-19T20:54:45.980Z",
         "id": "2lNh0tlv8ZgzhiWyWzpwsK",
         "title": "tell me",
         "artist": "2hollis",
